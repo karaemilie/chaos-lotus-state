@@ -821,15 +821,6 @@
       "uid": "TASKS:12446"
     },
     {
-      "source": "ZONES",
-      "zid": 80,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Hallway",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Hallway",
-      "uid": "ZONES:80"
-    },
-    {
       "source": "MAINTENANCE",
       "mid": 462,
       "label": "\ud83c\udfe0 Wash couch cushions \ud83d\udecb\ufe0f\ud83e\uddfc",
@@ -849,15 +840,6 @@
       "cat": "Personal",
       "critical": false,
       "uid": "TASKS:12448"
-    },
-    {
-      "source": "ZONES",
-      "zid": 67,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb Quicken",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Quicken",
-      "uid": "ZONES:67"
     },
     {
       "source": "SPIN_WHEEL",
@@ -1012,10 +994,28 @@
       "cat": "Personal",
       "critical": false,
       "uid": "TASKS:12461"
+    },
+    {
+      "source": "ZONES",
+      "zid": 73,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Bedroom",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Bedroom",
+      "uid": "ZONES:73"
+    },
+    {
+      "source": "ZONES",
+      "zid": 69,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb Reviews",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "Reviews",
+      "uid": "ZONES:69"
     }
   ],
-  "version": 3555,
-  "updated": "2026-11-29T07:28:54.010464+00:00",
+  "version": 3556,
+  "updated": "2026-11-29T07:29:39.496123+00:00",
   "buckets": {
     "SPIN_WHEEL": 68,
     "TASKS": 30,
