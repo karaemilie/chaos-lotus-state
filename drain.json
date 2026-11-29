@@ -1,13 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-11-28T03:48:29.548Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Check on Citi Diamond pay off progress",
+      "_addedAt": "2026-11-29T07:21:19.245Z",
+      "newtask": {
+        "label": "Check on Citi Diamond pay off progress",
+        "start": "2027-02-28",
+        "category": "Finance",
+        "aw": 2,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-11-29T07:21:19.374Z"
+    }
+  ],
+  "mirroredAt": "2026-11-29T07:21:19.613Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-11-28T03:48:30.778225+00:00",
-  "lastAutoProcessed": [
-    "COURAGE:11079:0"
-  ]
+    "adds": 1
+  }
 }
