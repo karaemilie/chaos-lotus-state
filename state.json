@@ -549,13 +549,6 @@
     },
     {
       "source": "SPIN_WHEEL",
-      "sid": 1166,
-      "row": 29,
-      "label": "Bentley secondary essays",
-      "uid": "SPIN:1166"
-    },
-    {
-      "source": "SPIN_WHEEL",
       "sid": 952,
       "row": 7,
       "label": "KitchenAid vrs GE - find YouTube reviews",
@@ -1012,13 +1005,78 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Reviews",
       "uid": "ZONES:69"
+    },
+    {
+      "source": "TASKS",
+      "id": 12197,
+      "label": "\u2728 Cancel or downgrade Claude if not using (renews on 10th)",
+      "aw": 3,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12197"
+    },
+    {
+      "source": "TASKS",
+      "id": 12409,
+      "label": "\u2728 Review Pura schedules, adjust/turn off where not needed",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 15,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12409"
+    },
+    {
+      "source": "TASKS",
+      "id": 12463,
+      "label": "\u2728 Clip & pot new Hoya starts \ud83e\udeb4\ud83c\udf31",
+      "aw": 7,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Business",
+      "critical": false,
+      "uid": "TASKS:12463"
+    },
+    {
+      "source": "TASKS",
+      "id": 12464,
+      "label": "\u2728 Weekly meal planning",
+      "aw": 4,
+      "pri": "High",
+      "dur": 30,
+      "ml": "Medium",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12464"
+    },
+    {
+      "source": "TASKS",
+      "id": 12467,
+      "label": "\u2728 Create Kahn assignments for Lincoln & Evan",
+      "aw": 3,
+      "pri": "Medium",
+      "dur": 15,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Education",
+      "critical": false,
+      "uid": "TASKS:12467"
     }
   ],
-  "version": 3556,
-  "updated": "2026-11-29T07:29:39.496123+00:00",
+  "version": 3557,
+  "updated": "2026-11-30T08:58:34.481882+00:00",
   "buckets": {
-    "SPIN_WHEEL": 68,
-    "TASKS": 30,
+    "SPIN_WHEEL": 67,
+    "TASKS": 35,
     "COURAGE": 4,
     "ZONES": 8,
     "MAINTENANCE": 2
