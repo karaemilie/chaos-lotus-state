@@ -1,19 +1,11 @@
 {
-  "lastRun": "2026-11-29T07:29:43.962294+00:00",
-  "lastRunAlaska": "2026-11-28 22:29 AKST",
-  "processedCount": 3,
+  "lastRun": "2026-11-30T08:59:24.958901+00:00",
+  "lastRunAlaska": "2026-11-29 23:59 AKST",
+  "processedCount": 1,
   "processed": [
     {
-      "uid": "ZONES:86",
-      "result": "\u23ed\ufe0f  Personal/Epilate Legs (row 89) already stamped \u2014 skip"
-    },
-    {
-      "uid": "ZONES:80",
-      "result": "\u2705 Plant/Hallway (row 83) stamped 2026-11-28"
-    },
-    {
-      "uid": "ZONES:67",
-      "result": "\u2705 Digital/Quicken (row 69) stamped 2026-11-28"
+      "uid": "SPIN:1353",
+      "result": "\u2705 SPIN deleted SID 1353 ('Morpho payment - handle')"
     }
   ],
   "remainingForClaude": {
@@ -23,8 +15,8 @@
   "daySweep": {
     "added": [],
     "bumped": [],
-    "today": "2026-11-28",
-    "stampToday": "2026-11-28",
+    "today": "2026-11-29",
+    "stampToday": "2026-11-29",
     "ran": true
   }
 }
