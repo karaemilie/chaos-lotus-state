@@ -976,15 +976,6 @@
     },
     {
       "source": "ZONES",
-      "zid": 73,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Bedroom",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Bedroom",
-      "uid": "ZONES:73"
-    },
-    {
-      "source": "ZONES",
       "zid": 69,
       "floor": "Digital",
       "label": "\ud83d\udcbb Reviews",
@@ -1141,10 +1132,19 @@
       "cat": "Home",
       "critical": true,
       "uid": "TASKS:12465"
+    },
+    {
+      "source": "ZONES",
+      "zid": 74,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Family Room Plants",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Family Room Plants",
+      "uid": "ZONES:74"
     }
   ],
-  "version": 3560,
-  "updated": "2026-12-01T01:44:59.436885+00:00",
+  "version": 3561,
+  "updated": "2026-12-01T01:45:46.478859+00:00",
   "buckets": {
     "SPIN_WHEEL": 66,
     "TASKS": 41,
