@@ -1,13 +1,17 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "TASKS",
+      "id": 12465,
+      "label": "✨ Clear the upstairs trashes",
+      "uid": "TASKS:12465",
+      "_ts": "2026-12-01T07:02:45.667Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-01T02:55:06.478Z",
+  "mirroredAt": "2026-12-01T07:02:45.934Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-01T02:55:07.665951+00:00",
-  "lastAutoProcessed": [
-    "ZONES:68"
-  ]
+  }
 }
