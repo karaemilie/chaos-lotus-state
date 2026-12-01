@@ -1,9 +1,16 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-11-30T09:07:25.293Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Take any apps living in Dispatch out of it",
+      "_addedAt": "2026-12-01T00:09:56.376Z",
+      "_ts": "2026-12-01T00:09:56.529Z"
+    }
+  ],
+  "mirroredAt": "2026-12-01T00:09:56.788Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
