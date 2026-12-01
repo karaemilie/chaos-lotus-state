@@ -842,15 +842,6 @@
       "uid": "SPIN_WHEEL:1371"
     },
     {
-      "source": "ZONES",
-      "zid": 68,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb Photos",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Photos",
-      "uid": "ZONES:68"
-    },
-    {
       "source": "TASKS",
       "id": 12152,
       "label": "\u2728 Eval check in: kids income, file status, AOTC and Lifetime Learning Credit \ud83d\udcdd",
@@ -1128,10 +1119,19 @@
       "emoji": "\ud83c\udf31",
       "zoneName": "Family Room Plants",
       "uid": "ZONES:74"
+    },
+    {
+      "source": "ZONES",
+      "zid": 70,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb AmazonCart",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "AmazonCart",
+      "uid": "ZONES:70"
     }
   ],
-  "version": 3562,
-  "updated": "2026-12-01T01:46:31.209502+00:00",
+  "version": 3563,
+  "updated": "2026-12-01T02:55:05.076156+00:00",
   "buckets": {
     "SPIN_WHEEL": 66,
     "TASKS": 40,
