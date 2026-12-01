@@ -1,51 +1,9 @@
 {
-  "completions": [
-    {
-      "source": "TASKS",
-      "id": 12465,
-      "label": "✨ Clear the upstairs trashes",
-      "uid": "TASKS:12465",
-      "_ts": "2026-12-01T07:02:45.667Z"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 68,
-      "label": "Put odie oil on sink (first research if it can be removed)",
-      "uid": "SPIN:1367",
-      "_ts": "2026-12-01T07:03:17.898Z"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 57,
-      "label": "Call Dr office",
-      "uid": "SPIN:1349",
-      "_ts": "2026-12-01T07:03:37.286Z"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 65,
-      "label": "Hook up Claude to xMind",
-      "uid": "SPIN:1363",
-      "_ts": "2026-12-01T07:03:50.299Z"
-    }
-  ],
-  "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "💸 Move Claude subscription to business expense 🏆",
-      "_addedAt": "2026-12-01T07:03:04.420Z",
-      "reschedule": {
-        "uid": "TASKS:11243",
-        "id": 11243,
-        "label": "💸 Move Claude subscription to business expense 🏆",
-        "start": "2027-02-01"
-      },
-      "_ts": "2026-12-01T07:03:04.587Z"
-    }
-  ],
-  "mirroredAt": "2026-12-01T07:03:50.510Z",
+  "completions": [],
+  "adds": [],
+  "mirroredAt": "2026-12-01T07:04:14.401Z",
   "counts": {
-    "completions": 4,
-    "adds": 1
+    "completions": 0,
+    "adds": 0
   }
 }
