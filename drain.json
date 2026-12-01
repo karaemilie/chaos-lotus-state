@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 68,
+      "floor": "Digital",
+      "label": "💻 Photos",
+      "uid": "ZONES:68",
+      "_ts": "2026-12-01T02:54:49.264Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-01T01:46:34.946Z",
+  "mirroredAt": "2026-12-01T02:54:49.511Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-01T01:46:36.182868+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12417"
-  ]
+  }
 }
