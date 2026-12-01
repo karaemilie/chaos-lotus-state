@@ -1099,19 +1099,6 @@
       "uid": "TASKS:12462"
     },
     {
-      "source": "TASKS",
-      "id": 12465,
-      "label": "\u2728 Clear the upstairs trashes",
-      "aw": 4,
-      "pri": null,
-      "dur": 10,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Home",
-      "critical": true,
-      "uid": "TASKS:12465"
-    },
-    {
       "source": "ZONES",
       "zid": 74,
       "floor": "Plant",
@@ -1130,11 +1117,11 @@
       "uid": "ZONES:70"
     }
   ],
-  "version": 3563,
-  "updated": "2026-12-01T02:55:05.076156+00:00",
+  "version": 3564,
+  "updated": "2026-12-01T07:02:57.564938+00:00",
   "buckets": {
     "SPIN_WHEEL": 66,
-    "TASKS": 40,
+    "TASKS": 39,
     "COURAGE": 4,
     "ZONES": 8,
     "MAINTENANCE": 2
