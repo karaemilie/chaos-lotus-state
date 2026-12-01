@@ -1,13 +1,16 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-01T08:26:51.019Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Write Ruth",
+      "_addedAt": "2026-12-01T21:39:51.035Z",
+      "_ts": "2026-12-01T21:39:51.165Z"
+    }
+  ],
+  "mirroredAt": "2026-12-01T21:39:51.444Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-01T08:26:52.287051+00:00",
-  "lastAutoProcessed": [
-    "SPIN:1303"
-  ]
+    "adds": 1
+  }
 }
