@@ -196,16 +196,6 @@
       "uid": "SPIN:484"
     },
     {
-      "source": "TASKS",
-      "id": 11243,
-      "row": 139,
-      "label": "\ud83d\udcb8 Move Claude subscription to business expense \ud83c\udfc6",
-      "emoji": "\ud83d\udcb8",
-      "aw": 5,
-      "specialZone": "Business",
-      "uid": "TASKS:11243"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1242,
       "row": 40,
@@ -1117,11 +1107,11 @@
       "uid": "ZONES:70"
     }
   ],
-  "version": 3564,
-  "updated": "2026-12-01T07:02:57.564938+00:00",
+  "version": 3565,
+  "updated": "2026-12-01T07:03:24.105539+00:00",
   "buckets": {
     "SPIN_WHEEL": 66,
-    "TASKS": 39,
+    "TASKS": 38,
     "COURAGE": 4,
     "ZONES": 8,
     "MAINTENANCE": 2
