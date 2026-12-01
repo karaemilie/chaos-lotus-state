@@ -1063,12 +1063,19 @@
       "cat": "Education",
       "critical": false,
       "uid": "TASKS:12467"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "row": 1372,
+      "sid": 1372,
+      "label": "Take any apps living in Dispatch out of it",
+      "uid": "SPIN_WHEEL:1372"
     }
   ],
-  "version": 3558,
-  "updated": "2026-11-30T08:59:22.150207+00:00",
+  "version": 3559,
+  "updated": "2026-12-01T00:10:11.944780+00:00",
   "buckets": {
-    "SPIN_WHEEL": 66,
+    "SPIN_WHEEL": 67,
     "TASKS": 35,
     "COURAGE": 4,
     "ZONES": 8,
