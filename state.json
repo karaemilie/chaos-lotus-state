@@ -204,13 +204,6 @@
     },
     {
       "source": "SPIN_WHEEL",
-      "sid": 1367,
-      "row": 68,
-      "label": "Put odie oil on sink (first research if it can be removed)",
-      "uid": "SPIN:1367"
-    },
-    {
-      "source": "SPIN_WHEEL",
       "sid": 1334,
       "row": 54,
       "label": "Glass claim - call",
@@ -344,13 +337,6 @@
       "cat": "Family/Education",
       "critical": false,
       "uid": "TASKS:12058"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1349,
-      "row": 57,
-      "label": "Call Dr office",
-      "uid": "SPIN:1349"
     },
     {
       "source": "SPIN_WHEEL",
@@ -581,13 +567,6 @@
       "row": 16,
       "label": "Pull up Musiah app",
       "uid": "SPIN:1065"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1363,
-      "row": 65,
-      "label": "Hook up Claude to xMind",
-      "uid": "SPIN:1363"
     },
     {
       "source": "SPIN_WHEEL",
@@ -1107,10 +1086,10 @@
       "uid": "ZONES:70"
     }
   ],
-  "version": 3565,
-  "updated": "2026-12-01T07:03:24.105539+00:00",
+  "version": 3566,
+  "updated": "2026-12-01T07:04:10.986317+00:00",
   "buckets": {
-    "SPIN_WHEEL": 66,
+    "SPIN_WHEEL": 63,
     "TASKS": 38,
     "COURAGE": 4,
     "ZONES": 8,
