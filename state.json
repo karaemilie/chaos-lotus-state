@@ -342,13 +342,6 @@
       "uid": "SPIN:1069"
     },
     {
-      "source": "SPIN_WHEEL",
-      "sid": 1307,
-      "row": 47,
-      "label": "Order new bed frames again \ud83d\ude2c",
-      "uid": "SPIN:1307"
-    },
-    {
       "source": "TASKS",
       "id": 12058,
       "row": 245,
@@ -1070,13 +1063,91 @@
       "sid": 1372,
       "label": "Take any apps living in Dispatch out of it",
       "uid": "SPIN_WHEEL:1372"
+    },
+    {
+      "source": "TASKS",
+      "id": 12193,
+      "label": "\u2728 Monthly pill box fill time",
+      "aw": 4,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12193"
+    },
+    {
+      "source": "TASKS",
+      "id": 12350,
+      "label": "\u2728 Throw cat fountain in dishwasher \ud83d\udc31\ud83e\udee7",
+      "aw": 7,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12350"
+    },
+    {
+      "source": "TASKS",
+      "id": 12352,
+      "label": "\u2728 Cancel Musiah if we're not still using \ud83c\udfb9\u274c",
+      "aw": 4,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12352"
+    },
+    {
+      "source": "TASKS",
+      "id": 12443,
+      "label": "\u2728 Check in on Pura scents - time to refresh?",
+      "aw": 4,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12443"
+    },
+    {
+      "source": "TASKS",
+      "id": 12462,
+      "label": "\u2728 Check for South weekly schedule adjustments",
+      "aw": 3,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Education",
+      "critical": false,
+      "uid": "TASKS:12462"
+    },
+    {
+      "source": "TASKS",
+      "id": 12465,
+      "label": "\u2728 Clear the upstairs trashes",
+      "aw": 4,
+      "pri": null,
+      "dur": 10,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": true,
+      "uid": "TASKS:12465"
     }
   ],
-  "version": 3559,
-  "updated": "2026-12-01T00:10:11.944780+00:00",
+  "version": 3560,
+  "updated": "2026-12-01T01:44:59.436885+00:00",
   "buckets": {
-    "SPIN_WHEEL": 67,
-    "TASKS": 35,
+    "SPIN_WHEEL": 66,
+    "TASKS": 41,
     "COURAGE": 4,
     "ZONES": 8,
     "MAINTENANCE": 2
