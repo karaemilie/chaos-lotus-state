@@ -1,13 +1,6 @@
 {
   "completions": [
     {
-      "source": "TASKS",
-      "id": 12465,
-      "label": "✨ Clear the upstairs trashes",
-      "uid": "TASKS:12465",
-      "_ts": "2026-12-01T07:02:45.667Z"
-    },
-    {
       "source": "SPIN_WHEEL",
       "row": 68,
       "label": "Put odie oil on sink (first research if it can be removed)",
@@ -15,23 +8,10 @@
       "_ts": "2026-12-01T07:03:17.898Z"
     }
   ],
-  "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "💸 Move Claude subscription to business expense 🏆",
-      "_addedAt": "2026-12-01T07:03:04.420Z",
-      "reschedule": {
-        "uid": "TASKS:11243",
-        "id": 11243,
-        "label": "💸 Move Claude subscription to business expense 🏆",
-        "start": "2027-02-01"
-      },
-      "_ts": "2026-12-01T07:03:04.587Z"
-    }
-  ],
-  "mirroredAt": "2026-12-01T07:03:18.158Z",
+  "adds": [],
+  "mirroredAt": "2026-12-01T07:03:27.230Z",
   "counts": {
-    "completions": 2,
-    "adds": 1
+    "completions": 1,
+    "adds": 0
   }
 }
