@@ -867,15 +867,6 @@
       "uid": "COURAGE:10162:0"
     },
     {
-      "source": "ZONES",
-      "zid": 87,
-      "floor": "Personal",
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Eyebrows",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Eyebrows",
-      "uid": "ZONES:87"
-    },
-    {
       "source": "TASKS",
       "id": 12436,
       "label": "\u2728 Send text update to mother-in-law \ud83d\udcdd",
@@ -1084,13 +1075,87 @@
       "sid": 1373,
       "label": "Write Ruth",
       "uid": "SPIN_WHEEL:1373"
+    },
+    {
+      "source": "ZONES",
+      "zid": 88,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Teeth Whitening",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Teeth Whitening",
+      "uid": "ZONES:88"
+    },
+    {
+      "source": "TASKS",
+      "id": 11180,
+      "label": "\u2728 Reread clutter control article (stylebyemilyhenderson.com) \ud83d\udcdd",
+      "aw": 4,
+      "pri": "Low",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:11180"
+    },
+    {
+      "source": "TASKS",
+      "id": 11290,
+      "label": "\u2728 Try this mascara \ud83d\udcdd",
+      "aw": 4,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:11290"
+    },
+    {
+      "source": "TASKS",
+      "id": 11581,
+      "label": "\u2728 Discuss habits & triggers with kids \ud83e\udde0\ud83c\udf31",
+      "aw": 5,
+      "pri": "Medium",
+      "dur": 20,
+      "ml": "Medium",
+      "proj": null,
+      "cat": "Education",
+      "critical": false,
+      "uid": "TASKS:11581"
+    },
+    {
+      "source": "TASKS",
+      "id": 12367,
+      "label": "\u2728 Pay rents (Matt, Bentley & Genevieve) \ud83c\udfe0\ud83d\udcb8 *use Genevieve's Venmo for hers*",
+      "aw": 3,
+      "pri": "Medium",
+      "dur": 15,
+      "ml": "Medium",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12367"
+    },
+    {
+      "source": "TASKS",
+      "id": 12428,
+      "label": "\u2728 Trash & recycling to curb",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12428"
     }
   ],
-  "version": 3568,
-  "updated": "2026-12-01T21:40:13.165562+00:00",
+  "version": 3569,
+  "updated": "2026-12-02T01:59:22.198667+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 38,
+    "TASKS": 43,
     "COURAGE": 4,
     "ZONES": 8,
     "MAINTENANCE": 2
