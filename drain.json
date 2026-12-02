@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 71,
+      "floor": "Digital",
+      "label": "💻 MasterBrain",
+      "uid": "ZONES:71",
+      "_ts": "2026-12-02T05:52:14.763Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-02T05:51:08.410Z",
+  "mirroredAt": "2026-12-02T05:52:15.012Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-02T05:51:09.710846+00:00",
-  "lastAutoProcessed": [
-    "ZONES:69"
-  ]
+  }
 }
