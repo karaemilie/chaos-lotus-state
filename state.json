@@ -1134,25 +1134,25 @@
     },
     {
       "source": "ZONES",
-      "zid": 71,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb MasterBrain",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "MasterBrain",
-      "uid": "ZONES:71"
-    },
-    {
-      "source": "ZONES",
       "zid": 91,
       "floor": "Digital",
       "label": "\ud83d\udcbb Evernote/ScannerPro",
       "emoji": "\ud83d\udcbb",
       "zoneName": "Evernote/ScannerPro",
       "uid": "ZONES:91"
+    },
+    {
+      "source": "ZONES",
+      "zid": 58,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb Emails",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "Emails",
+      "uid": "ZONES:58"
     }
   ],
-  "version": 3572,
-  "updated": "2026-12-02T05:51:06.767411+00:00",
+  "version": 3573,
+  "updated": "2026-12-02T05:52:28.157399+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 43,
