@@ -1061,15 +1061,6 @@
       "uid": "ZONES:74"
     },
     {
-      "source": "ZONES",
-      "zid": 70,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb AmazonCart",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "AmazonCart",
-      "uid": "ZONES:70"
-    },
-    {
       "source": "SPIN_WHEEL",
       "row": 1373,
       "sid": 1373,
@@ -1149,10 +1140,19 @@
       "cat": "Home",
       "critical": false,
       "uid": "TASKS:12428"
+    },
+    {
+      "source": "ZONES",
+      "zid": 71,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb MasterBrain",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "MasterBrain",
+      "uid": "ZONES:71"
     }
   ],
-  "version": 3569,
-  "updated": "2026-12-02T01:59:22.198667+00:00",
+  "version": 3570,
+  "updated": "2026-12-02T02:00:07.708300+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 43,
