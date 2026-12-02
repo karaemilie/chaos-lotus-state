@@ -712,14 +712,6 @@
       "uid": "TASKS:12431"
     },
     {
-      "source": "MAINTENANCE",
-      "mid": 451,
-      "label": "\ud83c\udfe0 Check charge on portable jump starter & tire pump in Subaru \ud83d\udd0b\ud83d\ude97",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Check charge on portable jump starter & tire pump in Subaru \ud83d\udd0b\ud83d\ude97",
-      "uid": "MAINTENANCE:451"
-    },
-    {
       "source": "SPIN_WHEEL",
       "row": 1368,
       "sid": 1368,
@@ -1149,10 +1141,18 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Emails",
       "uid": "ZONES:58"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 144,
+      "label": "\ud83c\udfe0 Wash my bathroom rugs",
+      "emoji": "\ud83c\udfe0",
+      "taskName": "Wash my bathroom rugs",
+      "uid": "MAINTENANCE:144"
     }
   ],
-  "version": 3573,
-  "updated": "2026-12-02T05:52:28.157399+00:00",
+  "version": 3574,
+  "updated": "2026-12-02T05:53:12.181047+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 43,
