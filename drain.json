@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 88,
+      "floor": "Personal",
+      "label": "👱‍♀️ Teeth Whitening",
+      "uid": "ZONES:88",
+      "_ts": "2026-12-03T06:54:08.845Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-02T05:53:13.510Z",
+  "mirroredAt": "2026-12-03T06:54:09.179Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-02T05:53:14.656904+00:00",
-  "lastAutoProcessed": [
-    "MAINTENANCE:451"
-  ]
+  }
 }
