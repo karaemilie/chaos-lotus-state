@@ -1,16 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-03T06:54:34.572Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Talk to Bentley about offer to stay here, tell him we can set up basement room",
+      "_addedAt": "2026-12-03T10:08:10.327Z",
+      "newtask": {
+        "label": "Talk to Bentley about offer to stay here, tell him we can set up basement room",
+        "start": "2027-01-03",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-03T10:08:10.475Z"
+    }
+  ],
+  "mirroredAt": "2026-12-03T10:08:10.735Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-03T06:54:35.857221+00:00",
-  "lastAutoProcessed": [
-    "ZONES:88"
-  ],
-  "autoReset": [
-    "Personal"
-  ]
+    "adds": 1
+  }
 }
