@@ -1001,6 +1001,92 @@ def process_adds(wb, adds):
     return processed_keys, new_items, msgs, promoted
 
 
+# ─── ➡️ DASH MAILBOX (12/03) ────────────────────────────────────────
+# Box can forward any row (task, zone, maintenance, spin, baby step) to Dump & Dash.
+# The two home-screen apps can't see each other's storage, so they meet here: a
+# tiny PUBLIC file, dash_inbox.json, in this repo. Box sends /add {toDash:{...}};
+# Dash reads the file (raw, token-free) and pulls items onto its own local list.
+#   • a forwarded item leaves the mailbox when ANY completion of its uid shows up
+#     (Dash replays Box's exact /complete payload, or Box/wheel finished it), or
+#     on /add {dashDone:{key}} (baby steps: Box-local, so Dash reports them here
+#     and Box crosses them off when it next reads the file).
+#   • /add {dashRecall:{key}} takes an item back out without completing it.
+# Nothing here touches the Beast.
+DASH_INBOX_PATH = "dash_inbox.json"
+
+def _is_dash_add(a):
+    return isinstance(a, dict) and any(isinstance(a.get(k), dict) for k in ("toDash", "dashDone", "dashRecall"))
+
+def process_dash_mailbox(dash_adds, completions):
+    """Apply forward/done/recall ops + completion pruning to dash_inbox.json.
+    Returns (ok, messages). Commits via the contents API with SHA-retry."""
+    import base64
+    msgs = []
+    done_uids = {c.get("uid") for c in completions if c.get("uid")}
+    if not dash_adds and not done_uids:
+        return True, msgs
+    now = datetime.now(ZoneInfo("UTC"))
+    for attempt in range(5):
+        status, meta = gh("GET", f"/repos/karaemilie/chaos-lotus-state/contents/{DASH_INBOX_PATH}?ref=main")
+        if status == 200:
+            box = json.loads(base64.b64decode(meta["content"]) or b"{}")
+            sha = meta["sha"]
+        elif status == 404:
+            box, sha = {}, None
+        else:
+            return False, [f"  ❌ dash mailbox read failed HTTP {status}"]
+        items = [i for i in box.get("items", []) if isinstance(i, dict) and i.get("key")]
+        done = [d for d in box.get("done", []) if isinstance(d, dict)]
+        before = json.dumps([items, done], sort_keys=True)
+        keys = {i["key"] for i in items}
+        for a in dash_adds:
+            if isinstance(a.get("toDash"), dict):
+                t = a["toDash"]; k = t.get("key")
+                if k and k not in keys and (t.get("label") or "").strip():
+                    items.append({"key": k, "uid": t.get("uid"), "label": t["label"].strip(),
+                                  "kind": t.get("kind"), "payload": t.get("payload"), "micro": t.get("micro"),
+                                  "parent": t.get("parent"), "sentAt": a.get("_addedAt") or now.isoformat()})
+                    keys.add(k); msgs.append(f"  ➡️  to Dash: {t['label'][:50]}")
+            elif isinstance(a.get("dashDone"), dict):
+                k = a["dashDone"].get("key")
+                hit = [i for i in items if i["key"] == k]
+                items = [i for i in items if i["key"] != k]
+                if k:
+                    d = {"key": k, "at": now.isoformat()}
+                    if hit and hit[0].get("micro"): d["micro"] = hit[0]["micro"]
+                    elif isinstance(a["dashDone"].get("micro"), dict): d["micro"] = a["dashDone"]["micro"]
+                    done.append(d); msgs.append(f"  ✅ Dash finished {k}")
+            elif isinstance(a.get("dashRecall"), dict):
+                k = a["dashRecall"].get("key")
+                items = [i for i in items if i["key"] != k]; msgs.append(f"  ↩️  recalled from Dash: {k}")
+        if done_uids:
+            gone = [i for i in items if i.get("uid") and i["uid"] in done_uids]
+            if gone:
+                items = [i for i in items if i not in gone]
+                for i in gone:
+                    done.append({"key": i["key"], "at": now.isoformat()})
+                msgs.append(f"  🧹 mailbox: {len(gone)} forwarded item(s) completed")
+        # keep 'done' receipts 3 days (Box picks up baby-step ticks from them)
+        cutoff = now.timestamp() - 3 * 86400
+        def _ts(d):
+            try: return datetime.fromisoformat(d["at"].replace("Z", "+00:00")).timestamp()
+            except Exception: return 0
+        done = [d for d in done if _ts(d) >= cutoff][-300:]
+        if json.dumps([items, done], sort_keys=True) == before:
+            return True, msgs
+        body = {"message": f"📮 dash mailbox: {len(items)} waiting",
+                "content": base64.b64encode(json.dumps({"items": items, "done": done, "updated": now.isoformat()}, indent=2).encode()).decode(),
+                "branch": "main"}
+        if sha: body["sha"] = sha
+        st, _ = gh("PUT", f"/repos/karaemilie/chaos-lotus-state/contents/{DASH_INBOX_PATH}", body)
+        if st in (200, 201):
+            return True, msgs
+        if st not in (409, 422):
+            return False, msgs + [f"  ❌ dash mailbox save HTTP {st}"]
+        msgs = []   # SHA raced another run — re-read and replay
+    return False, ["  ❌ dash mailbox: gave up after SHA conflicts"]
+
+
 def load_state_json():
     """Load state.json from THIS repo (chaos-lotus-state) via github API.
     Returns (state_dict, sha) or (None, None) if missing."""
@@ -1407,10 +1493,30 @@ def main():
 
     completions = drain.get("completions", [])
     adds = drain.get("adds", [])
+    # ➡️ Dash mailbox ops ride /add but are NOT spin adds — peel them off first
+    dash_adds = [a for a in adds if _is_dash_add(a)]
+    adds = [a for a in adds if not _is_dash_add(a)]
+    dash_ok = True
+    if dash_adds or completions:
+        try:
+            dash_ok, dmsgs = process_dash_mailbox(dash_adds, completions)
+            for m in dmsgs: print(m)
+        except Exception as e:
+            dash_ok = False
+            print(f"  ⚠️  dash mailbox error: {e}")
     pending_clear_from_chat = drain.get("pendingClear", [])
     print(f"📥 Drain has {len(completions)} completions + {len(adds)} adds + {len(pending_clear_from_chat)} pendingClear uids")
 
     if not completions and not adds and not pending_clear_from_chat:
+        if dash_adds:
+            # only mailbox ops this run: drop them from the drain once filed
+            if dash_ok:
+                drain["adds"] = []
+                drain["processedAt"] = datetime.now(ZoneInfo("UTC")).isoformat()
+                with open(DRAIN_PATH, "w") as f:
+                    json.dump(drain, f, indent=2)
+                print(f"📮 Filed {len(dash_adds)} Dash mailbox op(s); drain cleared")
+            return
         print("✨ Drain is empty — exiting cleanly")
         return
 
@@ -1728,6 +1834,8 @@ def main():
             continue  # filed → drop
         new_adds.append(a)
 
+    if dash_adds and not dash_ok:
+        new_adds.extend(dash_adds)   # mailbox save failed — keep them queued for the next run
     new_drain = {
         **drain,
         "completions": new_completions,
