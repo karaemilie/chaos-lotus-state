@@ -97,16 +97,6 @@
       "uid": "SPIN:1070"
     },
     {
-      "source": "ZONES",
-      "zid": 12,
-      "floor": "Upstairs",
-      "row": 13,
-      "label": "\ud83e\uddfa Upstairs Family Room",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Upstairs Family Room",
-      "uid": "ZONES:12"
-    },
-    {
       "source": "COURAGE",
       "parentId": 11217,
       "parentRow": 135,
@@ -211,20 +201,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12423,
-      "row": 401,
-      "label": "\u2728 Update school lists for Lincoln & Evan",
-      "aw": 4,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Education",
-      "critical": false,
-      "uid": "TASKS:12423"
-    },
-    {
-      "source": "TASKS",
       "id": 12067,
       "row": 247,
       "label": "\u2728 Review Evan's bedtime & adjust melatonin timing \ud83d\ude34\ud83d\udc8a",
@@ -274,20 +250,6 @@
       "cat": "Home",
       "critical": false,
       "uid": "TASKS:12026"
-    },
-    {
-      "source": "TASKS",
-      "id": 12374,
-      "row": 376,
-      "label": "\u2728 Grab the gold candles and charge them \ud83d\udd6f\ufe0f",
-      "aw": 4,
-      "pri": "Medium",
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12374"
     },
     {
       "source": "SPIN_WHEEL",
@@ -705,15 +667,6 @@
       "uid": "SPIN_WHEEL:1368"
     },
     {
-      "source": "ZONES",
-      "zid": 79,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Kitchen Up High",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Kitchen Up High",
-      "uid": "ZONES:79"
-    },
-    {
       "source": "TASKS",
       "id": 12445,
       "label": "\u2728 Refill vitamin boxes for Lincoln & Evan \ud83d\udc8a",
@@ -1021,15 +974,6 @@
       "uid": "TASKS:12462"
     },
     {
-      "source": "ZONES",
-      "zid": 74,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Family Room Plants",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Family Room Plants",
-      "uid": "ZONES:74"
-    },
-    {
       "source": "SPIN_WHEEL",
       "row": 1373,
       "sid": 1373,
@@ -1161,13 +1105,40 @@
       "cat": "Personal",
       "critical": false,
       "uid": "TASKS:12353"
+    },
+    {
+      "source": "ZONES",
+      "zid": 75,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Main floor Down Low",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Main floor Down Low",
+      "uid": "ZONES:75"
+    },
+    {
+      "source": "ZONES",
+      "zid": 76,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Corner Nook A",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Corner Nook A",
+      "uid": "ZONES:76"
+    },
+    {
+      "source": "ZONES",
+      "zid": 13,
+      "floor": "Upstairs",
+      "label": "\ud83e\uddfa Stair Basket",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "Stair Basket",
+      "uid": "ZONES:13"
     }
   ],
-  "version": 3576,
-  "updated": "2026-12-03T22:16:32.754491+00:00",
+  "version": 3577,
+  "updated": "2026-12-03T22:17:21.954522+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 44,
+    "TASKS": 42,
     "COURAGE": 4,
     "ZONES": 8,
     "MAINTENANCE": 2
