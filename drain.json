@@ -31,6 +31,15 @@
       "label": "🌱 Family Room Plants",
       "uid": "ZONES:74",
       "_ts": "2026-12-03T22:16:38.553Z"
+    },
+    {
+      "source": "ZONES",
+      "row": 13,
+      "zid": 12,
+      "floor": "Upstairs",
+      "label": "🧺 Upstairs Family Room",
+      "uid": "ZONES:12",
+      "_ts": "2026-12-03T22:16:47.094Z"
     }
   ],
   "adds": [
@@ -47,9 +56,9 @@
       "_ts": "2026-12-03T22:16:23.363Z"
     }
   ],
-  "mirroredAt": "2026-12-03T22:16:38.783Z",
+  "mirroredAt": "2026-12-03T22:16:47.371Z",
   "counts": {
-    "completions": 4,
+    "completions": 5,
     "adds": 1
   }
 }
