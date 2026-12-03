@@ -17,10 +17,23 @@
       "_ts": "2026-12-03T22:16:12.691Z"
     }
   ],
-  "adds": [],
-  "mirroredAt": "2026-12-03T22:16:12.926Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "✨ Grab the gold candles and charge them 🕯️",
+      "_addedAt": "2026-12-03T22:16:23.054Z",
+      "reschedule": {
+        "uid": "TASKS:12374",
+        "id": 12374,
+        "label": "✨ Grab the gold candles and charge them 🕯️",
+        "start": "2026-12-09"
+      },
+      "_ts": "2026-12-03T22:16:23.363Z"
+    }
+  ],
+  "mirroredAt": "2026-12-03T22:16:23.826Z",
   "counts": {
     "completions": 2,
-    "adds": 0
+    "adds": 1
   }
 }
