@@ -1051,15 +1051,6 @@
       "uid": "SPIN_WHEEL:1373"
     },
     {
-      "source": "ZONES",
-      "zid": 88,
-      "floor": "Personal",
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Teeth Whitening",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Teeth Whitening",
-      "uid": "ZONES:88"
-    },
-    {
       "source": "TASKS",
       "id": 11180,
       "label": "\u2728 Reread clutter control article (stylebyemilyhenderson.com) \ud83d\udcdd",
@@ -1149,13 +1140,35 @@
       "emoji": "\ud83c\udfe0",
       "taskName": "Wash my bathroom rugs",
       "uid": "MAINTENANCE:144"
+    },
+    {
+      "source": "ZONES",
+      "zid": 81,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Face Exfoliation",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Face Exfoliation",
+      "uid": "ZONES:81"
+    },
+    {
+      "source": "TASKS",
+      "id": 12383,
+      "label": "\u2728 Pick new book from Audible / Kindle Unlimited partnership \ud83d\udcda\ud83c\udfa7",
+      "aw": 5,
+      "pri": "Medium",
+      "dur": 10,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12383"
     }
   ],
-  "version": 3574,
-  "updated": "2026-12-02T05:53:12.181047+00:00",
+  "version": 3575,
+  "updated": "2026-12-03T06:54:31.481179+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 43,
+    "TASKS": 44,
     "COURAGE": 4,
     "ZONES": 8,
     "MAINTENANCE": 2
