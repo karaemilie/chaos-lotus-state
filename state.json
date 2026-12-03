@@ -37,20 +37,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12434,
-      "row": 412,
-      "label": "\u2728 Drive with Evan \ud83d\ude97\ud83e\uddd1\u200d\ud83c\udf93",
-      "aw": 4,
-      "pri": "Medium",
-      "dur": 30,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12434"
-    },
-    {
-      "source": "TASKS",
       "id": 10436,
       "row": 81,
       "label": "\u2728 Add solo & ensemble to calendar, find group & solo pieces",
@@ -1162,10 +1148,23 @@
       "cat": "Personal",
       "critical": false,
       "uid": "TASKS:12383"
+    },
+    {
+      "source": "TASKS",
+      "id": 12353,
+      "label": "\u2728 Monthly Beast trim: archive old COMPLETED data \ud83d\uddd1\ufe0f\ud83d\udce6",
+      "aw": 4,
+      "pri": null,
+      "dur": 15,
+      "ml": null,
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12353"
     }
   ],
-  "version": 3575,
-  "updated": "2026-12-03T06:54:31.481179+00:00",
+  "version": 3576,
+  "updated": "2026-12-03T22:16:32.754491+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 44,
