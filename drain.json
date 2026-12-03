@@ -23,6 +23,14 @@
       "label": "🌱 Kitchen Up High",
       "uid": "ZONES:79",
       "_ts": "2026-12-03T22:16:35.284Z"
+    },
+    {
+      "source": "ZONES",
+      "zid": 74,
+      "floor": "Plant",
+      "label": "🌱 Family Room Plants",
+      "uid": "ZONES:74",
+      "_ts": "2026-12-03T22:16:38.553Z"
     }
   ],
   "adds": [
@@ -39,9 +47,9 @@
       "_ts": "2026-12-03T22:16:23.363Z"
     }
   ],
-  "mirroredAt": "2026-12-03T22:16:35.555Z",
+  "mirroredAt": "2026-12-03T22:16:38.783Z",
   "counts": {
-    "completions": 3,
+    "completions": 4,
     "adds": 1
   }
 }
