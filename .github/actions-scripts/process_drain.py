@@ -1045,7 +1045,8 @@ def process_dash_mailbox(dash_adds, completions):
                 if k and k not in keys and (t.get("label") or "").strip():
                     items.append({"key": k, "uid": t.get("uid"), "label": t["label"].strip(),
                                   "kind": t.get("kind"), "payload": t.get("payload"), "micro": t.get("micro"),
-                                  "parent": t.get("parent"), "sentAt": a.get("_addedAt") or now.isoformat()})
+                                  "parent": t.get("parent"), "next": t.get("next") if isinstance(t.get("next"), list) else [],
+                                  "sentAt": a.get("_addedAt") or now.isoformat()})
                     keys.add(k); msgs.append(f"  ➡️  to Dash: {t['label'][:50]}")
             elif isinstance(a.get("dashDone"), dict):
                 k = a["dashDone"].get("key")
