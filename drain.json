@@ -1,64 +1,9 @@
 {
-  "completions": [
-    {
-      "source": "TASKS",
-      "id": 12434,
-      "row": 412,
-      "label": "✨ Drive with Evan 🚗🧑‍🎓",
-      "uid": "TASKS:12434",
-      "_ts": "2026-12-03T22:16:03.679Z"
-    },
-    {
-      "source": "TASKS",
-      "id": 12423,
-      "row": 401,
-      "label": "✨ Update school lists for Lincoln & Evan",
-      "uid": "TASKS:12423",
-      "_ts": "2026-12-03T22:16:12.691Z"
-    },
-    {
-      "source": "ZONES",
-      "zid": 79,
-      "floor": "Plant",
-      "label": "🌱 Kitchen Up High",
-      "uid": "ZONES:79",
-      "_ts": "2026-12-03T22:16:35.284Z"
-    },
-    {
-      "source": "ZONES",
-      "zid": 74,
-      "floor": "Plant",
-      "label": "🌱 Family Room Plants",
-      "uid": "ZONES:74",
-      "_ts": "2026-12-03T22:16:38.553Z"
-    },
-    {
-      "source": "ZONES",
-      "row": 13,
-      "zid": 12,
-      "floor": "Upstairs",
-      "label": "🧺 Upstairs Family Room",
-      "uid": "ZONES:12",
-      "_ts": "2026-12-03T22:16:47.094Z"
-    }
-  ],
-  "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "✨ Grab the gold candles and charge them 🕯️",
-      "_addedAt": "2026-12-03T22:16:23.054Z",
-      "reschedule": {
-        "uid": "TASKS:12374",
-        "id": 12374,
-        "label": "✨ Grab the gold candles and charge them 🕯️",
-        "start": "2026-12-09"
-      },
-      "_ts": "2026-12-03T22:16:23.363Z"
-    }
-  ],
-  "mirroredAt": "2026-12-03T22:16:47.371Z",
+  "completions": [],
+  "adds": [],
+  "mirroredAt": "2026-12-03T22:17:25.613Z",
   "counts": {
-    "completions": 5,
-    "adds": 1
+    "completions": 0,
+    "adds": 0
   }
 }
