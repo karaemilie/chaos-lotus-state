@@ -1017,13 +1017,16 @@ DASH_INBOX_PATH = "dash_inbox.json"
 def _is_dash_add(a):
     return isinstance(a, dict) and any(isinstance(a.get(k), dict) for k in ("toDash", "dashDone", "dashRecall"))
 
-def process_dash_mailbox(dash_adds, completions):
+def process_dash_mailbox(dash_adds, completions, moved_uids=()):
     """Apply forward/done/recall ops + completion pruning to dash_inbox.json.
-    Returns (ok, messages). Commits via the contents API with SHA-retry."""
+    moved_uids: rows the Box promoted (spin → real task) or rescheduled this run —
+    they leave the mailbox too (and their baby steps), so Dash never finishes a
+    stale copy. Returns (ok, messages). Commits via the contents API with SHA-retry."""
     import base64
     msgs = []
     done_uids = {c.get("uid") for c in completions if c.get("uid")}
-    if not dash_adds and not done_uids:
+    moved = {u for u in moved_uids if u}
+    if not dash_adds and not done_uids and not moved:
         return True, msgs
     now = datetime.now(ZoneInfo("UTC"))
     for attempt in range(5):
@@ -1067,6 +1070,11 @@ def process_dash_mailbox(dash_adds, completions):
                 for i in gone:
                     done.append({"key": i["key"], "at": now.isoformat()})
                 msgs.append(f"  🧹 mailbox: {len(gone)} forwarded item(s) completed")
+        if moved:
+            mv = [i for i in items if (i.get("uid") in moved) or (isinstance(i.get("micro"), dict) and i["micro"].get("k") in moved)]
+            if mv:
+                items = [i for i in items if i not in mv]
+                msgs.append(f"  📅 mailbox: {len(mv)} forwarded item(s) moved/promoted in the Box — pulled back")
         # keep 'done' receipts 3 days (Box picks up baby-step ticks from them)
         cutoff = now.timestamp() - 3 * 86400
         def _ts(d):
@@ -1498,9 +1506,13 @@ def main():
     dash_adds = [a for a in adds if _is_dash_add(a)]
     adds = [a for a in adds if not _is_dash_add(a)]
     dash_ok = True
-    if dash_adds or completions:
+    moved_uids = []
+    for a in adds:
+        if isinstance(a.get("promote"), dict): moved_uids.append(a["promote"].get("fromUid"))
+        if isinstance(a.get("reschedule"), dict): moved_uids.append(a["reschedule"].get("uid"))
+    if dash_adds or completions or moved_uids:
         try:
-            dash_ok, dmsgs = process_dash_mailbox(dash_adds, completions)
+            dash_ok, dmsgs = process_dash_mailbox(dash_adds, completions, moved_uids)
             for m in dmsgs: print(m)
         except Exception as e:
             dash_ok = False
