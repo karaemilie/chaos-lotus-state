@@ -1,42 +1,9 @@
 {
   "completions": [],
-  "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ Figure out my Alaska surgery center bills",
-      "_addedAt": "2026-12-04T01:14:35.492Z",
-      "toDash": {
-        "key": "SPIN:1260",
-        "uid": "SPIN:1260",
-        "label": "Figure out my Alaska surgery center bills",
-        "kind": "spin_wheel",
-        "payload": {
-          "source": "SPIN_WHEEL",
-          "row": 42,
-          "label": "Figure out my Alaska surgery center bills",
-          "uid": "SPIN:1260"
-        }
-      },
-      "_ts": "2026-12-04T01:14:35.745Z"
-    },
-    {
-      "source": "PLUS_ADD",
-      "label": "Try jaidee site for Audible credits",
-      "_addedAt": "2026-12-04T06:57:08.802Z",
-      "newtask": {
-        "label": "Try jaidee site for Audible credits",
-        "start": "2026-12-15",
-        "category": "Personal",
-        "aw": 4,
-        "recType": "None",
-        "recValue": null
-      },
-      "_ts": "2026-12-04T06:57:08.960Z"
-    }
-  ],
-  "mirroredAt": "2026-12-04T06:57:09.319Z",
+  "adds": [],
+  "mirroredAt": "2026-12-04T06:57:23.653Z",
   "counts": {
     "completions": 0,
-    "adds": 2
+    "adds": 0
   }
 }
