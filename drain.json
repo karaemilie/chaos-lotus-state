@@ -1,28 +1,10 @@
 {
   "completions": [],
-  "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ ✨ Put on new tattoo",
-      "_addedAt": "2026-12-04T00:36:38.738Z",
-      "toDash": {
-        "key": "TASKS:12450",
-        "uid": "TASKS:12450",
-        "label": "✨ Put on new tattoo",
-        "kind": "tasks",
-        "payload": {
-          "source": "TASKS",
-          "id": 12450,
-          "label": "✨ Put on new tattoo",
-          "uid": "TASKS:12450"
-        }
-      },
-      "_ts": "2026-12-04T00:36:38.888Z"
-    }
-  ],
+  "adds": [],
   "mirroredAt": "2026-12-04T00:36:39.158Z",
   "counts": {
     "completions": 0,
     "adds": 1
-  }
+  },
+  "processedAt": "2026-12-04T00:39:48.785540+00:00"
 }
