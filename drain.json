@@ -45,11 +45,23 @@
         }
       },
       "_ts": "2026-12-04T00:58:28.236Z"
+    },
+    {
+      "source": "PLUS_ADD",
+      "label": "✨ Review Evan's bedtime & adjust melatonin timing 😴💊",
+      "_addedAt": "2026-12-04T00:58:54.647Z",
+      "reschedule": {
+        "uid": "TASKS:12067",
+        "id": 12067,
+        "label": "✨ Review Evan's bedtime & adjust melatonin timing 😴💊",
+        "start": "2027-01-04"
+      },
+      "_ts": "2026-12-04T00:58:54.776Z"
     }
   ],
-  "mirroredAt": "2026-12-04T00:58:28.487Z",
+  "mirroredAt": "2026-12-04T00:58:55.242Z",
   "counts": {
     "completions": 0,
-    "adds": 2
+    "adds": 3
   }
 }
