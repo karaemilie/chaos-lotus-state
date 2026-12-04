@@ -1,9 +1,28 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-04T01:14:10.293Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ Figure out my Alaska surgery center bills",
+      "_addedAt": "2026-12-04T01:14:35.492Z",
+      "toDash": {
+        "key": "SPIN:1260",
+        "uid": "SPIN:1260",
+        "label": "Figure out my Alaska surgery center bills",
+        "kind": "spin_wheel",
+        "payload": {
+          "source": "SPIN_WHEEL",
+          "row": 42,
+          "label": "Figure out my Alaska surgery center bills",
+          "uid": "SPIN:1260"
+        }
+      },
+      "_ts": "2026-12-04T01:14:35.745Z"
+    }
+  ],
+  "mirroredAt": "2026-12-04T01:14:36.003Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
