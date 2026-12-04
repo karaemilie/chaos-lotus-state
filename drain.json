@@ -96,11 +96,29 @@
         }
       },
       "_ts": "2026-12-04T00:59:10.421Z"
+    },
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ Look at parents budget :/",
+      "_addedAt": "2026-12-04T00:59:23.892Z",
+      "toDash": {
+        "key": "SPIN:1074",
+        "uid": "SPIN:1074",
+        "label": "Look at parents budget :/",
+        "kind": "spin_wheel",
+        "payload": {
+          "source": "SPIN_WHEEL",
+          "row": 19,
+          "label": "Look at parents budget :/",
+          "uid": "SPIN:1074"
+        }
+      },
+      "_ts": "2026-12-04T00:59:24.057Z"
     }
   ],
-  "mirroredAt": "2026-12-04T00:59:10.650Z",
+  "mirroredAt": "2026-12-04T00:59:24.310Z",
   "counts": {
     "completions": 0,
-    "adds": 5
+    "adds": 6
   }
 }
