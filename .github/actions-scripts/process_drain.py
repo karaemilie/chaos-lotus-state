@@ -1017,6 +1017,10 @@ DASH_INBOX_PATH = "dash_inbox.json"
 def _is_dash_add(a):
     return isinstance(a, dict) and any(isinstance(a.get(k), dict) for k in ("toDash", "dashDone", "dashRecall"))
 
+def _dash_add_key(a):
+    """Same identity key the worker uses for /add entries (see PLUS_ADD clearing)."""
+    return f"PLUS_ADD:{(a.get('label') or '').strip()}:{a.get('_addedAt', '')}"
+
 def process_dash_mailbox(dash_adds, completions, moved_uids=()):
     """Apply forward/done/recall ops + completion pruning to dash_inbox.json.
     moved_uids: rows the Box promoted (spin → real task) or rescheduled this run —
@@ -1045,7 +1049,9 @@ def process_dash_mailbox(dash_adds, completions, moved_uids=()):
         for a in dash_adds:
             if isinstance(a.get("toDash"), dict):
                 t = a["toDash"]; k = t.get("key")
-                if k and k not in keys and (t.get("label") or "").strip():
+                sent = a.get("_addedAt") or ""
+                stale = any(d.get("key") == k and (d.get("at") or "") >= sent.replace("Z", "+00:00") for d in done)
+                if k and k not in keys and not stale and (t.get("label") or "").strip():
                     items.append({"key": k, "uid": t.get("uid"), "label": t["label"].strip(),
                                   "kind": t.get("kind"), "payload": t.get("payload"), "micro": t.get("micro"),
                                   "parent": t.get("parent"), "next": t.get("next") if isinstance(t.get("next"), list) else [],
@@ -1531,6 +1537,8 @@ def main():
                 with open(DRAIN_PATH, "w") as f:
                     json.dump(drain, f, indent=2)
                 print(f"📮 Filed {len(dash_adds)} Dash mailbox op(s); drain cleared")
+                st, res = call_worker_clear_uids([_dash_add_key(a) for a in dash_adds])
+                print(f"   🧹 worker /clear-uids for mailbox ops: {st} {res}")
             return
         print("✨ Drain is empty — exiting cleanly")
         return
@@ -1813,7 +1821,8 @@ def main():
     #    - every ADD we filed to the SPIN WHEEL sheet (so KV stops re-mirroring
     #      it — otherwise a filed add lingers as a ghost and can re-fire)
     #    - everything chat-side flagged via drain.json's `pendingClear` field
-    all_clear_uids = list(set(processed_uids) | set(processed_add_keys) | set(pending_clear_from_chat))
+    dash_clear = [_dash_add_key(a) for a in dash_adds] if (dash_adds and dash_ok) else []
+    all_clear_uids = list(set(processed_uids) | set(processed_add_keys) | set(pending_clear_from_chat) | set(dash_clear))
 
     if all_clear_uids:
         print(f"\n🧹 Calling worker /clear-uids for {len(all_clear_uids)} uid(s):")
