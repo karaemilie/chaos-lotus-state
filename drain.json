@@ -1,9 +1,29 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-04T00:51:55.085Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ ✨ Recharge my twinkle stars ✨🔋",
+      "_addedAt": "2026-12-04T00:57:46.601Z",
+      "toDash": {
+        "key": "TASKS:12453",
+        "uid": "TASKS:12453",
+        "label": "✨ Recharge my twinkle stars ✨🔋",
+        "kind": "tasks",
+        "payload": {
+          "source": "TASKS",
+          "id": 12453,
+          "row": 430,
+          "label": "✨ Recharge my twinkle stars ✨🔋",
+          "uid": "TASKS:12453"
+        }
+      },
+      "_ts": "2026-12-04T00:57:46.743Z"
+    }
+  ],
+  "mirroredAt": "2026-12-04T00:57:47.011Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
