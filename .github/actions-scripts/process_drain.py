@@ -1049,6 +1049,7 @@ def process_dash_mailbox(dash_adds, completions, moved_uids=()):
                     items.append({"key": k, "uid": t.get("uid"), "label": t["label"].strip(),
                                   "kind": t.get("kind"), "payload": t.get("payload"), "micro": t.get("micro"),
                                   "parent": t.get("parent"), "next": t.get("next") if isinstance(t.get("next"), list) else [],
+                                  "parentPayload": t.get("parentPayload") if isinstance(t.get("parentPayload"), dict) else None,
                                   "sentAt": a.get("_addedAt") or now.isoformat()})
                     keys.add(k); msgs.append(f"  ➡️  to Dash: {t['label'][:50]}")
             elif isinstance(a.get("dashDone"), dict):
@@ -1064,7 +1065,8 @@ def process_dash_mailbox(dash_adds, completions, moved_uids=()):
                 k = a["dashRecall"].get("key")
                 items = [i for i in items if i["key"] != k]; msgs.append(f"  ↩️  recalled from Dash: {k}")
         if done_uids:
-            gone = [i for i in items if i.get("uid") and i["uid"] in done_uids]
+            gone = [i for i in items if (i.get("uid") and i["uid"] in done_uids)
+                    or (isinstance(i.get("micro"), dict) and i["micro"].get("k") in done_uids)]   # parent done → its steps go too
             if gone:
                 items = [i for i in items if i not in gone]
                 for i in gone:
