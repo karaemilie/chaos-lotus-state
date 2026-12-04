@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "TASKS",
+      "id": 12419,
+      "row": 399,
+      "label": "✨ Pay Linda, Lindsey & Miriam for the week!",
+      "uid": "TASKS:12419",
+      "_ts": "2026-12-04T10:12:31.539Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-04T10:02:10.687Z",
+  "mirroredAt": "2026-12-04T10:12:31.764Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-04T10:02:11.955044+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12457"
-  ]
+  }
 }
