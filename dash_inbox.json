@@ -42,24 +42,6 @@
       "sentAt": "2026-12-04T00:58:28.087Z"
     },
     {
-      "key": "TASKS:12419",
-      "uid": "TASKS:12419",
-      "label": "\u2728 Pay Linda, Lindsey & Miriam for the week!",
-      "kind": "tasks",
-      "payload": {
-        "source": "TASKS",
-        "id": 12419,
-        "row": 399,
-        "label": "\u2728 Pay Linda, Lindsey & Miriam for the week!",
-        "uid": "TASKS:12419"
-      },
-      "micro": null,
-      "parent": null,
-      "next": [],
-      "parentPayload": null,
-      "sentAt": "2026-12-04T00:59:03.019Z"
-    },
-    {
       "key": "ZONES:57",
       "uid": "ZONES:57",
       "label": "\ud83e\uddfa Basement Bar",
@@ -121,7 +103,11 @@
     {
       "key": "TASKS:12450",
       "at": "2026-12-04T00:51:50.151134+00:00"
+    },
+    {
+      "key": "TASKS:12419",
+      "at": "2026-12-04T10:12:42.008820+00:00"
     }
   ],
-  "updated": "2026-12-04T06:57:19.685134+00:00"
+  "updated": "2026-12-04T10:12:42.008820+00:00"
 }
