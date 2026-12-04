@@ -76,11 +76,31 @@
         }
       },
       "_ts": "2026-12-04T00:59:03.158Z"
+    },
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ 🧺 Basement Bar",
+      "_addedAt": "2026-12-04T00:59:10.263Z",
+      "toDash": {
+        "key": "ZONES:57",
+        "uid": "ZONES:57",
+        "label": "🧺 Basement Bar",
+        "kind": "zones",
+        "payload": {
+          "source": "ZONES",
+          "row": 59,
+          "zid": 57,
+          "floor": "Basement",
+          "label": "🧺 Basement Bar",
+          "uid": "ZONES:57"
+        }
+      },
+      "_ts": "2026-12-04T00:59:10.421Z"
     }
   ],
-  "mirroredAt": "2026-12-04T00:59:03.382Z",
+  "mirroredAt": "2026-12-04T00:59:10.650Z",
   "counts": {
     "completions": 0,
-    "adds": 4
+    "adds": 5
   }
 }
