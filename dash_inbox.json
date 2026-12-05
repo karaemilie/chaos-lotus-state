@@ -42,25 +42,6 @@
       "sentAt": "2026-12-04T00:58:28.087Z"
     },
     {
-      "key": "ZONES:57",
-      "uid": "ZONES:57",
-      "label": "\ud83e\uddfa Basement Bar",
-      "kind": "zones",
-      "payload": {
-        "source": "ZONES",
-        "row": 59,
-        "zid": 57,
-        "floor": "Basement",
-        "label": "\ud83e\uddfa Basement Bar",
-        "uid": "ZONES:57"
-      },
-      "micro": null,
-      "parent": null,
-      "next": [],
-      "parentPayload": null,
-      "sentAt": "2026-12-04T00:59:10.263Z"
-    },
-    {
       "key": "SPIN:1074",
       "uid": "SPIN:1074",
       "label": "Look at parents budget :/",
@@ -160,7 +141,11 @@
     {
       "key": "TASKS:12419",
       "at": "2026-12-04T10:12:42.008820+00:00"
+    },
+    {
+      "key": "ZONES:57",
+      "at": "2026-12-05T08:38:46.251191+00:00"
     }
   ],
-  "updated": "2026-12-05T08:04:54.394302+00:00"
+  "updated": "2026-12-05T08:38:46.251191+00:00"
 }
