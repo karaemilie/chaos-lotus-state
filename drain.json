@@ -1,9 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 59,
+      "zid": 57,
+      "floor": "Basement",
+      "label": "🧺 Basement Bar",
+      "uid": "ZONES:57",
+      "_ts": "2026-12-05T08:38:26.265Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-05T08:04:55.989Z",
+  "mirroredAt": "2026-12-05T08:38:26.490Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
   }
 }
