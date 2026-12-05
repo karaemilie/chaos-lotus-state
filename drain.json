@@ -1,30 +1,9 @@
 {
   "completions": [],
-  "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ 🧺 Main Floor Living",
-      "_addedAt": "2026-12-05T08:04:08.375Z",
-      "toDash": {
-        "key": "ZONES:26",
-        "uid": "ZONES:26",
-        "label": "🧺 Main Floor Living",
-        "kind": "zones",
-        "payload": {
-          "source": "ZONES",
-          "row": 27,
-          "zid": 26,
-          "floor": "Main Floor",
-          "label": "🧺 Main Floor Living",
-          "uid": "ZONES:26"
-        }
-      },
-      "_ts": "2026-12-05T08:04:08.496Z"
-    }
-  ],
-  "mirroredAt": "2026-12-05T08:04:11.799Z",
+  "adds": [],
+  "mirroredAt": "2026-12-05T08:04:55.989Z",
   "counts": {
     "completions": 0,
-    "adds": 1
+    "adds": 0
   }
 }
