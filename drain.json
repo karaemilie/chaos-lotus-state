@@ -28,11 +28,28 @@
         }
       },
       "_ts": "2026-12-05T08:03:45.986Z"
+    },
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ 🏠 Throw out pantry food",
+      "_addedAt": "2026-12-05T08:03:56.111Z",
+      "toDash": {
+        "key": "MAINTENANCE:145",
+        "uid": "MAINTENANCE:145",
+        "label": "🏠 Throw out pantry food",
+        "kind": "maintenance",
+        "payload": {
+          "source": "MAINTENANCE",
+          "label": "🏠 Throw out pantry food",
+          "uid": "MAINTENANCE:145"
+        }
+      },
+      "_ts": "2026-12-05T08:03:56.222Z"
     }
   ],
-  "mirroredAt": "2026-12-05T08:03:46.205Z",
+  "mirroredAt": "2026-12-05T08:03:56.472Z",
   "counts": {
     "completions": 1,
-    "adds": 1
+    "adds": 2
   }
 }
