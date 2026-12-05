@@ -1010,14 +1010,6 @@
       "uid": "ZONES:58"
     },
     {
-      "source": "MAINTENANCE",
-      "mid": 144,
-      "label": "\ud83c\udfe0 Wash my bathroom rugs",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Wash my bathroom rugs",
-      "uid": "MAINTENANCE:144"
-    },
-    {
       "source": "ZONES",
       "zid": 81,
       "floor": "Personal",
@@ -1091,10 +1083,18 @@
       "cat": "Business",
       "critical": false,
       "uid": "TASKS:12441"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 145,
+      "label": "\ud83c\udfe0 Throw out pantry food",
+      "emoji": "\ud83c\udfe0",
+      "taskName": "Throw out pantry food",
+      "uid": "MAINTENANCE:145"
     }
   ],
-  "version": 3584,
-  "updated": "2026-12-04T10:12:43.935456+00:00",
+  "version": 3585,
+  "updated": "2026-12-05T06:48:04.017583+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 39,
