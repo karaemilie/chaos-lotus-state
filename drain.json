@@ -1,13 +1,38 @@
 {
-  "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-05T08:03:41.352Z",
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 13,
+      "floor": "Upstairs",
+      "label": "🧺 Stair Basket",
+      "uid": "ZONES:13",
+      "_ts": "2026-12-05T08:03:24.337Z"
+    }
+  ],
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ 🌱 Main floor Down Low",
+      "_addedAt": "2026-12-05T08:03:45.880Z",
+      "toDash": {
+        "key": "ZONES:75",
+        "uid": "ZONES:75",
+        "label": "🌱 Main floor Down Low",
+        "kind": "zones",
+        "payload": {
+          "source": "ZONES",
+          "zid": 75,
+          "floor": "Plant",
+          "label": "🌱 Main floor Down Low",
+          "uid": "ZONES:75"
+        }
+      },
+      "_ts": "2026-12-05T08:03:45.986Z"
+    }
+  ],
+  "mirroredAt": "2026-12-05T08:03:46.205Z",
   "counts": {
-    "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-05T08:03:42.507412+00:00",
-  "lastAutoProcessed": [
-    "ZONES:13"
-  ]
+    "completions": 1,
+    "adds": 1
+  }
 }
