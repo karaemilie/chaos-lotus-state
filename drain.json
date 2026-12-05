@@ -1,13 +1,16 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "MAINTENANCE",
+      "label": "🏠 Wash my bathroom rugs",
+      "uid": "MAINTENANCE:144",
+      "_ts": "2026-12-05T06:47:52.717Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-04T10:12:47.208Z",
+  "mirroredAt": "2026-12-05T06:47:52.950Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-04T10:12:48.646231+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12419"
-  ]
+  }
 }
