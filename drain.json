@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 13,
+      "floor": "Upstairs",
+      "label": "🧺 Stair Basket",
+      "uid": "ZONES:13",
+      "_ts": "2026-12-05T08:03:24.337Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-05T06:48:05.290Z",
+  "mirroredAt": "2026-12-05T08:03:24.604Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-05T06:48:06.466696+00:00",
-  "lastAutoProcessed": [
-    "MAINTENANCE:144"
-  ]
+  }
 }
