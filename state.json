@@ -336,16 +336,6 @@
       "uid": "SPIN:1296"
     },
     {
-      "source": "ZONES",
-      "zid": 57,
-      "floor": "Basement",
-      "row": 59,
-      "label": "\ud83e\uddfa Basement Bar",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Basement Bar",
-      "uid": "ZONES:57"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1082,
       "row": 20,
@@ -1091,10 +1081,19 @@
       "emoji": "\ud83e\uddfa",
       "zoneName": "Upstairs Hallway",
       "uid": "ZONES:14"
+    },
+    {
+      "source": "ZONES",
+      "zid": 42,
+      "floor": "Basement",
+      "label": "\ud83e\uddfa Basement Foyer",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "Basement Foyer",
+      "uid": "ZONES:42"
     }
   ],
-  "version": 3587,
-  "updated": "2026-12-05T08:04:09.444655+00:00",
+  "version": 3588,
+  "updated": "2026-12-05T08:38:50.087146+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 39,
