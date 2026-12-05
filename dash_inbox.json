@@ -127,6 +127,25 @@
       "next": [],
       "parentPayload": null,
       "sentAt": "2026-12-05T08:03:56.111Z"
+    },
+    {
+      "key": "ZONES:26",
+      "uid": "ZONES:26",
+      "label": "\ud83e\uddfa Main Floor Living",
+      "kind": "zones",
+      "payload": {
+        "source": "ZONES",
+        "row": 27,
+        "zid": 26,
+        "floor": "Main Floor",
+        "label": "\ud83e\uddfa Main Floor Living",
+        "uid": "ZONES:26"
+      },
+      "micro": null,
+      "parent": null,
+      "next": [],
+      "parentPayload": null,
+      "sentAt": "2026-12-05T08:04:08.375Z"
     }
   ],
   "done": [
@@ -143,5 +162,5 @@
       "at": "2026-12-04T10:12:42.008820+00:00"
     }
   ],
-  "updated": "2026-12-05T08:04:06.100353+00:00"
+  "updated": "2026-12-05T08:04:54.394302+00:00"
 }
