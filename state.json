@@ -898,16 +898,6 @@
     },
     {
       "source": "ZONES",
-      "zid": 82,
-      "floor": "Personal",
-      "row": 85,
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Dermaplane",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Dermaplane",
-      "uid": "ZONES:82"
-    },
-    {
-      "source": "ZONES",
       "zid": 42,
       "floor": "Basement",
       "row": 44,
@@ -1077,10 +1067,19 @@
       "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
       "zoneName": "Retainer",
       "uid": "ZONES:83"
+    },
+    {
+      "source": "ZONES",
+      "zid": 84,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Hand Care & Mani",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Hand Care & Mani",
+      "uid": "ZONES:84"
     }
   ],
-  "version": 3603,
-  "updated": "2026-12-08T08:55:57.477171+00:00",
+  "version": 3604,
+  "updated": "2026-12-08T08:56:45.694454+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 35,
