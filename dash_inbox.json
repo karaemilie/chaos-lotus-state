@@ -94,22 +94,6 @@
       "sentAt": "2026-12-05T08:03:45.880Z"
     },
     {
-      "key": "MAINTENANCE:145",
-      "uid": "MAINTENANCE:145",
-      "label": "\ud83c\udfe0 Throw out pantry food",
-      "kind": "maintenance",
-      "payload": {
-        "source": "MAINTENANCE",
-        "label": "\ud83c\udfe0 Throw out pantry food",
-        "uid": "MAINTENANCE:145"
-      },
-      "micro": null,
-      "parent": null,
-      "next": [],
-      "parentPayload": null,
-      "sentAt": "2026-12-05T08:03:56.111Z"
-    },
-    {
       "key": "ZONES:26",
       "uid": "ZONES:26",
       "label": "\ud83e\uddfa Main Floor Living",
@@ -133,7 +117,11 @@
     {
       "key": "ZONES:57",
       "at": "2026-12-05T08:38:46.251191+00:00"
+    },
+    {
+      "key": "MAINTENANCE:145",
+      "at": "2026-12-08T01:07:23.699030+00:00"
     }
   ],
-  "updated": "2026-12-08T00:32:30.873361+00:00"
+  "updated": "2026-12-08T01:07:23.699030+00:00"
 }
