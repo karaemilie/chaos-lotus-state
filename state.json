@@ -64,16 +64,6 @@
       "uid": "SPIN:839"
     },
     {
-      "source": "ZONES",
-      "zid": 75,
-      "floor": "Plant",
-      "row": 78,
-      "label": "\ud83c\udf31 Main floor Down Low",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Main floor Down Low",
-      "uid": "ZONES:75"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1013,
       "row": 10,
@@ -1080,10 +1070,19 @@
       "emoji": "\ud83c\udfe0",
       "taskName": "Shake out the entry rug",
       "uid": "MAINTENANCE:146"
+    },
+    {
+      "source": "ZONES",
+      "zid": 80,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Hallway",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Hallway",
+      "uid": "ZONES:80"
     }
   ],
-  "version": 3600,
-  "updated": "2026-12-08T01:09:37.845002+00:00",
+  "version": 3601,
+  "updated": "2026-12-08T06:24:20.084684+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 35,
