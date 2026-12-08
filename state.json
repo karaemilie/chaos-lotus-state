@@ -1018,16 +1018,6 @@
       "uid": "SPIN:1296"
     },
     {
-      "source": "ZONES",
-      "zid": 81,
-      "floor": "Personal",
-      "row": 84,
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Face Exfoliation",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Face Exfoliation",
-      "uid": "ZONES:81"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1242,
       "row": 39,
@@ -1078,10 +1068,19 @@
       "emoji": "\ud83e\uddfa",
       "zoneName": "Main Floor Family",
       "uid": "ZONES:27"
+    },
+    {
+      "source": "ZONES",
+      "zid": 83,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Retainer",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Retainer",
+      "uid": "ZONES:83"
     }
   ],
-  "version": 3602,
-  "updated": "2026-12-08T06:35:12.101982+00:00",
+  "version": 3603,
+  "updated": "2026-12-08T08:55:57.477171+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 35,
