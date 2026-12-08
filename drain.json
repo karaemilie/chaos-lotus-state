@@ -1,16 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-05T08:38:53.484Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Organize window cleaning for spring",
+      "_addedAt": "2026-12-08T00:07:24.059Z",
+      "newtask": {
+        "label": "Organize window cleaning for spring",
+        "start": "2027-05-07",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-08T00:07:24.228Z"
+    }
+  ],
+  "mirroredAt": "2026-12-08T00:07:24.477Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-05T08:38:54.657119+00:00",
-  "lastAutoProcessed": [
-    "ZONES:57"
-  ],
-  "autoReset": [
-    "Basement"
-  ]
+    "adds": 1
+  }
 }
