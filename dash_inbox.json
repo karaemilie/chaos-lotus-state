@@ -58,24 +58,6 @@
       "sentAt": "2026-12-04T01:14:35.492Z"
     },
     {
-      "key": "ZONES:75",
-      "uid": "ZONES:75",
-      "label": "\ud83c\udf31 Main floor Down Low",
-      "kind": "zones",
-      "payload": {
-        "source": "ZONES",
-        "zid": 75,
-        "floor": "Plant",
-        "label": "\ud83c\udf31 Main floor Down Low",
-        "uid": "ZONES:75"
-      },
-      "micro": null,
-      "parent": null,
-      "next": [],
-      "parentPayload": null,
-      "sentAt": "2026-12-05T08:03:45.880Z"
-    },
-    {
       "key": "ZONES:26",
       "uid": "ZONES:26",
       "label": "\ud83e\uddfa Main Floor Living",
@@ -107,7 +89,11 @@
     {
       "key": "TASKS:12453",
       "at": "2026-12-08T01:09:35.750380+00:00"
+    },
+    {
+      "key": "ZONES:75",
+      "at": "2026-12-08T06:24:15.494438+00:00"
     }
   ],
-  "updated": "2026-12-08T01:09:35.750380+00:00"
+  "updated": "2026-12-08T06:24:15.494438+00:00"
 }
