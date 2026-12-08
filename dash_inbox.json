@@ -1,24 +1,6 @@
 {
   "items": [
     {
-      "key": "TASKS:12453",
-      "uid": "TASKS:12453",
-      "label": "\u2728 Recharge my twinkle stars \u2728\ud83d\udd0b",
-      "kind": "tasks",
-      "payload": {
-        "source": "TASKS",
-        "id": 12453,
-        "row": 430,
-        "label": "\u2728 Recharge my twinkle stars \u2728\ud83d\udd0b",
-        "uid": "TASKS:12453"
-      },
-      "micro": null,
-      "parent": null,
-      "next": [],
-      "parentPayload": null,
-      "sentAt": "2026-12-04T00:57:46.601Z"
-    },
-    {
       "key": "MICRO:SPIN:1191:7jz7i0",
       "uid": null,
       "label": "Find all my 12 volt Makita batteries",
@@ -121,7 +103,11 @@
     {
       "key": "MAINTENANCE:145",
       "at": "2026-12-08T01:07:23.699030+00:00"
+    },
+    {
+      "key": "TASKS:12453",
+      "at": "2026-12-08T01:09:35.750380+00:00"
     }
   ],
-  "updated": "2026-12-08T01:07:23.699030+00:00"
+  "updated": "2026-12-08T01:09:35.750380+00:00"
 }
