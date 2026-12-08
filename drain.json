@@ -1,13 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-08T01:09:41.207Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Eval six month cat food storage (how much per week, & are refills on correct schedule",
+      "_addedAt": "2026-12-08T04:44:14.643Z",
+      "newtask": {
+        "label": "Eval six month cat food storage (how much per week, & are refills on correct schedule",
+        "start": "2027-02-07",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-08T04:44:14.783Z"
+    }
+  ],
+  "mirroredAt": "2026-12-08T04:44:15.032Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-08T01:09:42.624226+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12453"
-  ]
+    "adds": 1
+  }
 }
