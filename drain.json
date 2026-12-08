@@ -10,10 +10,30 @@
       "_ts": "2026-12-08T00:52:43.931Z"
     }
   ],
-  "adds": [],
-  "mirroredAt": "2026-12-08T00:52:44.194Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ 💸 Look into group pricing for Claude subscription",
+      "_addedAt": "2026-12-08T00:52:47.392Z",
+      "toDash": {
+        "key": "TASKS:10599",
+        "uid": "TASKS:10599",
+        "label": "💸 Look into group pricing for Claude subscription",
+        "kind": "tasks",
+        "payload": {
+          "source": "TASKS",
+          "id": 10599,
+          "row": 95,
+          "label": "💸 Look into group pricing for Claude subscription",
+          "uid": "TASKS:10599"
+        }
+      },
+      "_ts": "2026-12-08T00:52:47.526Z"
+    }
+  ],
+  "mirroredAt": "2026-12-08T00:52:47.748Z",
   "counts": {
     "completions": 1,
-    "adds": 0
+    "adds": 1
   }
 }
