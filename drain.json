@@ -1,44 +1,6 @@
 {
-  "completions": [
-    {
-      "source": "ZONES",
-      "row": 80,
-      "zid": 77,
-      "floor": "Plant",
-      "label": "🌱 Corner Nook B",
-      "uid": "ZONES:77",
-      "_ts": "2026-12-08T00:52:43.931Z"
-    }
-  ],
+  "completions": [],
   "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ 💸 Look into group pricing for Claude subscription",
-      "_addedAt": "2026-12-08T00:52:47.392Z",
-      "toDash": {
-        "key": "TASKS:10599",
-        "uid": "TASKS:10599",
-        "label": "💸 Look into group pricing for Claude subscription",
-        "kind": "tasks",
-        "payload": {
-          "source": "TASKS",
-          "id": 10599,
-          "row": 95,
-          "label": "💸 Look into group pricing for Claude subscription",
-          "uid": "TASKS:10599"
-        }
-      },
-      "_ts": "2026-12-08T00:52:47.526Z"
-    },
-    {
-      "source": "PLUS_ADD",
-      "label": "↩️ 💸 Look into group pricing for Claude subscription",
-      "_addedAt": "2026-12-08T00:52:54.738Z",
-      "dashRecall": {
-        "key": "TASKS:10599"
-      },
-      "_ts": "2026-12-08T00:52:54.901Z"
-    },
     {
       "source": "PLUS_ADD",
       "label": "💸 Look into group pricing for Claude subscription",
@@ -52,9 +14,9 @@
       "_ts": "2026-12-08T00:53:35.992Z"
     }
   ],
-  "mirroredAt": "2026-12-08T00:53:36.260Z",
+  "mirroredAt": "2026-12-08T00:53:41.533Z",
   "counts": {
-    "completions": 1,
-    "adds": 3
+    "completions": 0,
+    "adds": 1
   }
 }
