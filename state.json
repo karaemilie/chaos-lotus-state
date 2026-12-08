@@ -943,19 +943,6 @@
       "uid": "TASKS:11581"
     },
     {
-      "source": "TASKS",
-      "id": 12367,
-      "label": "\u2728 Pay rents (Matt, Bentley & Genevieve) \ud83c\udfe0\ud83d\udcb8 *use Genevieve's Venmo for hers*",
-      "aw": 3,
-      "pri": "Medium",
-      "dur": 15,
-      "ml": "Medium",
-      "proj": null,
-      "cat": "Finance",
-      "critical": false,
-      "uid": "TASKS:12367"
-    },
-    {
       "source": "ZONES",
       "zid": 91,
       "floor": "Digital",
@@ -984,19 +971,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12383,
-      "label": "\u2728 Pick new book from Audible / Kindle Unlimited partnership \ud83d\udcda\ud83c\udfa7",
-      "aw": 5,
-      "pri": "Medium",
-      "dur": 10,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:12383"
-    },
-    {
-      "source": "TASKS",
       "id": 12353,
       "label": "\u2728 Monthly Beast trim: archive old COMPLETED data \ud83d\uddd1\ufe0f\ud83d\udce6",
       "aw": 4,
@@ -1016,15 +990,6 @@
       "emoji": "\ud83c\udf31",
       "zoneName": "Main floor Down Low",
       "uid": "ZONES:75"
-    },
-    {
-      "source": "ZONES",
-      "zid": 76,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Corner Nook A",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Corner Nook A",
-      "uid": "ZONES:76"
     },
     {
       "source": "TASKS",
@@ -1116,13 +1081,22 @@
       "cat": "Home",
       "critical": false,
       "uid": "TASKS:12485"
+    },
+    {
+      "source": "ZONES",
+      "zid": 77,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Corner Nook B",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Corner Nook B",
+      "uid": "ZONES:77"
     }
   ],
-  "version": 3590,
-  "updated": "2026-12-08T00:33:21.463004+00:00",
+  "version": 3591,
+  "updated": "2026-12-08T00:34:12.836239+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 41,
+    "TASKS": 39,
     "COURAGE": 4,
     "ZONES": 8,
     "MAINTENANCE": 2
