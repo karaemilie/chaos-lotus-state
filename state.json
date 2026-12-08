@@ -1076,12 +1076,19 @@
       "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
       "zoneName": "Hand Care & Mani",
       "uid": "ZONES:84"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "row": 1374,
+      "sid": 1374,
+      "label": "Call & schedule Evan a growth check for January",
+      "uid": "SPIN_WHEEL:1374"
     }
   ],
-  "version": 3604,
-  "updated": "2026-12-08T08:56:45.694454+00:00",
+  "version": 3605,
+  "updated": "2026-12-08T09:50:54.479920+00:00",
   "buckets": {
-    "SPIN_WHEEL": 63,
+    "SPIN_WHEEL": 64,
     "TASKS": 35,
     "ZONES": 9,
     "COURAGE": 4,
