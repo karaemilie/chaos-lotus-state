@@ -785,16 +785,6 @@
       "uid": "TASKS:12352"
     },
     {
-      "source": "ZONES",
-      "zid": 26,
-      "floor": "Main Floor",
-      "row": 27,
-      "label": "\ud83e\uddfa Main Floor Living",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Main Floor Living",
-      "uid": "ZONES:26"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1032,
       "row": 13,
@@ -1079,10 +1069,19 @@
       "emoji": "\ud83c\udf31",
       "zoneName": "Hallway",
       "uid": "ZONES:80"
+    },
+    {
+      "source": "ZONES",
+      "zid": 27,
+      "floor": "Main Floor",
+      "label": "\ud83e\uddfa Main Floor Family",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "Main Floor Family",
+      "uid": "ZONES:27"
     }
   ],
-  "version": 3601,
-  "updated": "2026-12-08T06:24:20.084684+00:00",
+  "version": 3602,
+  "updated": "2026-12-08T06:35:12.101982+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 35,
