@@ -527,20 +527,6 @@
       "uid": "TASKS:12448"
     },
     {
-      "source": "TASKS",
-      "id": 12445,
-      "row": 407,
-      "label": "\u2728 Refill vitamin boxes for Lincoln & Evan \ud83d\udc8a",
-      "aw": 5,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Family/Education",
-      "critical": false,
-      "uid": "TASKS:12445"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1147,
       "row": 25,
@@ -1122,11 +1108,11 @@
       "uid": "TASKS:11216"
     }
   ],
-  "version": 3595,
-  "updated": "2026-12-08T00:35:24.370587+00:00",
+  "version": 3596,
+  "updated": "2026-12-08T00:41:50.529175+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 38,
+    "TASKS": 37,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
