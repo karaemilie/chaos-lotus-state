@@ -1,161 +1,35 @@
 {
   "tasks": [
     {
-      "source": "SPIN_WHEEL",
-      "sid": 1227,
-      "row": 35,
-      "label": "Sell bunk bed A",
-      "uid": "SPIN:1227"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 337,
-      "row": 2,
-      "label": "Log into Higgsfield on computer**",
-      "uid": "SPIN:337"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1283,
-      "row": 44,
-      "label": "Set up Home Assistant",
-      "uid": "SPIN:1283"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1333,
-      "row": 53,
-      "label": "Steam the curtains",
-      "uid": "SPIN:1333"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 839,
-      "row": 5,
-      "label": "Fill a grout & caulk bin in garage, and a drywall & mud one",
-      "uid": "SPIN:839"
-    },
-    {
       "source": "TASKS",
-      "id": 10436,
-      "row": 81,
-      "label": "\u2728 Add solo & ensemble to calendar, find group & solo pieces",
+      "id": 12461,
+      "row": 421,
+      "label": "✨ Saturday Review: Audit overdue/stale tasks & redistribute for the week ahead 📋⚖️",
       "aw": 4,
       "pri": "High",
       "dur": 30,
       "ml": "Medium",
       "proj": null,
-      "cat": "Education",
+      "cat": "Personal",
       "critical": false,
-      "uid": "TASKS:10436"
-    },
-    {
-      "source": "COURAGE",
-      "parentId": 10009,
-      "parentRow": 2,
-      "parentLabel": "Restart 529 contributions - Bentley",
-      "stepIndex": 0,
-      "aw": 2,
-      "due": "2026-07-06",
-      "label": "\ud83d\udd25 Restart 529 contributions - Bentley",
-      "emoji": "\ud83d\udd25",
-      "uid": "COURAGE:10009:0"
+      "uid": "TASKS:12461"
     },
     {
       "source": "SPIN_WHEEL",
-      "sid": 1321,
-      "row": 52,
-      "label": "Send Christina a few VINs",
-      "uid": "SPIN:1321"
+      "sid": 952,
+      "row": 7,
+      "label": "KitchenAid vrs GE - find YouTube reviews",
+      "uid": "SPIN:952"
     },
     {
-      "source": "TASKS",
-      "id": 12453,
-      "row": 430,
-      "label": "\u2728 Recharge my twinkle stars \u2728\ud83d\udd0b",
-      "aw": 6,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12453"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1208,
-      "row": 34,
-      "label": "Try to fix Jake ticket back to FL Christmas break",
-      "uid": "SPIN:1208"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1070,
-      "row": 18,
-      "label": "Submit for Evan voice lessons Sept!",
-      "uid": "SPIN:1070"
-    },
-    {
-      "source": "COURAGE",
-      "parentId": 11217,
-      "parentRow": 135,
-      "parentLabel": "Check PFD statuses for everyone (Bentley, Jake, Genevieve)",
-      "stepIndex": 0,
-      "aw": 2,
-      "due": "2026-06-24",
-      "label": "\ud83d\udd25 Check PFD statuses for everyone (Bentley, Jake, Genevieve)",
-      "emoji": "\ud83d\udd25",
-      "uid": "COURAGE:11217:0"
-    },
-    {
-      "source": "TASKS",
-      "id": 12351,
-      "row": 358,
-      "label": "\u2728 Plan for Tim's Delta companion ticket \ud83d\udcdd",
-      "aw": 4,
-      "pri": "Medium",
-      "dur": 15,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12351"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1013,
-      "row": 10,
-      "label": "MSG for Jake re: trumpet!! B",
-      "uid": "SPIN:1013"
-    },
-    {
-      "source": "TASKS",
-      "id": 11987,
-      "row": 236,
-      "label": "\u2728 Work on kids education planning projects \ud83d\udcda",
-      "aw": 5,
-      "pri": "Soon",
-      "dur": 45,
-      "ml": "Medium",
-      "proj": "Homeschool Admin",
-      "cat": "Education",
-      "critical": false,
-      "uid": "TASKS:11987"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1191,
-      "row": 33,
-      "label": "Super sweeper for the vehicles",
-      "uid": "SPIN:1191"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1030,
-      "row": 12,
-      "label": "Research local pediatric endocrinologists",
-      "uid": "SPIN:1030"
+      "source": "ZONES",
+      "zid": 42,
+      "floor": "Basement",
+      "row": 44,
+      "label": "🧺 Basement Foyer",
+      "emoji": "🧺",
+      "zoneName": "Basement Foyer",
+      "uid": "ZONES:42"
     },
     {
       "source": "SPIN_WHEEL",
@@ -166,472 +40,23 @@
     },
     {
       "source": "SPIN_WHEEL",
-      "sid": 484,
-      "row": 3,
-      "label": "Setup email forward.net **",
-      "uid": "SPIN:484"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1242,
-      "row": 40,
-      "label": "Set up AP Econ study plan",
-      "uid": "SPIN:1242"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1334,
-      "row": 54,
-      "label": "Glass claim - call",
-      "uid": "SPIN:1334"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1238,
-      "row": 39,
-      "label": "Set up miter saw for cutting rainbow tile! **",
-      "uid": "SPIN:1238"
+      "sid": 1147,
+      "row": 25,
+      "label": "Measure Mom’s shirts",
+      "uid": "SPIN:1147"
     },
     {
       "source": "SPIN_WHEEL",
       "sid": 1336,
-      "row": 55,
+      "row": 52,
       "label": "Christmas tix Jake both way change",
       "uid": "SPIN:1336"
     },
     {
       "source": "TASKS",
-      "id": 11216,
-      "row": 134,
-      "label": "\ud83d\udc38 Check status of document gathering for PFDs \ud83d\udcdd",
-      "emoji": "\ud83d\udc38",
-      "aw": 2,
-      "specialZone": "Frog",
-      "uid": "TASKS:11216"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1260,
-      "row": 42,
-      "label": "Figure out my Alaska surgery center bills",
-      "uid": "SPIN:1260"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1150,
-      "row": 26,
-      "label": "Consider pulling boys to cash 529s",
-      "uid": "SPIN:1150"
-    },
-    {
-      "source": "TASKS",
-      "id": 12026,
-      "row": 242,
-      "label": "\u2728 Replace cat fountain filters \ud83d\udc31\ud83d\udca7",
-      "aw": 4,
-      "pri": "Soon",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12026"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 505,
-      "row": 4,
-      "label": "Compare birch pieces to diagram",
-      "uid": "SPIN:505"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1254,
-      "row": 41,
-      "label": "Next library door hing",
-      "uid": "SPIN:1254"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1069,
-      "row": 17,
-      "label": "Submit for Freya bill",
-      "uid": "SPIN:1069"
-    },
-    {
-      "source": "TASKS",
-      "id": 12058,
-      "row": 245,
-      "label": "\u2728 Set up teeth cleanings \ud83e\uddb7\ud83e\udea5",
-      "aw": 3,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Family/Education",
-      "critical": false,
-      "uid": "TASKS:12058"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 954,
-      "row": 8,
-      "label": "Boys Paint Project!!",
-      "uid": "SPIN:954"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1032,
-      "row": 13,
-      "label": "Next class into Minima w/L **",
-      "uid": "SPIN:1032"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1186,
-      "row": 32,
-      "label": "Lincoln spring class plan",
-      "uid": "SPIN:1186"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1009,
-      "row": 9,
-      "label": "Research current available robots",
-      "uid": "SPIN:1009"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1074,
-      "row": 19,
-      "label": "Look at parents budget :/",
-      "uid": "SPIN:1074"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1366,
-      "row": 67,
-      "label": "Research plan for plant sales in Etsy shop",
-      "uid": "SPIN:1366"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1350,
-      "row": 58,
-      "label": "Research not detecting heat error freeze drier",
-      "uid": "SPIN:1350"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1340,
-      "row": 56,
-      "label": "Jake hoodie",
-      "uid": "SPIN:1340"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1296,
-      "row": 45,
-      "label": "Set payment plans in Chase 7505",
-      "uid": "SPIN:1296"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1082,
-      "row": 20,
-      "label": "Deal with B WWAMI app???",
-      "uid": "SPIN:1082"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1232,
-      "row": 38,
-      "label": "Submit for cello wolf eliminator",
-      "uid": "SPIN:1232"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1091,
-      "row": 22,
-      "label": "Oct Gemini - verify amt, ping twins (Genevieve owes me $550)",
-      "uid": "SPIN:1091"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1062,
-      "row": 15,
-      "label": "Next step ASU research with Muse!",
-      "uid": "SPIN:1062"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1362,
-      "row": 64,
-      "label": "Help Bentley find music class online",
-      "uid": "SPIN:1362"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1119,
-      "row": 24,
-      "label": "Research plane tix for Mexico",
-      "uid": "SPIN:1119"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 900,
-      "row": 6,
-      "label": "Photograph Sun mirrors",
-      "uid": "SPIN:900"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1165,
-      "row": 28,
-      "label": "Send Evan voice files to Lynnetta",
-      "uid": "SPIN:1165"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1309,
-      "row": 49,
-      "label": "Look at school widget w/Linc",
-      "uid": "SPIN:1309"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1027,
-      "row": 11,
-      "label": "Contact state FLL coordinator",
-      "uid": "SPIN:1027"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1058,
-      "row": 14,
-      "label": "Figure out Embry Riddle costs",
-      "uid": "SPIN:1058"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 952,
-      "row": 7,
-      "label": "KitchenAid vrs GE - find YouTube reviews",
-      "uid": "SPIN:952"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1316,
-      "row": 50,
-      "label": "Find a purple and gold J Garcia tie",
-      "uid": "SPIN:1316"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1230,
-      "row": 37,
-      "label": "Plug in iPhone to Xcode for Pansy! **",
-      "uid": "SPIN:1230"
-    },
-    {
-      "source": "ZONES",
-      "zid": 26,
-      "floor": "Main Floor",
-      "row": 27,
-      "label": "\ud83e\uddfa Main Floor Living",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Main Floor Living",
-      "uid": "ZONES:26"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1185,
-      "row": 31,
-      "label": "Plot out six week plan to handle end of quarter work samples",
-      "uid": "SPIN:1185"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1319,
-      "row": 51,
-      "label": "Pull up Jake 529 reimbursements",
-      "uid": "SPIN:1319"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1357,
-      "row": 62,
-      "label": "Jake new shoes",
-      "uid": "SPIN:1357"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1065,
-      "row": 16,
-      "label": "Pull up Musiah app",
-      "uid": "SPIN:1065"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1147,
-      "row": 25,
-      "label": "Measure Mom\u2019s shirts",
-      "uid": "SPIN:1147"
-    },
-    {
-      "source": "COURAGE",
-      "parentId": 10010,
-      "parentRow": 3,
-      "parentLabel": "Restart 529 contributions - Jackson",
-      "stepIndex": 0,
-      "aw": 2,
-      "due": "2026-07-06",
-      "label": "\ud83d\udd25 Restart 529 contributions - Jackson",
-      "emoji": "\ud83d\udd25",
-      "uid": "COURAGE:10010:0"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1275,
-      "row": 43,
-      "label": "Budget in Monarch",
-      "uid": "SPIN:1275"
-    },
-    {
-      "source": "TASKS",
-      "id": 11688,
-      "row": 178,
-      "label": "\u2728 \ud83d\udd6f\ufe0f Replace batteries in all wax LED candles",
-      "aw": 5,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:11688"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1179,
-      "row": 30,
-      "label": "Figure out how title works",
-      "uid": "SPIN:1179"
-    },
-    {
-      "source": "TASKS",
-      "id": 12414,
-      "row": 395,
-      "label": "\u2728 Spend time on flower bouquet coding project",
-      "aw": 5,
-      "pri": "Soon",
-      "dur": null,
-      "ml": null,
-      "proj": "Bouquet Tracker",
-      "cat": "Business",
-      "critical": false,
-      "uid": "TASKS:12414"
-    },
-    {
-      "source": "TASKS",
-      "id": 12190,
-      "row": 283,
-      "label": "\u2728 Deep clean cat litter \ud83d\udc31\ud83e\uddfc",
-      "aw": 3,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12190"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1229,
-      "row": 36,
-      "label": "Print Derek Owen TOC for Algebra x 2 **",
-      "uid": "SPIN:1229"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1157,
-      "row": 27,
-      "label": "Submit for viola rest",
-      "uid": "SPIN:1157"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1093,
-      "row": 23,
-      "label": "Swap remarkable with Linc (reset?)",
-      "uid": "SPIN:1093"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1356,
-      "row": 61,
-      "label": "Evan rock shoes",
-      "uid": "SPIN:1356"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1308,
-      "row": 48,
-      "label": "Look at school widget w/Evan",
-      "uid": "SPIN:1308"
-    },
-    {
-      "source": "TASKS",
-      "id": 12157,
-      "row": 270,
-      "label": "\u2728 Help Evan plan a game night \ud83c\udfb2\ud83c\udfae",
-      "aw": 6,
-      "pri": "Medium",
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12157"
-    },
-    {
-      "source": "TASKS",
-      "id": 12431,
-      "label": "\u2728 Clean all wearables with alcohol wipes (Whoop, earrings, rings, headphones) \ud83e\uddfc",
-      "aw": 5,
-      "pri": "Soon",
-      "dur": 10,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:12431"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 1368,
-      "sid": 1368,
-      "label": "Ask Dad to forward Subaru email",
-      "uid": "SPIN_WHEEL:1368"
-    },
-    {
-      "source": "TASKS",
-      "id": 12445,
-      "label": "\u2728 Refill vitamin boxes for Lincoln & Evan \ud83d\udc8a",
-      "aw": 5,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Family/Education",
-      "critical": false,
-      "uid": "TASKS:12445"
-    },
-    {
-      "source": "TASKS",
       "id": 12446,
-      "label": "\u2728 New habit for week? Or new stacked habit? Assess!",
+      "row": 408,
+      "label": "✨ New habit for week? Or new stacked habit? Assess!",
       "aw": 4,
       "pri": "Soon",
       "dur": 5,
@@ -642,64 +67,72 @@
       "uid": "TASKS:12446"
     },
     {
-      "source": "MAINTENANCE",
-      "mid": 462,
-      "label": "\ud83c\udfe0 Wash couch cushions \ud83d\udecb\ufe0f\ud83e\uddfc",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Wash couch cushions \ud83d\udecb\ufe0f\ud83e\uddfc",
-      "uid": "MAINTENANCE:462"
+      "source": "SPIN_WHEEL",
+      "sid": 1157,
+      "row": 27,
+      "label": "Submit for viola rest",
+      "uid": "SPIN:1157"
+    },
+    {
+      "source": "ZONES",
+      "zid": 26,
+      "floor": "Main Floor",
+      "row": 27,
+      "label": "🧺 Main Floor Living",
+      "emoji": "🧺",
+      "zoneName": "Main Floor Living",
+      "uid": "ZONES:26"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1275,
+      "row": 42,
+      "label": "Budget in Monarch",
+      "uid": "SPIN:1275"
     },
     {
       "source": "TASKS",
-      "id": 12448,
-      "label": "\u2728 Use Claude budget on new projects or app feature development \ud83e\udde0\u23f3 \ud83d\udcdd",
+      "id": 12464,
+      "row": 424,
+      "label": "✨ Weekly meal planning",
       "aw": 4,
-      "pri": "High",
-      "dur": 30,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:12448"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 1369,
-      "sid": 1369,
-      "label": "Transfer $ 1483 from Wells Fargo for Morpho",
-      "uid": "SPIN_WHEEL:1369"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 1370,
-      "sid": 1370,
-      "label": "Work on couch cushions for grey couch",
-      "uid": "SPIN_WHEEL:1370"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 1371,
-      "sid": 1371,
-      "label": "Thankful paragraphs to kids",
-      "uid": "SPIN_WHEEL:1371"
-    },
-    {
-      "source": "TASKS",
-      "id": 12152,
-      "label": "\u2728 Eval check in: kids income, file status, AOTC and Lifetime Learning Credit \ud83d\udcdd",
-      "aw": 3,
       "pri": "High",
       "dur": 30,
       "ml": "Medium",
       "proj": null,
-      "cat": "Finance",
+      "cat": "Home",
       "critical": false,
-      "uid": "TASKS:12152"
+      "uid": "TASKS:12464"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1119,
+      "row": 24,
+      "label": "Research plane tix for Mexico",
+      "uid": "SPIN:1119"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1030,
+      "row": 12,
+      "label": "Research local pediatric endocrinologists",
+      "uid": "SPIN:1030"
+    },
+    {
+      "source": "ZONES",
+      "zid": 81,
+      "floor": "Personal",
+      "row": 84,
+      "label": "👱‍♀️ Face Exfoliation",
+      "emoji": "👱‍♀️",
+      "zoneName": "Face Exfoliation",
+      "uid": "ZONES:81"
     },
     {
       "source": "TASKS",
       "id": 12153,
-      "label": "\u2728 Measure Evan \ud83d\udcdd",
+      "row": 266,
+      "label": "✨ Measure Evan 📝",
       "aw": 4,
       "pri": "Soon",
       "dur": 5,
@@ -711,143 +144,357 @@
     },
     {
       "source": "TASKS",
-      "id": 12386,
-      "label": "\u2728 Review next two-three months travel, task to buy tickets (compare one ways and round trips) - mileage tickets \ud83d\udcdd",
-      "aw": 3,
-      "pri": "Medium",
-      "dur": 15,
-      "ml": "Medium",
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12386"
-    },
-    {
-      "source": "COURAGE",
-      "parentId": 10162,
-      "stepIndex": 0,
-      "parentLabel": "Review Jake's 529 investments with him \ud83d\udcdd",
-      "aw": 2,
-      "due": "2026-07-06",
-      "label": "\ud83d\udd25 Review Jake's 529 investments with him \ud83d\udcdd",
-      "emoji": "\ud83d\udd25",
-      "uid": "COURAGE:10162:0"
-    },
-    {
-      "source": "TASKS",
-      "id": 12436,
-      "label": "\u2728 Send text update to mother-in-law \ud83d\udcdd",
-      "aw": 3,
-      "pri": "Medium",
-      "dur": 5,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12436"
-    },
-    {
-      "source": "TASKS",
-      "id": 12461,
-      "label": "\u2728 Saturday Review: Audit overdue/stale tasks & redistribute for the week ahead \ud83d\udccb\u2696\ufe0f",
-      "aw": 4,
-      "pri": "High",
-      "dur": 30,
-      "ml": "Medium",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:12461"
-    },
-    {
-      "source": "TASKS",
-      "id": 12197,
-      "label": "\u2728 Cancel or downgrade Claude if not using (renews on 10th)",
-      "aw": 3,
+      "id": 11987,
+      "row": 235,
+      "label": "✨ Work on kids education planning projects 📚",
+      "aw": 5,
       "pri": "Soon",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Finance",
+      "dur": 45,
+      "ml": "Medium",
+      "proj": "Homeschool Admin",
+      "cat": "Education",
       "critical": false,
-      "uid": "TASKS:12197"
+      "uid": "TASKS:11987"
     },
     {
       "source": "TASKS",
-      "id": 12409,
-      "label": "\u2728 Review Pura schedules, adjust/turn off where not needed",
-      "aw": 4,
-      "pri": "Medium",
-      "dur": 15,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12409"
-    },
-    {
-      "source": "TASKS",
-      "id": 12463,
-      "label": "\u2728 Clip & pot new Hoya starts \ud83e\udeb4\ud83c\udf31",
-      "aw": 7,
+      "id": 12445,
+      "row": 407,
+      "label": "✨ Refill vitamin boxes for Lincoln & Evan 💊",
+      "aw": 5,
       "pri": null,
       "dur": null,
       "ml": null,
       "proj": null,
-      "cat": "Business",
+      "cat": "Family/Education",
       "critical": false,
-      "uid": "TASKS:12463"
+      "uid": "TASKS:12445"
     },
     {
       "source": "TASKS",
-      "id": 12464,
-      "label": "\u2728 Weekly meal planning",
+      "id": 12452,
+      "row": 413,
+      "label": "✨ Audit tasks with no start date + orphaned recurring tasks 📋⚖️",
       "aw": 4,
       "pri": "High",
-      "dur": 30,
+      "dur": 15,
       "ml": "Medium",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12452"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1185,
+      "row": 30,
+      "label": "Plot out six week plan to handle end of quarter work samples",
+      "uid": "SPIN:1185"
+    },
+    {
+      "source": "TASKS",
+      "id": 11688,
+      "row": 177,
+      "label": "✨ 🕯️ Replace batteries in all wax LED candles",
+      "aw": 5,
+      "pri": null,
+      "dur": null,
+      "ml": null,
       "proj": null,
       "cat": "Home",
       "critical": false,
-      "uid": "TASKS:12464"
+      "uid": "TASKS:11688"
+    },
+    {
+      "source": "ZONES",
+      "zid": 14,
+      "floor": "Upstairs",
+      "row": 15,
+      "label": "🧺 Upstairs Hallway",
+      "emoji": "🧺",
+      "zoneName": "Upstairs Hallway",
+      "uid": "ZONES:14"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1362,
+      "row": 57,
+      "label": "Help Bentley find music class online",
+      "uid": "SPIN:1362"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 337,
+      "row": 2,
+      "label": "Log into Higgsfield on computer**",
+      "uid": "SPIN:337"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1372,
+      "row": 63,
+      "label": "Take any apps living in Dispatch out of it",
+      "uid": "SPIN:1372"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1058,
+      "row": 14,
+      "label": "Figure out Embry Riddle costs",
+      "uid": "SPIN:1058"
     },
     {
       "source": "TASKS",
-      "id": 12467,
-      "label": "\u2728 Create Kahn assignments for Lincoln & Evan",
-      "aw": 3,
+      "id": 12485,
+      "row": 442,
+      "label": "✨ Pick my Instant Pot meal for the week! 🍲⏲️",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 10,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12485"
+    },
+    {
+      "source": "COURAGE",
+      "parentId": 10162,
+      "parentRow": 34,
+      "parentLabel": "Review Jake's 529 investments with him 📝",
+      "stepIndex": 0,
+      "aw": 2,
+      "due": "2026-07-06",
+      "label": "🔥 Review Jake's 529 investments with him 📝",
+      "emoji": "🔥",
+      "uid": "COURAGE:10162:0"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1074,
+      "row": 19,
+      "label": "Look at parents budget :/",
+      "uid": "SPIN:1074"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 484,
+      "row": 3,
+      "label": "Setup email forward.net **",
+      "uid": "SPIN:484"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1009,
+      "row": 9,
+      "label": "Research current available robots",
+      "uid": "SPIN:1009"
+    },
+    {
+      "source": "TASKS",
+      "id": 12453,
+      "row": 414,
+      "label": "✨ Recharge my twinkle stars ✨🔋",
+      "aw": 6,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12453"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1082,
+      "row": 20,
+      "label": "Deal with B WWAMI app???",
+      "uid": "SPIN:1082"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1062,
+      "row": 15,
+      "label": "Next step ASU research with Muse!",
+      "uid": "SPIN:1062"
+    },
+    {
+      "source": "ZONES",
+      "zid": 82,
+      "floor": "Personal",
+      "row": 85,
+      "label": "👱‍♀️ Dermaplane",
+      "emoji": "👱‍♀️",
+      "zoneName": "Dermaplane",
+      "uid": "ZONES:82"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1227,
+      "row": 34,
+      "label": "Sell bunk bed A",
+      "uid": "SPIN:1227"
+    },
+    {
+      "source": "TASKS",
+      "id": 11581,
+      "row": 165,
+      "label": "✨ Discuss habits & triggers with kids 🧠🌱",
+      "aw": 5,
+      "pri": "Medium",
+      "dur": 20,
+      "ml": "Medium",
+      "proj": null,
+      "cat": "Education",
+      "critical": false,
+      "uid": "TASKS:11581"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1369,
+      "row": 60,
+      "label": "Transfer $ 1483 from Wells Fargo for Morpho",
+      "uid": "SPIN:1369"
+    },
+    {
+      "source": "TASKS",
+      "id": 12351,
+      "row": 355,
+      "label": "✨ Plan for Tim's Delta companion ticket 📝",
+      "aw": 4,
       "pri": "Medium",
       "dur": 15,
       "ml": "Easy",
       "proj": null,
-      "cat": "Education",
+      "cat": "Family",
       "critical": false,
-      "uid": "TASKS:12467"
+      "uid": "TASKS:12351"
     },
     {
       "source": "SPIN_WHEEL",
-      "row": 1372,
-      "sid": 1372,
-      "label": "Take any apps living in Dispatch out of it",
-      "uid": "SPIN_WHEEL:1372"
+      "sid": 1370,
+      "row": 61,
+      "label": "Work on couch cushions for grey couch",
+      "uid": "SPIN:1370"
     },
     {
       "source": "TASKS",
-      "id": 12193,
-      "label": "\u2728 Monthly pill box fill time",
-      "aw": 4,
+      "id": 11216,
+      "row": 133,
+      "label": "🐸 Check status of document gathering for PFDs 📝",
+      "emoji": "🐸",
+      "aw": 2,
+      "specialZone": "Frog",
+      "uid": "TASKS:11216"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1208,
+      "row": 33,
+      "label": "Try to fix Jake ticket back to FL Christmas break",
+      "uid": "SPIN:1208"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1356,
+      "row": 55,
+      "label": "Evan rock shoes",
+      "uid": "SPIN:1356"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1340,
+      "row": 53,
+      "label": "Jake hoodie",
+      "uid": "SPIN:1340"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1065,
+      "row": 16,
+      "label": "Pull up Musiah app",
+      "uid": "SPIN:1065"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1371,
+      "row": 62,
+      "label": "Thankful paragraphs to kids",
+      "uid": "SPIN:1371"
+    },
+    {
+      "source": "TASKS",
+      "id": 12431,
+      "row": 395,
+      "label": "✨ Clean all wearables with alcohol wipes (Whoop, earrings, rings, headphones) 🧼",
+      "aw": 5,
       "pri": "Soon",
-      "dur": 5,
+      "dur": 10,
       "ml": "Easy Win",
       "proj": null,
       "cat": "Personal",
       "critical": false,
-      "uid": "TASKS:12193"
+      "uid": "TASKS:12431"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 839,
+      "row": 5,
+      "label": "Fill a grout & caulk bin in garage, and a drywall & mud one",
+      "uid": "SPIN:839"
+    },
+    {
+      "source": "ZONES",
+      "zid": 75,
+      "floor": "Plant",
+      "row": 78,
+      "label": "🌱 Main floor Down Low",
+      "emoji": "🌱",
+      "zoneName": "Main floor Down Low",
+      "uid": "ZONES:75"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 462,
+      "row": 154,
+      "label": "🏠 Wash couch cushions 🛋️🧼",
+      "emoji": "🏠",
+      "taskName": "Wash couch cushions 🛋️🧼",
+      "uid": "MAINTENANCE:462"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1186,
+      "row": 31,
+      "label": "Lincoln spring class plan",
+      "uid": "SPIN:1186"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1316,
+      "row": 47,
+      "label": "Find a purple and gold J Garcia tie",
+      "uid": "SPIN:1316"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1309,
+      "row": 46,
+      "label": "Look at school widget w/Linc",
+      "uid": "SPIN:1309"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1232,
+      "row": 37,
+      "label": "Submit for cello wolf eliminator",
+      "uid": "SPIN:1232"
     },
     {
       "source": "TASKS",
       "id": 12350,
-      "label": "\u2728 Throw cat fountain in dishwasher \ud83d\udc31\ud83e\udee7",
+      "row": 354,
+      "label": "✨ Throw cat fountain in dishwasher 🐱🫧",
       "aw": 7,
       "pri": "Soon",
       "dur": 5,
@@ -859,168 +506,9 @@
     },
     {
       "source": "TASKS",
-      "id": 12352,
-      "label": "\u2728 Cancel Musiah if we're not still using \ud83c\udfb9\u274c",
-      "aw": 4,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Finance",
-      "critical": false,
-      "uid": "TASKS:12352"
-    },
-    {
-      "source": "TASKS",
-      "id": 12443,
-      "label": "\u2728 Check in on Pura scents - time to refresh?",
-      "aw": 4,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12443"
-    },
-    {
-      "source": "TASKS",
-      "id": 12462,
-      "label": "\u2728 Check for South weekly schedule adjustments",
-      "aw": 3,
-      "pri": "Soon",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Education",
-      "critical": false,
-      "uid": "TASKS:12462"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 1373,
-      "sid": 1373,
-      "label": "Write Ruth",
-      "uid": "SPIN_WHEEL:1373"
-    },
-    {
-      "source": "TASKS",
-      "id": 11180,
-      "label": "\u2728 Reread clutter control article (stylebyemilyhenderson.com) \ud83d\udcdd",
-      "aw": 4,
-      "pri": "Low",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:11180"
-    },
-    {
-      "source": "TASKS",
-      "id": 11290,
-      "label": "\u2728 Try this mascara \ud83d\udcdd",
-      "aw": 4,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:11290"
-    },
-    {
-      "source": "TASKS",
-      "id": 11581,
-      "label": "\u2728 Discuss habits & triggers with kids \ud83e\udde0\ud83c\udf31",
-      "aw": 5,
-      "pri": "Medium",
-      "dur": 20,
-      "ml": "Medium",
-      "proj": null,
-      "cat": "Education",
-      "critical": false,
-      "uid": "TASKS:11581"
-    },
-    {
-      "source": "ZONES",
-      "zid": 91,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb Evernote/ScannerPro",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Evernote/ScannerPro",
-      "uid": "ZONES:91"
-    },
-    {
-      "source": "ZONES",
-      "zid": 58,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb Emails",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Emails",
-      "uid": "ZONES:58"
-    },
-    {
-      "source": "ZONES",
-      "zid": 81,
-      "floor": "Personal",
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Face Exfoliation",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Face Exfoliation",
-      "uid": "ZONES:81"
-    },
-    {
-      "source": "ZONES",
-      "zid": 75,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Main floor Down Low",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Main floor Down Low",
-      "uid": "ZONES:75"
-    },
-    {
-      "source": "TASKS",
-      "id": 12441,
-      "label": "\u2728 List 3-5 plants for sale on marketplace \ud83e\udeb4\ud83d\udcb0 \ud83d\udcdd",
-      "aw": 5,
-      "pri": "Normal",
-      "dur": 30,
-      "ml": "Medium",
-      "proj": null,
-      "cat": "Business",
-      "critical": false,
-      "uid": "TASKS:12441"
-    },
-    {
-      "source": "MAINTENANCE",
-      "mid": 145,
-      "label": "\ud83c\udfe0 Throw out pantry food",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Throw out pantry food",
-      "uid": "MAINTENANCE:145"
-    },
-    {
-      "source": "ZONES",
-      "zid": 14,
-      "floor": "Upstairs",
-      "label": "\ud83e\uddfa Upstairs Hallway",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Upstairs Hallway",
-      "uid": "ZONES:14"
-    },
-    {
-      "source": "ZONES",
-      "zid": 42,
-      "floor": "Basement",
-      "label": "\ud83e\uddfa Basement Foyer",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Basement Foyer",
-      "uid": "ZONES:42"
-    },
-    {
-      "source": "TASKS",
       "id": 12031,
-      "label": "\u2728 Replace Opal Ice Filter",
+      "row": 242,
+      "label": "✨ Replace Opal Ice Filter",
       "aw": 4,
       "pri": "Medium",
       "dur": 15,
@@ -1032,8 +520,37 @@
     },
     {
       "source": "TASKS",
+      "id": 12463,
+      "row": 423,
+      "label": "✨ Clip & pot new Hoya starts 🪴🌱",
+      "aw": 7,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Business",
+      "critical": false,
+      "uid": "TASKS:12463"
+    },
+    {
+      "source": "TASKS",
+      "id": 12414,
+      "row": 388,
+      "label": "✨ Spend time on flower bouquet coding project",
+      "aw": 5,
+      "pri": "Soon",
+      "dur": null,
+      "ml": null,
+      "proj": "Bouquet Tracker",
+      "cat": "Business",
+      "critical": false,
+      "uid": "TASKS:12414"
+    },
+    {
+      "source": "TASKS",
       "id": 12290,
-      "label": "\u2728 Air tags - check batteries",
+      "row": 324,
+      "label": "✨ Air tags - check batteries",
       "aw": 4,
       "pri": "Medium",
       "dur": 10,
@@ -1045,47 +562,587 @@
     },
     {
       "source": "TASKS",
-      "id": 12452,
-      "label": "\u2728 Audit tasks with no start date + orphaned recurring tasks \ud83d\udccb\u2696\ufe0f",
-      "aw": 4,
-      "pri": "High",
-      "dur": 15,
+      "id": 12441,
+      "row": 403,
+      "label": "✨ List 3-5 plants for sale on marketplace 🪴💰 📝",
+      "aw": 5,
+      "pri": "Normal",
+      "dur": 30,
       "ml": "Medium",
       "proj": null,
-      "cat": "Personal",
+      "cat": "Business",
       "critical": false,
-      "uid": "TASKS:12452"
+      "uid": "TASKS:12441"
     },
     {
       "source": "TASKS",
-      "id": 12485,
-      "label": "\u2728 Pick my Instant Pot meal for the week! \ud83c\udf72\u23f2\ufe0f",
-      "aw": 4,
+      "id": 12152,
+      "row": 265,
+      "label": "✨ Eval check in: kids income, file status, AOTC and Lifetime Learning Credit 📝",
+      "aw": 3,
+      "pri": "High",
+      "dur": 30,
+      "ml": "Medium",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12152"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1283,
+      "row": 43,
+      "label": "Set up Home Assistant",
+      "uid": "SPIN:1283"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1368,
+      "row": 59,
+      "label": "Ask Dad to forward Subaru email",
+      "uid": "SPIN:1368"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1308,
+      "row": 45,
+      "label": "Look at school widget w/Evan",
+      "uid": "SPIN:1308"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1191,
+      "row": 32,
+      "label": "Super sweeper for the vehicles",
+      "uid": "SPIN:1191"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1230,
+      "row": 36,
+      "label": "Plug in iPhone to Xcode for Pansy! **",
+      "uid": "SPIN:1230"
+    },
+    {
+      "source": "COURAGE",
+      "parentId": 11217,
+      "parentRow": 134,
+      "parentLabel": "Check PFD statuses for everyone (Bentley, Jake, Genevieve)",
+      "stepIndex": 0,
+      "aw": 2,
+      "due": "2026-06-24",
+      "label": "🔥 Check PFD statuses for everyone (Bentley, Jake, Genevieve)",
+      "emoji": "🔥",
+      "uid": "COURAGE:11217:0"
+    },
+    {
+      "source": "TASKS",
+      "id": 12157,
+      "row": 269,
+      "label": "✨ Help Evan plan a game night 🎲🎮",
+      "aw": 6,
       "pri": "Medium",
-      "dur": 10,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Family",
+      "critical": false,
+      "uid": "TASKS:12157"
+    },
+    {
+      "source": "TASKS",
+      "id": 12352,
+      "row": 356,
+      "label": "✨ Cancel Musiah if we're not still using 🎹❌",
+      "aw": 4,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12352"
+    },
+    {
+      "source": "TASKS",
+      "id": 12467,
+      "row": 426,
+      "label": "✨ Create Kahn assignments for Lincoln & Evan",
+      "aw": 3,
+      "pri": "Medium",
+      "dur": 15,
       "ml": "Easy",
       "proj": null,
-      "cat": "Home",
+      "cat": "Education",
       "critical": false,
-      "uid": "TASKS:12485"
+      "uid": "TASKS:12467"
     },
     {
       "source": "ZONES",
       "zid": 77,
       "floor": "Plant",
-      "label": "\ud83c\udf31 Corner Nook B",
-      "emoji": "\ud83c\udf31",
+      "row": 80,
+      "label": "🌱 Corner Nook B",
+      "emoji": "🌱",
       "zoneName": "Corner Nook B",
       "uid": "ZONES:77"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 900,
+      "row": 6,
+      "label": "Photograph Sun mirrors",
+      "uid": "SPIN:900"
+    },
+    {
+      "source": "TASKS",
+      "id": 12462,
+      "row": 422,
+      "label": "✨ Check for South weekly schedule adjustments",
+      "aw": 3,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Education",
+      "critical": false,
+      "uid": "TASKS:12462"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1333,
+      "row": 50,
+      "label": "Steam the curtains",
+      "uid": "SPIN:1333"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1091,
+      "row": 22,
+      "label": "Oct Gemini - verify amt, ping twins (Genevieve owes me $550)",
+      "uid": "SPIN:1091"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1350,
+      "row": 54,
+      "label": "Research not detecting heat error freeze drier",
+      "uid": "SPIN:1350"
+    },
+    {
+      "source": "ZONES",
+      "zid": 58,
+      "floor": "Digital",
+      "row": 60,
+      "label": "💻 Emails",
+      "emoji": "💻",
+      "zoneName": "Emails",
+      "uid": "ZONES:58"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1070,
+      "row": 18,
+      "label": "Submit for Evan voice lessons Sept!",
+      "uid": "SPIN:1070"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1334,
+      "row": 51,
+      "label": "Glass claim - call",
+      "uid": "SPIN:1334"
+    },
+    {
+      "source": "ZONES",
+      "zid": 59,
+      "floor": "Digital",
+      "row": 61,
+      "label": "💻 Quicken",
+      "emoji": "💻",
+      "zoneName": "Quicken",
+      "uid": "ZONES:59"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 145,
+      "row": 156,
+      "label": "🏠 Throw out pantry food",
+      "emoji": "🏠",
+      "taskName": "Throw out pantry food",
+      "uid": "MAINTENANCE:145"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1165,
+      "row": 28,
+      "label": "Send Evan voice files to Lynnetta",
+      "uid": "SPIN:1165"
+    },
+    {
+      "source": "TASKS",
+      "id": 10436,
+      "row": 81,
+      "label": "✨ Add solo & ensemble to calendar, find group & solo pieces",
+      "aw": 4,
+      "pri": "High",
+      "dur": 30,
+      "ml": "Medium",
+      "proj": null,
+      "cat": "Education",
+      "critical": false,
+      "uid": "TASKS:10436"
+    },
+    {
+      "source": "TASKS",
+      "id": 12058,
+      "row": 244,
+      "label": "✨ Set up teeth cleanings 🦷🪥",
+      "aw": 3,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Family/Education",
+      "critical": false,
+      "uid": "TASKS:12058"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1179,
+      "row": 29,
+      "label": "Figure out how title works",
+      "uid": "SPIN:1179"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1319,
+      "row": 48,
+      "label": "Pull up Jake 529 reimbursements",
+      "uid": "SPIN:1319"
+    },
+    {
+      "source": "TASKS",
+      "id": 12436,
+      "row": 399,
+      "label": "✨ Send text update to mother-in-law 📝",
+      "aw": 3,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Family",
+      "critical": false,
+      "uid": "TASKS:12436"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1032,
+      "row": 13,
+      "label": "Next class into Minima w/L **",
+      "uid": "SPIN:1032"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1373,
+      "row": 64,
+      "label": "Write Ruth",
+      "uid": "SPIN:1373"
+    },
+    {
+      "source": "TASKS",
+      "id": 11180,
+      "row": 131,
+      "label": "✨ Reread clutter control article (stylebyemilyhenderson.com) 📝",
+      "aw": 4,
+      "pri": "Low",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:11180"
+    },
+    {
+      "source": "TASKS",
+      "id": 12409,
+      "row": 385,
+      "label": "✨ Review Pura schedules, adjust/turn off where not needed",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 15,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12409"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1027,
+      "row": 11,
+      "label": "Contact state FLL coordinator",
+      "uid": "SPIN:1027"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 505,
+      "row": 4,
+      "label": "Compare birch pieces to diagram",
+      "uid": "SPIN:505"
+    },
+    {
+      "source": "COURAGE",
+      "parentId": 10010,
+      "parentRow": 3,
+      "parentLabel": "Restart 529 contributions - Jackson",
+      "stepIndex": 0,
+      "aw": 2,
+      "due": "2026-07-06",
+      "label": "🔥 Restart 529 contributions - Jackson",
+      "emoji": "🔥",
+      "uid": "COURAGE:10010:0"
+    },
+    {
+      "source": "TASKS",
+      "id": 12197,
+      "row": 286,
+      "label": "✨ Cancel or downgrade Claude if not using (renews on 10th)",
+      "aw": 3,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12197"
+    },
+    {
+      "source": "TASKS",
+      "id": 10599,
+      "row": 95,
+      "label": "💸 Look into group pricing for Claude subscription",
+      "emoji": "💸",
+      "aw": 5,
+      "specialZone": "Business",
+      "uid": "TASKS:10599"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1093,
+      "row": 23,
+      "label": "Swap remarkable with Linc (reset?)",
+      "uid": "SPIN:1093"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1357,
+      "row": 56,
+      "label": "Jake new shoes",
+      "uid": "SPIN:1357"
+    },
+    {
+      "source": "TASKS",
+      "id": 12190,
+      "row": 282,
+      "label": "✨ Deep clean cat litter 🐱🧼",
+      "aw": 3,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12190"
+    },
+    {
+      "source": "TASKS",
+      "id": 12193,
+      "row": 285,
+      "label": "✨ Monthly pill box fill time",
+      "aw": 4,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12193"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1238,
+      "row": 38,
+      "label": "Set up miter saw for cutting rainbow tile! **",
+      "uid": "SPIN:1238"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1366,
+      "row": 58,
+      "label": "Research plan for plant sales in Etsy shop",
+      "uid": "SPIN:1366"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 954,
+      "row": 8,
+      "label": "Boys Paint Project!!",
+      "uid": "SPIN:954"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1254,
+      "row": 40,
+      "label": "Next library door hing",
+      "uid": "SPIN:1254"
+    },
+    {
+      "source": "TASKS",
+      "id": 12386,
+      "row": 377,
+      "label": "✨ Review next two-three months travel, task to buy tickets (compare one ways and round trips) - mileage tickets 📝",
+      "aw": 3,
+      "pri": "Medium",
+      "dur": 15,
+      "ml": "Medium",
+      "proj": null,
+      "cat": "Family",
+      "critical": false,
+      "uid": "TASKS:12386"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1069,
+      "row": 17,
+      "label": "Submit for Freya bill",
+      "uid": "SPIN:1069"
+    },
+    {
+      "source": "COURAGE",
+      "parentId": 10009,
+      "parentRow": 2,
+      "parentLabel": "Restart 529 contributions - Bentley",
+      "stepIndex": 0,
+      "aw": 2,
+      "due": "2026-07-06",
+      "label": "🔥 Restart 529 contributions - Bentley",
+      "emoji": "🔥",
+      "uid": "COURAGE:10009:0"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1242,
+      "row": 39,
+      "label": "Set up AP Econ study plan",
+      "uid": "SPIN:1242"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1013,
+      "row": 10,
+      "label": "MSG for Jake re: trumpet!! B",
+      "uid": "SPIN:1013"
+    },
+    {
+      "source": "TASKS",
+      "id": 12443,
+      "row": 405,
+      "label": "✨ Check in on Pura scents - time to refresh?",
+      "aw": 4,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12443"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1296,
+      "row": 44,
+      "label": "Set payment plans in Chase 7505",
+      "uid": "SPIN:1296"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1229,
+      "row": 35,
+      "label": "Print Derek Owen TOC for Algebra x 2 **",
+      "uid": "SPIN:1229"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1260,
+      "row": 41,
+      "label": "Figure out my Alaska surgery center bills",
+      "uid": "SPIN:1260"
+    },
+    {
+      "source": "TASKS",
+      "id": 12448,
+      "row": 410,
+      "label": "✨ Use Claude budget on new projects or app feature development 🧠⏳ 📝",
+      "aw": 4,
+      "pri": "High",
+      "dur": 30,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12448"
+    },
+    {
+      "source": "TASKS",
+      "id": 12026,
+      "row": 241,
+      "label": "✨ Replace cat fountain filters 🐱💧",
+      "aw": 4,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12026"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1150,
+      "row": 26,
+      "label": "Consider pulling boys to cash 529s",
+      "uid": "SPIN:1150"
+    },
+    {
+      "source": "TASKS",
+      "id": 11290,
+      "row": 141,
+      "label": "✨ Try this mascara 📝",
+      "aw": 4,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:11290"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "sid": 1321,
+      "row": 49,
+      "label": "Send Christina a few VINs",
+      "uid": "SPIN:1321"
     }
   ],
-  "version": 3592,
-  "updated": "2026-12-08T00:34:36.700880+00:00",
+  "version": 3593,
+  "updated": "2026-12-08T00:34:46.898352+00:00",
   "buckets": {
+    "TASKS": 39,
     "SPIN_WHEEL": 63,
-    "TASKS": 38,
+    "ZONES": 9,
     "COURAGE": 4,
-    "ZONES": 8,
     "MAINTENANCE": 2
   }
 }
