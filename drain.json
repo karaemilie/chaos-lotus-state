@@ -1,9 +1,39 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 76,
+      "floor": "Plant",
+      "label": "🌱 Corner Nook A",
+      "uid": "ZONES:76",
+      "_ts": "2026-12-08T00:33:10.377Z"
+    },
+    {
+      "source": "TASKS",
+      "id": 12383,
+      "label": "✨ Pick new book from Audible / Kindle Unlimited partnership 📚🎧",
+      "uid": "TASKS:12383",
+      "_ts": "2026-12-08T00:33:14.463Z"
+    },
+    {
+      "source": "TASKS",
+      "id": 12367,
+      "label": "✨ Pay rents (Matt, Bentley & Genevieve) 🏠💸 *use Genevieve's Venmo for hers*",
+      "uid": "TASKS:12367",
+      "_ts": "2026-12-08T00:33:23.092Z"
+    },
+    {
+      "source": "TASKS",
+      "id": 12353,
+      "label": "✨ Monthly Beast trim: archive old COMPLETED data 🗑️📦",
+      "uid": "TASKS:12353",
+      "_ts": "2026-12-08T00:34:18.294Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-08T00:34:16.643Z",
+  "mirroredAt": "2026-12-08T00:34:18.525Z",
   "counts": {
-    "completions": 0,
+    "completions": 4,
     "adds": 0
   }
 }
