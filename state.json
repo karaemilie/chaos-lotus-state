@@ -813,20 +813,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12453,
-      "row": 414,
-      "label": "\u2728 Recharge my twinkle stars \u2728\ud83d\udd0b",
-      "aw": 6,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12453"
-    },
-    {
-      "source": "TASKS",
       "id": 11688,
       "row": 177,
       "label": "\u2728 \ud83d\udd6f\ufe0f Replace batteries in all wax LED candles",
@@ -1096,11 +1082,11 @@
       "uid": "MAINTENANCE:146"
     }
   ],
-  "version": 3599,
-  "updated": "2026-12-08T01:07:28.023036+00:00",
+  "version": 3600,
+  "updated": "2026-12-08T01:09:37.845002+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 36,
+    "TASKS": 35,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
