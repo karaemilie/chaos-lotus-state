@@ -1,13 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 27,
+      "zid": 26,
+      "floor": "Main Floor",
+      "label": "🧺 Main Floor Living",
+      "uid": "ZONES:26",
+      "_ts": "2026-12-08T06:34:54.162Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-08T06:24:21.787Z",
+  "mirroredAt": "2026-12-08T06:34:54.365Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-08T06:24:23.290087+00:00",
-  "lastAutoProcessed": [
-    "ZONES:75"
-  ]
+  }
 }
