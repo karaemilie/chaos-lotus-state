@@ -1,13 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 84,
+      "zid": 81,
+      "floor": "Personal",
+      "label": "👱‍♀️ Face Exfoliation",
+      "uid": "ZONES:81",
+      "_ts": "2026-12-08T08:55:42.474Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-08T06:35:13.508Z",
+  "mirroredAt": "2026-12-08T08:55:42.689Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-08T06:35:14.971913+00:00",
-  "lastAutoProcessed": [
-    "ZONES:26"
-  ]
+  }
 }
