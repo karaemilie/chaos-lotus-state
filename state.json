@@ -116,16 +116,6 @@
       "uid": "SPIN:1074"
     },
     {
-      "source": "TASKS",
-      "id": 10599,
-      "row": 95,
-      "label": "\ud83d\udcb8 Look into group pricing for Claude subscription",
-      "emoji": "\ud83d\udcb8",
-      "aw": 5,
-      "specialZone": "Business",
-      "uid": "TASKS:10599"
-    },
-    {
       "source": "ZONES",
       "zid": 14,
       "floor": "Upstairs",
@@ -1107,11 +1097,11 @@
       "uid": "ZONES:78"
     }
   ],
-  "version": 3597,
-  "updated": "2026-12-08T00:52:56.260503+00:00",
+  "version": 3598,
+  "updated": "2026-12-08T00:54:16.779560+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 37,
+    "TASKS": 36,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
