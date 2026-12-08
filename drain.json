@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "TASKS",
+      "id": 12445,
+      "row": 407,
+      "label": "✨ Refill vitamin boxes for Lincoln & Evan 💊",
+      "uid": "TASKS:12445",
+      "_ts": "2026-12-08T00:41:39.113Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-08T00:35:27.705Z",
+  "mirroredAt": "2026-12-08T00:41:39.345Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-08T00:35:29.186588+00:00",
-  "lastAutoProcessed": [
-    "TASKS:11581"
-  ]
+  }
 }
