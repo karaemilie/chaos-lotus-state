@@ -864,16 +864,6 @@
       "uid": "TASKS:12443"
     },
     {
-      "source": "ZONES",
-      "zid": 77,
-      "floor": "Plant",
-      "row": 80,
-      "label": "\ud83c\udf31 Corner Nook B",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Corner Nook B",
-      "uid": "ZONES:77"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1191,
       "row": 32,
@@ -1106,10 +1096,19 @@
       "aw": 2,
       "specialZone": "Frog",
       "uid": "TASKS:11216"
+    },
+    {
+      "source": "ZONES",
+      "zid": 78,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Family Room Props",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Family Room Props",
+      "uid": "ZONES:78"
     }
   ],
-  "version": 3596,
-  "updated": "2026-12-08T00:41:50.529175+00:00",
+  "version": 3597,
+  "updated": "2026-12-08T00:52:56.260503+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 37,
