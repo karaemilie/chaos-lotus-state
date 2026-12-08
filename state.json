@@ -1052,15 +1052,6 @@
       "uid": "SPIN:1296"
     },
     {
-      "source": "MAINTENANCE",
-      "mid": 145,
-      "row": 156,
-      "label": "\ud83c\udfe0 Throw out pantry food",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Throw out pantry food",
-      "uid": "MAINTENANCE:145"
-    },
-    {
       "source": "ZONES",
       "zid": 81,
       "floor": "Personal",
@@ -1095,10 +1086,18 @@
       "emoji": "\ud83c\udf31",
       "zoneName": "Family Room Props",
       "uid": "ZONES:78"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 146,
+      "label": "\ud83c\udfe0 Shake out the entry rug",
+      "emoji": "\ud83c\udfe0",
+      "taskName": "Shake out the entry rug",
+      "uid": "MAINTENANCE:146"
     }
   ],
-  "version": 3598,
-  "updated": "2026-12-08T00:54:16.779560+00:00",
+  "version": 3599,
+  "updated": "2026-12-08T01:07:28.023036+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 36,
