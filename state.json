@@ -1025,15 +1025,6 @@
       "uid": "TASKS:11216"
     },
     {
-      "source": "ZONES",
-      "zid": 78,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Family Room Props",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Family Room Props",
-      "uid": "ZONES:78"
-    },
-    {
       "source": "MAINTENANCE",
       "mid": 146,
       "label": "\ud83c\udfe0 Shake out the entry rug",
@@ -1096,10 +1087,19 @@
       "cat": "Education",
       "critical": false,
       "uid": "TASKS:12482"
+    },
+    {
+      "source": "ZONES",
+      "zid": 74,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Family Room Plants",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Family Room Plants",
+      "uid": "ZONES:74"
     }
   ],
-  "version": 3606,
-  "updated": "2026-12-09T02:47:21.534564+00:00",
+  "version": 3607,
+  "updated": "2026-12-09T04:31:04.991145+00:00",
   "buckets": {
     "SPIN_WHEEL": 64,
     "TASKS": 36,
