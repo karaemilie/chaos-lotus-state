@@ -1043,15 +1043,6 @@
     },
     {
       "source": "ZONES",
-      "zid": 80,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Hallway",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Hallway",
-      "uid": "ZONES:80"
-    },
-    {
-      "source": "ZONES",
       "zid": 27,
       "floor": "Main Floor",
       "label": "\ud83e\uddfa Main Floor Family",
@@ -1083,13 +1074,35 @@
       "sid": 1374,
       "label": "Call & schedule Evan a growth check for January",
       "uid": "SPIN_WHEEL:1374"
+    },
+    {
+      "source": "ZONES",
+      "zid": 73,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Bedroom",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Bedroom",
+      "uid": "ZONES:73"
+    },
+    {
+      "source": "TASKS",
+      "id": 12482,
+      "label": "\u2728 Update school lists for Lincoln & Evan",
+      "aw": 4,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Education",
+      "critical": false,
+      "uid": "TASKS:12482"
     }
   ],
-  "version": 3605,
-  "updated": "2026-12-08T09:50:54.479920+00:00",
+  "version": 3606,
+  "updated": "2026-12-09T02:47:21.534564+00:00",
   "buckets": {
     "SPIN_WHEEL": 64,
-    "TASKS": 35,
+    "TASKS": 36,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
