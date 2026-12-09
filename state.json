@@ -935,16 +935,6 @@
       "uid": "SPIN:1356"
     },
     {
-      "source": "ZONES",
-      "zid": 58,
-      "floor": "Digital",
-      "row": 60,
-      "label": "\ud83d\udcbb Emails",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Emails",
-      "uid": "ZONES:58"
-    },
-    {
       "source": "TASKS",
       "id": 12436,
       "row": 399,
@@ -1096,10 +1086,19 @@
       "emoji": "\ud83c\udf31",
       "zoneName": "Family Room Plants",
       "uid": "ZONES:74"
+    },
+    {
+      "source": "ZONES",
+      "zid": 60,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb Photos",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "Photos",
+      "uid": "ZONES:60"
     }
   ],
-  "version": 3607,
-  "updated": "2026-12-09T04:31:04.991145+00:00",
+  "version": 3608,
+  "updated": "2026-12-09T04:33:22.841264+00:00",
   "buckets": {
     "SPIN_WHEEL": 64,
     "TASKS": 36,
