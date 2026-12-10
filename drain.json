@@ -13,11 +13,36 @@
         }
       },
       "_ts": "2026-12-10T02:20:41.310Z"
+    },
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ Charge them",
+      "_addedAt": "2026-12-10T02:20:41.201Z",
+      "toDash": {
+        "key": "MICRO:SPIN:1191:17ipxig",
+        "label": "Charge them",
+        "kind": "micro",
+        "micro": {
+          "k": "SPIN:1191",
+          "t": "Charge them"
+        },
+        "parent": "Super sweeper for the vehicles",
+        "next": [
+          "Get leaf blower set up to go for next snow!!"
+        ],
+        "parentPayload": {
+          "source": "SPIN_WHEEL",
+          "row": 33,
+          "label": "Super sweeper for the vehicles",
+          "uid": "SPIN:1191"
+        }
+      },
+      "_ts": "2026-12-10T02:20:42.983Z"
     }
   ],
-  "mirroredAt": "2026-12-10T02:20:41.559Z",
+  "mirroredAt": "2026-12-10T02:20:43.272Z",
   "counts": {
     "completions": 0,
-    "adds": 1
+    "adds": 2
   }
 }
