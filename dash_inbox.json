@@ -33,6 +33,28 @@
       "next": [],
       "parentPayload": null,
       "sentAt": "2026-12-04T01:14:35.492Z"
+    },
+    {
+      "key": "MICRO:SPIN:1191:17ipxig",
+      "uid": null,
+      "label": "Charge them",
+      "kind": "micro",
+      "payload": null,
+      "micro": {
+        "k": "SPIN:1191",
+        "t": "Charge them"
+      },
+      "parent": "Super sweeper for the vehicles",
+      "next": [
+        "Get leaf blower set up to go for next snow!!"
+      ],
+      "parentPayload": {
+        "source": "SPIN_WHEEL",
+        "row": 33,
+        "label": "Super sweeper for the vehicles",
+        "uid": "SPIN:1191"
+      },
+      "sentAt": "2026-12-10T02:20:41.201Z"
     }
   ],
   "done": [
@@ -61,5 +83,5 @@
       }
     }
   ],
-  "updated": "2026-12-10T02:20:54.117004+00:00"
+  "updated": "2026-12-10T02:21:38.894353+00:00"
 }
