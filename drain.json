@@ -1,13 +1,23 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-09T04:33:24.334Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "✅ Find all my 12 volt Makita batteries  ·  Super sweeper for the vehicles",
+      "_addedAt": "2026-12-10T02:20:41.195Z",
+      "dashDone": {
+        "key": "MICRO:SPIN:1191:7jz7i0",
+        "micro": {
+          "k": "SPIN:1191",
+          "t": "Find all my 12 volt Makita batteries"
+        }
+      },
+      "_ts": "2026-12-10T02:20:41.310Z"
+    }
+  ],
+  "mirroredAt": "2026-12-10T02:20:41.559Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-09T04:33:25.507174+00:00",
-  "lastAutoProcessed": [
-    "ZONES:58"
-  ]
+    "adds": 1
+  }
 }
