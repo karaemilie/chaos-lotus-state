@@ -1089,19 +1089,71 @@
     },
     {
       "source": "ZONES",
-      "zid": 60,
+      "zid": 61,
       "floor": "Digital",
-      "label": "\ud83d\udcbb Photos",
+      "label": "\ud83d\udcbb Reviews",
       "emoji": "\ud83d\udcbb",
-      "zoneName": "Photos",
-      "uid": "ZONES:60"
+      "zoneName": "Reviews",
+      "uid": "ZONES:61"
+    },
+    {
+      "source": "TASKS",
+      "id": 12234,
+      "label": "\u2728 Charge the forget-me-not candles \ud83d\udd6f\ufe0f\ud83d\udc99",
+      "aw": 6,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12234"
+    },
+    {
+      "source": "TASKS",
+      "id": 12374,
+      "label": "\u2728 Grab the gold candles and charge them \ud83d\udd6f\ufe0f",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12374"
+    },
+    {
+      "source": "TASKS",
+      "id": 12447,
+      "label": "\u2728 Audit spin wheel tasks (keep / edit / convert / delete) \ud83c\udfa1\ud83d\udccb",
+      "aw": 4,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12447"
+    },
+    {
+      "source": "TASKS",
+      "id": 12499,
+      "label": "\u2728 Refill vitamin boxes for Lincoln & Evan \ud83d\udc8a",
+      "aw": 5,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Family/Education",
+      "critical": false,
+      "uid": "TASKS:12499"
     }
   ],
-  "version": 3608,
-  "updated": "2026-12-09T04:33:22.841264+00:00",
+  "version": 3609,
+  "updated": "2026-12-10T06:04:27.907565+00:00",
   "buckets": {
     "SPIN_WHEEL": 64,
-    "TASKS": 36,
+    "TASKS": 40,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
