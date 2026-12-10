@@ -327,16 +327,6 @@
       "uid": "SPIN:1058"
     },
     {
-      "source": "ZONES",
-      "zid": 59,
-      "floor": "Digital",
-      "row": 61,
-      "label": "\ud83d\udcbb Quicken",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Quicken",
-      "uid": "ZONES:59"
-    },
-    {
       "source": "TASKS",
       "id": 12441,
       "row": 403,
@@ -1147,10 +1137,19 @@
       "cat": "Family/Education",
       "critical": false,
       "uid": "TASKS:12499"
+    },
+    {
+      "source": "ZONES",
+      "zid": 62,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb Messages",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "Messages",
+      "uid": "ZONES:62"
     }
   ],
-  "version": 3609,
-  "updated": "2026-12-10T06:04:27.907565+00:00",
+  "version": 3610,
+  "updated": "2026-12-10T06:05:13.268038+00:00",
   "buckets": {
     "SPIN_WHEEL": 64,
     "TASKS": 40,
