@@ -1,9 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-10T02:21:41.001Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Odie oil the kitchen sink",
+      "_addedAt": "2026-12-10T05:22:03.064Z",
+      "newtask": {
+        "label": "Odie oil the kitchen sink",
+        "start": "2027-01-23",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-10T05:22:03.214Z"
+    }
+  ],
+  "mirroredAt": "2026-12-10T05:22:03.448Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
