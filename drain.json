@@ -1,9 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 60,
+      "floor": "Digital",
+      "label": "💻 Photos",
+      "uid": "ZONES:60",
+      "_ts": "2026-12-10T06:04:13.759Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-10T05:22:17.200Z",
+  "mirroredAt": "2026-12-10T06:04:13.989Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
   }
 }
