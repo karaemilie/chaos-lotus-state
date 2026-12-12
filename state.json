@@ -1060,15 +1060,6 @@
       "uid": "ZONES:74"
     },
     {
-      "source": "ZONES",
-      "zid": 61,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb Reviews",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Reviews",
-      "uid": "ZONES:61"
-    },
-    {
       "source": "TASKS",
       "id": 12234,
       "label": "\u2728 Charge the forget-me-not candles \ud83d\udd6f\ufe0f\ud83d\udc99",
@@ -1198,10 +1189,19 @@
       "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
       "zoneName": "Face Mask",
       "uid": "ZONES:85"
+    },
+    {
+      "source": "ZONES",
+      "zid": 63,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb Calls/Voicemail",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "Calls/Voicemail",
+      "uid": "ZONES:63"
     }
   ],
-  "version": 3612,
-  "updated": "2026-12-12T04:05:08.662201+00:00",
+  "version": 3613,
+  "updated": "2026-12-12T04:16:38.909224+00:00",
   "buckets": {
     "SPIN_WHEEL": 64,
     "TASKS": 44,
