@@ -1031,15 +1031,6 @@
       "uid": "ZONES:83"
     },
     {
-      "source": "ZONES",
-      "zid": 84,
-      "floor": "Personal",
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Hand Care & Mani",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Hand Care & Mani",
-      "uid": "ZONES:84"
-    },
-    {
       "source": "SPIN_WHEEL",
       "row": 1374,
       "sid": 1374,
@@ -1198,10 +1189,19 @@
       "cat": "Family",
       "critical": false,
       "uid": "TASKS:12492"
+    },
+    {
+      "source": "ZONES",
+      "zid": 85,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Face Mask",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Face Mask",
+      "uid": "ZONES:85"
     }
   ],
-  "version": 3611,
-  "updated": "2026-12-12T04:04:25.600840+00:00",
+  "version": 3612,
+  "updated": "2026-12-12T04:05:08.662201+00:00",
   "buckets": {
     "SPIN_WHEEL": 64,
     "TASKS": 44,
