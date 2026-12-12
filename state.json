@@ -1047,15 +1047,6 @@
       "uid": "SPIN_WHEEL:1374"
     },
     {
-      "source": "ZONES",
-      "zid": 73,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Bedroom",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Bedroom",
-      "uid": "ZONES:73"
-    },
-    {
       "source": "TASKS",
       "id": 12482,
       "label": "\u2728 Update school lists for Lincoln & Evan",
@@ -1146,13 +1137,74 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Messages",
       "uid": "ZONES:62"
+    },
+    {
+      "source": "ZONES",
+      "zid": 75,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Main floor Down Low",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Main floor Down Low",
+      "uid": "ZONES:75"
+    },
+    {
+      "source": "TASKS",
+      "id": 12402,
+      "label": "\u2728 Cancel ultraviner $15/month if not using",
+      "aw": 3,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12402"
+    },
+    {
+      "source": "TASKS",
+      "id": 12410,
+      "label": "\u2728 Cancel GAlarm?",
+      "aw": 3,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12410"
+    },
+    {
+      "source": "TASKS",
+      "id": 12483,
+      "label": "\u2728 Put on new tattoo",
+      "aw": 4,
+      "pri": 3,
+      "dur": 10,
+      "ml": "Low",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12483"
+    },
+    {
+      "source": "TASKS",
+      "id": 12492,
+      "label": "\u2728 Drive with Evan \ud83d\ude97\ud83e\uddd1\u200d\ud83c\udf93",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 30,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Family",
+      "critical": false,
+      "uid": "TASKS:12492"
     }
   ],
-  "version": 3610,
-  "updated": "2026-12-10T06:05:13.268038+00:00",
+  "version": 3611,
+  "updated": "2026-12-12T04:04:25.600840+00:00",
   "buckets": {
     "SPIN_WHEEL": 64,
-    "TASKS": 40,
+    "TASKS": 44,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
