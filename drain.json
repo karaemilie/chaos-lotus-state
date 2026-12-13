@@ -1,33 +1,9 @@
 {
   "completions": [],
-  "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ Get leaf blower set up to go for next snow!!",
-      "_addedAt": "2026-12-13T01:52:59.830Z",
-      "toDash": {
-        "key": "MICRO:SPIN:1191:ujgkyw",
-        "label": "Get leaf blower set up to go for next snow!!",
-        "kind": "micro",
-        "micro": {
-          "k": "SPIN:1191",
-          "t": "Get leaf blower set up to go for next snow!!"
-        },
-        "parent": "Super sweeper for the vehicles",
-        "next": [],
-        "parentPayload": {
-          "source": "SPIN_WHEEL",
-          "row": 33,
-          "label": "Super sweeper for the vehicles",
-          "uid": "SPIN:1191"
-        }
-      },
-      "_ts": "2026-12-13T01:53:01.537Z"
-    }
-  ],
-  "mirroredAt": "2026-12-13T01:53:14.683Z",
+  "adds": [],
+  "mirroredAt": "2026-12-13T01:54:01.044Z",
   "counts": {
     "completions": 0,
-    "adds": 1
+    "adds": 0
   }
 }
