@@ -1,9 +1,23 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-13T01:54:01.044Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "✅ Get leaf blower set up to go for next snow!!  ·  Super sweeper for the vehicles",
+      "_addedAt": "2026-12-13T02:00:23.088Z",
+      "dashDone": {
+        "key": "MICRO:SPIN:1191:ujgkyw",
+        "micro": {
+          "k": "SPIN:1191",
+          "t": "Get leaf blower set up to go for next snow!!"
+        }
+      },
+      "_ts": "2026-12-13T02:00:23.293Z"
+    }
+  ],
+  "mirroredAt": "2026-12-13T02:00:23.526Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
