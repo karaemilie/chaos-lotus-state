@@ -1,13 +1,23 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-12T04:16:40.692Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "✅ Charge them  ·  Super sweeper for the vehicles",
+      "_addedAt": "2026-12-13T01:52:59.829Z",
+      "dashDone": {
+        "key": "MICRO:SPIN:1191:17ipxig",
+        "micro": {
+          "k": "SPIN:1191",
+          "t": "Charge them"
+        }
+      },
+      "_ts": "2026-12-13T01:52:59.998Z"
+    }
+  ],
+  "mirroredAt": "2026-12-13T01:53:00.239Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-12T04:16:41.789401+00:00",
-  "lastAutoProcessed": [
-    "ZONES:61"
-  ]
+    "adds": 1
+  }
 }
