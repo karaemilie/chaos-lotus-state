@@ -1184,15 +1184,6 @@
       "uid": "ZONES:85"
     },
     {
-      "source": "ZONES",
-      "zid": 63,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb Calls/Voicemail",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Calls/Voicemail",
-      "uid": "ZONES:63"
-    },
-    {
       "source": "TASKS",
       "id": 12192,
       "label": "\u2728 Clean filters on Dyson hair products \ud83d\udcdd",
@@ -1243,10 +1234,19 @@
       "cat": "Home",
       "critical": false,
       "uid": "TASKS:12500"
+    },
+    {
+      "source": "ZONES",
+      "zid": 64,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb OneTab",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "OneTab",
+      "uid": "ZONES:64"
     }
   ],
-  "version": 3614,
-  "updated": "2026-12-13T02:40:47.882756+00:00",
+  "version": 3615,
+  "updated": "2026-12-13T03:04:13.831683+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 48,
