@@ -1,9 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-13T08:15:19.948Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Reorg gift wrap area with new bins! (Room for Christmas?)",
+      "_addedAt": "2026-12-13T09:39:14.644Z",
+      "newtask": {
+        "label": "Reorg gift wrap area with new bins! (Room for Christmas?)",
+        "start": "2026-12-25",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-13T09:39:14.799Z"
+    }
+  ],
+  "mirroredAt": "2026-12-13T09:39:15.027Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
