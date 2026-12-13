@@ -33,34 +33,9 @@
       "next": [],
       "parentPayload": null,
       "sentAt": "2026-12-04T01:14:35.492Z"
-    },
-    {
-      "key": "SPIN:1191",
-      "uid": "SPIN:1191",
-      "label": "Finish: Super sweeper for the vehicles",
-      "kind": "spin_wheel",
-      "payload": {
-        "source": "SPIN_WHEEL",
-        "row": 33,
-        "label": "Super sweeper for the vehicles",
-        "uid": "SPIN:1191"
-      },
-      "micro": null,
-      "parent": null,
-      "next": [],
-      "parentPayload": null,
-      "sentAt": "2026-12-13T02:00:23.090Z"
     }
   ],
   "done": [
-    {
-      "key": "MICRO:SPIN:1191:7jz7i0",
-      "at": "2026-12-10T02:20:54.117004+00:00",
-      "micro": {
-        "k": "SPIN:1191",
-        "t": "Find all my 12 volt Makita batteries"
-      }
-    },
     {
       "key": "MICRO:SPIN:1191:17ipxig",
       "at": "2026-12-13T01:53:12.983026+00:00",
@@ -76,7 +51,11 @@
         "k": "SPIN:1191",
         "t": "Get leaf blower set up to go for next snow!!"
       }
+    },
+    {
+      "key": "SPIN:1191",
+      "at": "2026-12-13T02:40:44.528328+00:00"
     }
   ],
-  "updated": "2026-12-13T02:01:17.952052+00:00"
+  "updated": "2026-12-13T02:40:44.528328+00:00"
 }
