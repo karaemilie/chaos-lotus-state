@@ -1,13 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-13T03:07:47.498Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Go to Home Depot & order another 12V 4 amp battery",
+      "_addedAt": "2026-12-13T06:28:57.633Z",
+      "newtask": {
+        "label": "Go to Home Depot & order another 12V 4 amp battery",
+        "start": "2027-05-26",
+        "category": "Home",
+        "aw": 6,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-13T06:28:57.767Z"
+    }
+  ],
+  "mirroredAt": "2026-12-13T06:28:58.017Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-13T03:07:48.680715+00:00",
-  "lastAutoProcessed": [
-    "ZONES:74"
-  ]
+    "adds": 1
+  }
 }
