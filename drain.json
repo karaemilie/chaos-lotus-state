@@ -1,28 +1,9 @@
 {
   "completions": [],
-  "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ Finish: Super sweeper for the vehicles",
-      "_addedAt": "2026-12-13T02:00:23.090Z",
-      "toDash": {
-        "key": "SPIN:1191",
-        "uid": "SPIN:1191",
-        "label": "Finish: Super sweeper for the vehicles",
-        "kind": "spin_wheel",
-        "payload": {
-          "source": "SPIN_WHEEL",
-          "row": 33,
-          "label": "Super sweeper for the vehicles",
-          "uid": "SPIN:1191"
-        }
-      },
-      "_ts": "2026-12-13T02:00:24.838Z"
-    }
-  ],
-  "mirroredAt": "2026-12-13T02:00:35.253Z",
+  "adds": [],
+  "mirroredAt": "2026-12-13T02:01:19.790Z",
   "counts": {
     "completions": 0,
-    "adds": 1
+    "adds": 0
   }
 }
