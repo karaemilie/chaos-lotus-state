@@ -1,9 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-13T09:39:29.490Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Verify the big checks deposited",
+      "_addedAt": "2026-12-13T10:26:06.453Z",
+      "newtask": {
+        "label": "Verify the big checks deposited",
+        "start": "2026-12-22",
+        "category": "Finance",
+        "aw": 2,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-13T10:26:06.561Z"
+    }
+  ],
+  "mirroredAt": "2026-12-13T10:26:06.787Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
