@@ -1044,15 +1044,6 @@
       "uid": "TASKS:12482"
     },
     {
-      "source": "ZONES",
-      "zid": 74,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Family Room Plants",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Family Room Plants",
-      "uid": "ZONES:74"
-    },
-    {
       "source": "TASKS",
       "id": 12234,
       "label": "\u2728 Charge the forget-me-not candles \ud83d\udd6f\ufe0f\ud83d\udc99",
@@ -1243,10 +1234,19 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "OneTab",
       "uid": "ZONES:64"
+    },
+    {
+      "source": "ZONES",
+      "zid": 76,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Corner Nook A",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Corner Nook A",
+      "uid": "ZONES:76"
     }
   ],
-  "version": 3615,
-  "updated": "2026-12-13T03:04:13.831683+00:00",
+  "version": 3616,
+  "updated": "2026-12-13T03:07:46.117795+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
     "TASKS": 48,
