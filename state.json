@@ -811,13 +811,6 @@
     },
     {
       "source": "SPIN_WHEEL",
-      "sid": 1191,
-      "row": 32,
-      "label": "Super sweeper for the vehicles",
-      "uid": "SPIN:1191"
-    },
-    {
-      "source": "SPIN_WHEEL",
       "sid": 1229,
       "row": 35,
       "label": "Print Derek Owen TOC for Algebra x 2 **",
@@ -1198,13 +1191,65 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Calls/Voicemail",
       "uid": "ZONES:63"
+    },
+    {
+      "source": "TASKS",
+      "id": 12192,
+      "label": "\u2728 Clean filters on Dyson hair products \ud83d\udcdd",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12192"
+    },
+    {
+      "source": "TASKS",
+      "id": 12478,
+      "label": "\u2728 Water snake plants",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12478"
+    },
+    {
+      "source": "TASKS",
+      "id": 12490,
+      "label": "\u2728 Pay Linda, Lindsey & Miriam for the week!",
+      "aw": 4,
+      "pri": "Soon",
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12490"
+    },
+    {
+      "source": "TASKS",
+      "id": 12500,
+      "label": "\u2728 Recharge my twinkle stars \u2728\ud83d\udd0b",
+      "aw": 6,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12500"
     }
   ],
-  "version": 3613,
-  "updated": "2026-12-12T04:16:38.909224+00:00",
+  "version": 3614,
+  "updated": "2026-12-13T02:40:47.882756+00:00",
   "buckets": {
-    "SPIN_WHEEL": 64,
-    "TASKS": 44,
+    "SPIN_WHEEL": 63,
+    "TASKS": 48,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
