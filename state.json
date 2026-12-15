@@ -1192,15 +1192,6 @@
       "uid": "ZONES:76"
     },
     {
-      "source": "ZONES",
-      "zid": 86,
-      "floor": "Personal",
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Epilate Legs",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Epilate Legs",
-      "uid": "ZONES:86"
-    },
-    {
       "source": "TASKS",
       "id": 12466,
       "label": "\u2728 Clean makeup brushes \ud83d\udd8c\ufe0f",
@@ -1260,10 +1251,19 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Emails",
       "uid": "ZONES:65"
+    },
+    {
+      "source": "ZONES",
+      "zid": 87,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Eyebrows",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Eyebrows",
+      "uid": "ZONES:87"
     }
   ],
-  "version": 3621,
-  "updated": "2026-12-15T01:51:39.165436+00:00",
+  "version": 3622,
+  "updated": "2026-12-15T07:24:06.646520+00:00",
   "buckets": {
     "SPIN_WHEEL": 62,
     "TASKS": 50,
