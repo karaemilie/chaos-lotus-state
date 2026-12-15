@@ -610,13 +610,6 @@
     },
     {
       "source": "SPIN_WHEEL",
-      "sid": 1368,
-      "row": 59,
-      "label": "Ask Dad to forward Subaru email",
-      "uid": "SPIN:1368"
-    },
-    {
-      "source": "SPIN_WHEEL",
       "sid": 1371,
       "row": 62,
       "label": "Thankful paragraphs to kids",
@@ -1283,10 +1276,10 @@
       "uid": "TASKS:12504"
     }
   ],
-  "version": 3618,
-  "updated": "2026-12-15T01:49:50.403941+00:00",
+  "version": 3619,
+  "updated": "2026-12-15T01:50:14.721283+00:00",
   "buckets": {
-    "SPIN_WHEEL": 63,
+    "SPIN_WHEEL": 62,
     "TASKS": 51,
     "ZONES": 9,
     "COURAGE": 4,
