@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 86,
+      "floor": "Personal",
+      "label": "👱‍♀️ Epilate Legs",
+      "uid": "ZONES:86",
+      "_ts": "2026-12-15T07:23:43.215Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-15T01:51:40.549Z",
+  "mirroredAt": "2026-12-15T07:23:43.426Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-15T01:51:41.784160+00:00",
-  "lastAutoProcessed": [
-    "ZONES:64"
-  ]
+  }
 }
