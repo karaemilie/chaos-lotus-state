@@ -740,20 +740,6 @@
       "uid": "SPIN:1091"
     },
     {
-      "source": "TASKS",
-      "id": 12352,
-      "row": 356,
-      "label": "\u2728 Cancel Musiah if we're not still using \ud83c\udfb9\u274c",
-      "aw": 4,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Finance",
-      "critical": false,
-      "uid": "TASKS:12352"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1032,
       "row": 13,
@@ -1276,11 +1262,11 @@
       "uid": "TASKS:12504"
     }
   ],
-  "version": 3619,
-  "updated": "2026-12-15T01:50:14.721283+00:00",
+  "version": 3620,
+  "updated": "2026-12-15T01:50:55.985763+00:00",
   "buckets": {
     "SPIN_WHEEL": 62,
-    "TASKS": 51,
+    "TASKS": 50,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
