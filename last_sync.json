@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-13T03:07:48.680952+00:00",
-  "lastRunAlaska": "2026-12-12 18:07 AKST",
+  "lastRun": "2026-12-15T01:09:54.876314+00:00",
+  "lastRunAlaska": "2026-12-14 16:09 AKST",
   "processedCount": 1,
   "processed": [
     {
-      "uid": "ZONES:74",
-      "result": "\u2705 Plant/Family Room Plants (row 77) stamped 2026-12-12"
+      "uid": "ZONES:83",
+      "result": "\u2705 Personal/Retainer (row 86) stamped 2026-12-14"
     }
   ],
   "remainingForClaude": {
@@ -13,10 +13,15 @@
     "adds": 0
   },
   "daySweep": {
-    "added": [],
+    "added": [
+      "TASKS:12466",
+      "TASKS:12469",
+      "TASKS:12491",
+      "TASKS:12504"
+    ],
     "bumped": [],
-    "today": "2026-12-12",
-    "stampToday": "2026-12-12",
+    "today": "2026-12-14",
+    "stampToday": "2026-12-14",
     "ran": true
   }
 }
