@@ -1015,15 +1015,6 @@
       "uid": "ZONES:27"
     },
     {
-      "source": "ZONES",
-      "zid": 83,
-      "floor": "Personal",
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Retainer",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Retainer",
-      "uid": "ZONES:83"
-    },
-    {
       "source": "SPIN_WHEEL",
       "row": 1374,
       "sid": 1374,
@@ -1243,13 +1234,74 @@
       "emoji": "\ud83c\udf31",
       "zoneName": "Corner Nook A",
       "uid": "ZONES:76"
+    },
+    {
+      "source": "ZONES",
+      "zid": 86,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Epilate Legs",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Epilate Legs",
+      "uid": "ZONES:86"
+    },
+    {
+      "source": "TASKS",
+      "id": 12466,
+      "label": "\u2728 Clean makeup brushes \ud83d\udd8c\ufe0f",
+      "aw": 6,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12466"
+    },
+    {
+      "source": "TASKS",
+      "id": 12469,
+      "label": "\u2728 Refill the Venta purifier additive \ud83d\udca7\ud83c\udf2c\ufe0f",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12469"
+    },
+    {
+      "source": "TASKS",
+      "id": 12491,
+      "label": "\u2728 Clear the upstairs trashes",
+      "aw": 4,
+      "pri": null,
+      "dur": 10,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": true,
+      "uid": "TASKS:12491"
+    },
+    {
+      "source": "TASKS",
+      "id": 12504,
+      "label": "\u2728 Review Dad's tasks for the week & send list to Mom \ud83d\udccb\ud83d\udc74\u27a1\ufe0f\ud83d\udc75",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 15,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Family",
+      "critical": false,
+      "uid": "TASKS:12504"
     }
   ],
-  "version": 3616,
-  "updated": "2026-12-13T03:07:46.117795+00:00",
+  "version": 3617,
+  "updated": "2026-12-15T01:09:52.433774+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 48,
+    "TASKS": 52,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
