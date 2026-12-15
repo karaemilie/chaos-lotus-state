@@ -1184,15 +1184,6 @@
     },
     {
       "source": "ZONES",
-      "zid": 64,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb OneTab",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "OneTab",
-      "uid": "ZONES:64"
-    },
-    {
-      "source": "ZONES",
       "zid": 76,
       "floor": "Plant",
       "label": "\ud83c\udf31 Corner Nook A",
@@ -1260,10 +1251,19 @@
       "cat": "Family",
       "critical": false,
       "uid": "TASKS:12504"
+    },
+    {
+      "source": "ZONES",
+      "zid": 65,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb Emails",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "Emails",
+      "uid": "ZONES:65"
     }
   ],
-  "version": 3620,
-  "updated": "2026-12-15T01:50:55.985763+00:00",
+  "version": 3621,
+  "updated": "2026-12-15T01:51:39.165436+00:00",
   "buckets": {
     "SPIN_WHEEL": 62,
     "TASKS": 50,
