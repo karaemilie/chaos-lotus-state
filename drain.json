@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "TASKS",
+      "id": 12409,
+      "row": 385,
+      "label": "✨ Review Pura schedules, adjust/turn off where not needed",
+      "uid": "TASKS:12409",
+      "_ts": "2026-12-15T01:49:38.121Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-15T01:09:53.778Z",
+  "mirroredAt": "2026-12-15T01:49:38.369Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-15T01:09:54.876060+00:00",
-  "lastAutoProcessed": [
-    "ZONES:83"
-  ]
+  }
 }
