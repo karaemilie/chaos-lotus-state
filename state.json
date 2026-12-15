@@ -1183,15 +1183,6 @@
       "uid": "TASKS:12500"
     },
     {
-      "source": "ZONES",
-      "zid": 76,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Corner Nook A",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Corner Nook A",
-      "uid": "ZONES:76"
-    },
-    {
       "source": "TASKS",
       "id": 12466,
       "label": "\u2728 Clean makeup brushes \ud83d\udd8c\ufe0f",
@@ -1260,10 +1251,19 @@
       "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
       "zoneName": "Eyebrows",
       "uid": "ZONES:87"
+    },
+    {
+      "source": "ZONES",
+      "zid": 77,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Corner Nook B",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Corner Nook B",
+      "uid": "ZONES:77"
     }
   ],
-  "version": 3622,
-  "updated": "2026-12-15T07:24:06.646520+00:00",
+  "version": 3623,
+  "updated": "2026-12-15T07:33:46.502720+00:00",
   "buckets": {
     "SPIN_WHEEL": 62,
     "TASKS": 50,
