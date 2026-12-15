@@ -539,20 +539,6 @@
       "uid": "SPIN:1009"
     },
     {
-      "source": "TASKS",
-      "id": 12409,
-      "row": 385,
-      "label": "\u2728 Review Pura schedules, adjust/turn off where not needed",
-      "aw": 4,
-      "pri": "Medium",
-      "dur": 15,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12409"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1227,
       "row": 34,
@@ -1297,11 +1283,11 @@
       "uid": "TASKS:12504"
     }
   ],
-  "version": 3617,
-  "updated": "2026-12-15T01:09:52.433774+00:00",
+  "version": 3618,
+  "updated": "2026-12-15T01:49:50.403941+00:00",
   "buckets": {
     "SPIN_WHEEL": 63,
-    "TASKS": 52,
+    "TASKS": 51,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
