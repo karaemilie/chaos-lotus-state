@@ -1,9 +1,25 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "SPIN_WHEEL",
+      "row": 59,
+      "label": "Ask Dad to forward Subaru email",
+      "uid": "SPIN:1368",
+      "_ts": "2026-12-15T01:49:54.668Z"
+    },
+    {
+      "source": "TASKS",
+      "id": 12352,
+      "row": 356,
+      "label": "✨ Cancel Musiah if we're not still using 🎹❌",
+      "uid": "TASKS:12352",
+      "_ts": "2026-12-15T01:50:18.217Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-15T01:50:16.084Z",
+  "mirroredAt": "2026-12-15T01:50:18.453Z",
   "counts": {
-    "completions": 0,
+    "completions": 2,
     "adds": 0
   }
 }
