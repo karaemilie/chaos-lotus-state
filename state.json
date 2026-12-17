@@ -1061,15 +1061,6 @@
       "uid": "ZONES:62"
     },
     {
-      "source": "ZONES",
-      "zid": 75,
-      "floor": "Plant",
-      "label": "\ud83c\udf31 Main floor Down Low",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Main floor Down Low",
-      "uid": "ZONES:75"
-    },
-    {
       "source": "TASKS",
       "id": 12402,
       "label": "\u2728 Cancel ultraviner $15/month if not using",
@@ -1260,13 +1251,61 @@
       "emoji": "\ud83c\udf31",
       "zoneName": "Corner Nook B",
       "uid": "ZONES:77"
+    },
+    {
+      "source": "ZONES",
+      "zid": 79,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Kitchen Up High",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Kitchen Up High",
+      "uid": "ZONES:79"
+    },
+    {
+      "source": "TASKS",
+      "id": 12347,
+      "label": "\u2728 Evaluate placing Alaska Club membership on hold \ud83d\udcdd",
+      "aw": 3,
+      "pri": "Medium",
+      "dur": 15,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12347"
+    },
+    {
+      "source": "TASKS",
+      "id": 12433,
+      "label": "\u2728 Cancel Khanmigo if not using",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12433"
+    },
+    {
+      "source": "TASKS",
+      "id": 12442,
+      "label": "\u2728 Downgrade Hulu to ads plan if not using",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 5,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12442"
     }
   ],
-  "version": 3623,
-  "updated": "2026-12-15T07:33:46.502720+00:00",
+  "version": 3624,
+  "updated": "2026-12-17T02:56:21.054231+00:00",
   "buckets": {
     "SPIN_WHEEL": 62,
-    "TASKS": 50,
+    "TASKS": 53,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
