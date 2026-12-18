@@ -652,20 +652,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12193,
-      "row": 285,
-      "label": "\u2728 Monthly pill box fill time",
-      "aw": 4,
-      "pri": "Soon",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:12193"
-    },
-    {
-      "source": "TASKS",
       "id": 12290,
       "row": 324,
       "label": "\u2728 Air tags - check batteries",
@@ -1301,11 +1287,11 @@
       "uid": "ZONES:88"
     }
   ],
-  "version": 3625,
-  "updated": "2026-12-17T02:57:12.419073+00:00",
+  "version": 3626,
+  "updated": "2026-12-18T02:13:14.890745+00:00",
   "buckets": {
     "SPIN_WHEEL": 62,
-    "TASKS": 53,
+    "TASKS": 52,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
