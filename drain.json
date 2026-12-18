@@ -1,14 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "TASKS",
+      "id": 12193,
+      "row": 285,
+      "label": "✨ Monthly pill box fill time",
+      "uid": "TASKS:12193",
+      "_ts": "2026-12-18T02:12:46.691Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-17T02:57:13.731Z",
+  "mirroredAt": "2026-12-18T02:12:46.947Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-17T02:57:14.797989+00:00",
-  "lastAutoProcessed": [
-    "ZONES:75",
-    "ZONES:87"
-  ]
+  }
 }
