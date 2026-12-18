@@ -14,11 +14,25 @@
         "recValue": null
       },
       "_ts": "2026-12-18T21:56:04.557Z"
+    },
+    {
+      "source": "PLUS_ADD",
+      "label": "Ask Linc if he wants guest lesson to polish piece",
+      "_addedAt": "2026-12-18T21:56:35.786Z",
+      "newtask": {
+        "label": "Ask Linc if he wants guest lesson to polish piece",
+        "start": "2026-12-21",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-18T21:56:35.945Z"
     }
   ],
-  "mirroredAt": "2026-12-18T21:56:04.781Z",
+  "mirroredAt": "2026-12-18T21:56:36.179Z",
   "counts": {
     "completions": 0,
-    "adds": 1
+    "adds": 2
   }
 }
