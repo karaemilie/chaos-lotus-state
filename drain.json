@@ -1,13 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-18T02:13:18.033Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Help Linc look at songs for state solo & ensemble",
+      "_addedAt": "2026-12-18T21:56:04.423Z",
+      "newtask": {
+        "label": "Help Linc look at songs for state solo & ensemble",
+        "start": "2026-12-26",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-18T21:56:04.557Z"
+    }
+  ],
+  "mirroredAt": "2026-12-18T21:56:04.781Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-18T02:13:19.184630+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12193"
-  ]
+    "adds": 1
+  }
 }
