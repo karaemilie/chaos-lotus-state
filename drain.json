@@ -2,21 +2,6 @@
   "completions": [
     {
       "source": "TASKS",
-      "id": 12152,
-      "row": 265,
-      "label": "✨ Eval check in: kids income, file status, AOTC and Lifetime Learning Credit 📝",
-      "uid": "TASKS:12152",
-      "_ts": "2026-12-19T10:42:49.533Z"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "row": 58,
-      "label": "Research plan for plant sales in Etsy shop",
-      "uid": "SPIN:1366",
-      "_ts": "2026-12-19T10:42:57.829Z"
-    },
-    {
-      "source": "TASKS",
       "id": 12448,
       "row": 410,
       "label": "✨ Use Claude budget on new projects or app feature development 🧠⏳ 📝",
@@ -25,78 +10,6 @@
     }
   ],
   "adds": [
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ Transfer $ 1483 from Wells Fargo for Morpho",
-      "_addedAt": "2026-12-19T10:42:13.006Z",
-      "toDash": {
-        "key": "SPIN:1369",
-        "uid": "SPIN:1369",
-        "label": "Transfer $ 1483 from Wells Fargo for Morpho",
-        "kind": "spin_wheel",
-        "payload": {
-          "source": "SPIN_WHEEL",
-          "row": 60,
-          "label": "Transfer $ 1483 from Wells Fargo for Morpho",
-          "uid": "SPIN:1369"
-        }
-      },
-      "_ts": "2026-12-19T10:42:13.139Z"
-    },
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ Help Bentley find music class online",
-      "_addedAt": "2026-12-19T10:42:20.916Z",
-      "toDash": {
-        "key": "SPIN:1362",
-        "uid": "SPIN:1362",
-        "label": "Help Bentley find music class online",
-        "kind": "spin_wheel",
-        "payload": {
-          "source": "SPIN_WHEEL",
-          "row": 57,
-          "label": "Help Bentley find music class online",
-          "uid": "SPIN:1362"
-        }
-      },
-      "_ts": "2026-12-19T10:42:21.056Z"
-    },
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ Glass claim - call",
-      "_addedAt": "2026-12-19T10:42:31.285Z",
-      "toDash": {
-        "key": "SPIN:1334",
-        "uid": "SPIN:1334",
-        "label": "Glass claim - call",
-        "kind": "spin_wheel",
-        "payload": {
-          "source": "SPIN_WHEEL",
-          "row": 51,
-          "label": "Glass claim - call",
-          "uid": "SPIN:1334"
-        }
-      },
-      "_ts": "2026-12-19T10:42:31.405Z"
-    },
-    {
-      "source": "PLUS_ADD",
-      "label": "➡️ Set up Home Assistant",
-      "_addedAt": "2026-12-19T10:42:39.870Z",
-      "toDash": {
-        "key": "SPIN:1283",
-        "uid": "SPIN:1283",
-        "label": "Set up Home Assistant",
-        "kind": "spin_wheel",
-        "payload": {
-          "source": "SPIN_WHEEL",
-          "row": 43,
-          "label": "Set up Home Assistant",
-          "uid": "SPIN:1283"
-        }
-      },
-      "_ts": "2026-12-19T10:42:39.977Z"
-    },
     {
       "source": "PLUS_ADD",
       "label": "✨ Reread clutter control article (stylebyemilyhenderson.com) 📝",
@@ -110,9 +23,9 @@
       "_ts": "2026-12-19T10:43:20.466Z"
     }
   ],
-  "mirroredAt": "2026-12-19T10:43:24.321Z",
+  "mirroredAt": "2026-12-19T10:43:31.707Z",
   "counts": {
-    "completions": 3,
-    "adds": 5
+    "completions": 1,
+    "adds": 1
   }
 }
