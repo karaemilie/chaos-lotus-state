@@ -58,20 +58,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12152,
-      "row": 265,
-      "label": "\u2728 Eval check in: kids income, file status, AOTC and Lifetime Learning Credit \ud83d\udcdd",
-      "aw": 3,
-      "pri": "High",
-      "dur": 30,
-      "ml": "Medium",
-      "proj": null,
-      "cat": "Finance",
-      "critical": false,
-      "uid": "TASKS:12152"
-    },
-    {
-      "source": "TASKS",
       "id": 10436,
       "row": 81,
       "label": "\u2728 Add solo & ensemble to calendar, find group & solo pieces",
@@ -187,13 +173,6 @@
       "label": "\ud83d\udd25 Review Jake's 529 investments with him \ud83d\udcdd",
       "emoji": "\ud83d\udd25",
       "uid": "COURAGE:10162:0"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1366,
-      "row": 58,
-      "label": "Research plan for plant sales in Etsy shop",
-      "uid": "SPIN:1366"
     },
     {
       "source": "TASKS",
@@ -1250,11 +1229,11 @@
       "uid": "TASKS:12449"
     }
   ],
-  "version": 3632,
-  "updated": "2026-12-19T10:37:57.450124+00:00",
+  "version": 3633,
+  "updated": "2026-12-19T10:43:28.482036+00:00",
   "buckets": {
-    "SPIN_WHEEL": 61,
-    "TASKS": 50,
+    "SPIN_WHEEL": 60,
+    "TASKS": 49,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
