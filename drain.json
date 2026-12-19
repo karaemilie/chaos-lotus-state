@@ -1,14 +1,22 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-19T10:36:59.997Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "✨ Help Evan plan a game night 🎲🎮",
+      "_addedAt": "2026-12-19T10:37:35.925Z",
+      "reschedule": {
+        "uid": "TASKS:12157",
+        "id": 12157,
+        "label": "✨ Help Evan plan a game night 🎲🎮",
+        "start": "2026-12-27"
+      },
+      "_ts": "2026-12-19T10:37:36.082Z"
+    }
+  ],
+  "mirroredAt": "2026-12-19T10:37:36.297Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-19T10:37:01.105601+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12467",
-    "TASKS:12197"
-  ]
+    "adds": 1
+  }
 }
