@@ -600,20 +600,6 @@
       "uid": "SPIN:484"
     },
     {
-      "source": "TASKS",
-      "id": 12464,
-      "row": 424,
-      "label": "\u2728 Weekly meal planning",
-      "aw": 4,
-      "pri": "High",
-      "dur": 30,
-      "ml": "Medium",
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12464"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1069,
       "row": 17,
@@ -666,27 +652,6 @@
       "uid": "ZONES:42"
     },
     {
-      "source": "TASKS",
-      "id": 12386,
-      "row": 377,
-      "label": "\u2728 Review next two-three months travel, task to buy tickets (compare one ways and round trips) - mileage tickets \ud83d\udcdd",
-      "aw": 3,
-      "pri": "Medium",
-      "dur": 15,
-      "ml": "Medium",
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12386"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1185,
-      "row": 30,
-      "label": "Plot out six week plan to handle end of quarter work samples",
-      "uid": "SPIN:1185"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1319,
       "row": 48,
@@ -720,13 +685,6 @@
       "row": 57,
       "label": "Help Bentley find music class online",
       "uid": "SPIN:1362"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1373,
-      "row": 64,
-      "label": "Write Ruth",
-      "uid": "SPIN:1373"
     },
     {
       "source": "SPIN_WHEEL",
@@ -961,11 +919,11 @@
       "uid": "TASKS:12523"
     }
   ],
-  "version": 3637,
-  "updated": "2026-12-19T10:46:29.187606+00:00",
+  "version": 3638,
+  "updated": "2026-12-19T10:47:19.878685+00:00",
   "buckets": {
-    "SPIN_WHEEL": 56,
-    "TASKS": 31,
+    "SPIN_WHEEL": 54,
+    "TASKS": 29,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
