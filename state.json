@@ -688,27 +688,6 @@
     },
     {
       "source": "SPIN_WHEEL",
-      "sid": 1356,
-      "row": 55,
-      "label": "Evan rock shoes",
-      "uid": "SPIN:1356"
-    },
-    {
-      "source": "TASKS",
-      "id": 12436,
-      "row": 399,
-      "label": "\u2728 Send text update to mother-in-law \ud83d\udcdd",
-      "aw": 3,
-      "pri": "Medium",
-      "dur": 5,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12436"
-    },
-    {
-      "source": "SPIN_WHEEL",
       "sid": 1319,
       "row": 48,
       "label": "Pull up Jake 529 reimbursements",
@@ -790,19 +769,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12482,
-      "label": "\u2728 Update school lists for Lincoln & Evan",
-      "aw": 4,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Education",
-      "critical": false,
-      "uid": "TASKS:12482"
-    },
-    {
-      "source": "TASKS",
       "id": 12234,
       "label": "\u2728 Charge the forget-me-not candles \ud83d\udd6f\ufe0f\ud83d\udc99",
       "aw": 6,
@@ -841,19 +807,6 @@
       "uid": "TASKS:12447"
     },
     {
-      "source": "TASKS",
-      "id": 12499,
-      "label": "\u2728 Refill vitamin boxes for Lincoln & Evan \ud83d\udc8a",
-      "aw": 5,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Family/Education",
-      "critical": false,
-      "uid": "TASKS:12499"
-    },
-    {
       "source": "ZONES",
       "zid": 62,
       "floor": "Digital",
@@ -861,58 +814,6 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Messages",
       "uid": "ZONES:62"
-    },
-    {
-      "source": "TASKS",
-      "id": 12402,
-      "label": "\u2728 Cancel ultraviner $15/month if not using",
-      "aw": 3,
-      "pri": "Medium",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Finance",
-      "critical": false,
-      "uid": "TASKS:12402"
-    },
-    {
-      "source": "TASKS",
-      "id": 12410,
-      "label": "\u2728 Cancel GAlarm?",
-      "aw": 3,
-      "pri": "Medium",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Finance",
-      "critical": false,
-      "uid": "TASKS:12410"
-    },
-    {
-      "source": "TASKS",
-      "id": 12483,
-      "label": "\u2728 Put on new tattoo",
-      "aw": 4,
-      "pri": 3,
-      "dur": 10,
-      "ml": "Low",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:12483"
-    },
-    {
-      "source": "TASKS",
-      "id": 12492,
-      "label": "\u2728 Drive with Evan \ud83d\ude97\ud83e\uddd1\u200d\ud83c\udf93",
-      "aw": 4,
-      "pri": "Medium",
-      "dur": 30,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12492"
     },
     {
       "source": "ZONES",
@@ -1136,13 +1037,26 @@
       "cat": "Finance",
       "critical": false,
       "uid": "TASKS:12449"
+    },
+    {
+      "source": "TASKS",
+      "id": 12523,
+      "label": "\u2728 Pick my Instant Pot meal for the week! \ud83c\udf72\u23f2\ufe0f",
+      "aw": 4,
+      "pri": "Medium",
+      "dur": 10,
+      "ml": "Easy",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12523"
     }
   ],
-  "version": 3635,
-  "updated": "2026-12-19T10:44:58.144279+00:00",
+  "version": 3636,
+  "updated": "2026-12-19T10:45:45.517659+00:00",
   "buckets": {
-    "SPIN_WHEEL": 57,
-    "TASKS": 44,
+    "SPIN_WHEEL": 56,
+    "TASKS": 38,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
