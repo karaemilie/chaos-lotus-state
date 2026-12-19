@@ -36,11 +36,29 @@
         }
       },
       "_ts": "2026-12-19T10:42:21.056Z"
+    },
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ Glass claim - call",
+      "_addedAt": "2026-12-19T10:42:31.285Z",
+      "toDash": {
+        "key": "SPIN:1334",
+        "uid": "SPIN:1334",
+        "label": "Glass claim - call",
+        "kind": "spin_wheel",
+        "payload": {
+          "source": "SPIN_WHEEL",
+          "row": 51,
+          "label": "Glass claim - call",
+          "uid": "SPIN:1334"
+        }
+      },
+      "_ts": "2026-12-19T10:42:31.405Z"
     }
   ],
-  "mirroredAt": "2026-12-19T10:42:21.264Z",
+  "mirroredAt": "2026-12-19T10:42:31.631Z",
   "counts": {
     "completions": 0,
-    "adds": 2
+    "adds": 3
   }
 }
