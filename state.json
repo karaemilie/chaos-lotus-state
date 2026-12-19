@@ -136,13 +136,6 @@
     },
     {
       "source": "SPIN_WHEEL",
-      "sid": 1372,
-      "row": 63,
-      "label": "Take any apps living in Dispatch out of it",
-      "uid": "SPIN:1372"
-    },
-    {
-      "source": "SPIN_WHEEL",
       "sid": 1283,
       "row": 43,
       "label": "Set up Home Assistant",
@@ -1299,10 +1292,10 @@
       "uid": "TASKS:12449"
     }
   ],
-  "version": 3629,
-  "updated": "2026-12-19T10:34:53.115370+00:00",
+  "version": 3630,
+  "updated": "2026-12-19T10:36:15.158897+00:00",
   "buckets": {
-    "SPIN_WHEEL": 62,
+    "SPIN_WHEEL": 61,
     "TASKS": 53,
     "ZONES": 9,
     "COURAGE": 4,
