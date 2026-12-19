@@ -1,9 +1,28 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-19T10:38:48.371Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "➡️ Transfer $ 1483 from Wells Fargo for Morpho",
+      "_addedAt": "2026-12-19T10:42:13.006Z",
+      "toDash": {
+        "key": "SPIN:1369",
+        "uid": "SPIN:1369",
+        "label": "Transfer $ 1483 from Wells Fargo for Morpho",
+        "kind": "spin_wheel",
+        "payload": {
+          "source": "SPIN_WHEEL",
+          "row": 60,
+          "label": "Transfer $ 1483 from Wells Fargo for Morpho",
+          "uid": "SPIN:1369"
+        }
+      },
+      "_ts": "2026-12-19T10:42:13.139Z"
+    }
+  ],
+  "mirroredAt": "2026-12-19T10:42:13.349Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
