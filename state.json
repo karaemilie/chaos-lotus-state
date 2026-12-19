@@ -957,15 +957,6 @@
       "uid": "MAINTENANCE:146"
     },
     {
-      "source": "ZONES",
-      "zid": 27,
-      "floor": "Main Floor",
-      "label": "\ud83e\uddfa Main Floor Family",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Main Floor Family",
-      "uid": "ZONES:27"
-    },
-    {
       "source": "SPIN_WHEEL",
       "row": 1374,
       "sid": 1374,
@@ -1285,10 +1276,19 @@
       "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
       "zoneName": "Feet Care & Pedi",
       "uid": "ZONES:90"
+    },
+    {
+      "source": "ZONES",
+      "zid": 28,
+      "floor": "Main Floor",
+      "label": "\ud83e\uddfa Music Room",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "Music Room",
+      "uid": "ZONES:28"
     }
   ],
-  "version": 3627,
-  "updated": "2026-12-19T00:08:32.965305+00:00",
+  "version": 3628,
+  "updated": "2026-12-19T00:09:25.213458+00:00",
   "buckets": {
     "SPIN_WHEEL": 62,
     "TASKS": 52,
