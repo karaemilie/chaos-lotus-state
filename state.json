@@ -22,20 +22,6 @@
       "uid": "SPIN:1027"
     },
     {
-      "source": "TASKS",
-      "id": 12462,
-      "row": 422,
-      "label": "\u2728 Check for South weekly schedule adjustments",
-      "aw": 3,
-      "pri": "Soon",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Education",
-      "critical": false,
-      "uid": "TASKS:12462"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1165,
       "row": 28,
@@ -1285,13 +1271,39 @@
       "emoji": "\ud83e\uddfa",
       "zoneName": "Music Room",
       "uid": "ZONES:28"
+    },
+    {
+      "source": "TASKS",
+      "id": 12378,
+      "label": "\u2728 Charge the red candles \ud83d\udd6f\ufe0f\u2764\ufe0f",
+      "aw": 6,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12378"
+    },
+    {
+      "source": "TASKS",
+      "id": 12449,
+      "label": "\u2728 Cancel Wordlize subscriptions (x2)",
+      "aw": 3,
+      "pri": null,
+      "dur": 15,
+      "ml": null,
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12449"
     }
   ],
-  "version": 3628,
-  "updated": "2026-12-19T00:09:25.213458+00:00",
+  "version": 3629,
+  "updated": "2026-12-19T10:34:53.115370+00:00",
   "buckets": {
     "SPIN_WHEEL": 62,
-    "TASKS": 52,
+    "TASKS": 53,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
