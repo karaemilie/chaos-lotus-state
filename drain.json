@@ -1,6 +1,36 @@
 {
   "completions": [
     {
+      "source": "TASKS",
+      "id": 12152,
+      "row": 265,
+      "label": "✨ Eval check in: kids income, file status, AOTC and Lifetime Learning Credit 📝",
+      "uid": "TASKS:12152",
+      "_ts": "2026-12-19T10:42:49.533Z"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "row": 58,
+      "label": "Research plan for plant sales in Etsy shop",
+      "uid": "SPIN:1366",
+      "_ts": "2026-12-19T10:42:57.829Z"
+    },
+    {
+      "source": "TASKS",
+      "id": 12448,
+      "row": 410,
+      "label": "✨ Use Claude budget on new projects or app feature development 🧠⏳ 📝",
+      "uid": "TASKS:12448",
+      "_ts": "2026-12-19T10:43:24.114Z"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "row": 34,
+      "label": "Sell bunk bed A",
+      "uid": "SPIN:1227",
+      "_ts": "2026-12-19T10:43:47.589Z"
+    },
+    {
       "source": "SPIN_WHEEL",
       "row": 53,
       "label": "Jake hoodie",
@@ -13,12 +43,33 @@
       "label": "Christmas tix Jake both way change",
       "uid": "SPIN:1336",
       "_ts": "2026-12-19T10:44:11.761Z"
+    },
+    {
+      "source": "TASKS",
+      "id": 12452,
+      "row": 413,
+      "label": "✨ Audit tasks with no start date + orphaned recurring tasks 📋⚖️",
+      "uid": "TASKS:12452",
+      "_ts": "2026-12-19T10:44:23.495Z"
     }
   ],
-  "adds": [],
-  "mirroredAt": "2026-12-19T10:44:14.596Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "✨ Reread clutter control article (stylebyemilyhenderson.com) 📝",
+      "_addedAt": "2026-12-19T10:43:20.345Z",
+      "reschedule": {
+        "uid": "TASKS:11180",
+        "id": 11180,
+        "label": "✨ Reread clutter control article (stylebyemilyhenderson.com) 📝",
+        "start": "2027-01-19"
+      },
+      "_ts": "2026-12-19T10:43:20.466Z"
+    }
+  ],
+  "mirroredAt": "2026-12-19T10:44:23.697Z",
   "counts": {
-    "completions": 2,
-    "adds": 0
+    "completions": 7,
+    "adds": 1
   }
 }
