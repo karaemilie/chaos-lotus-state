@@ -51,25 +51,20 @@
       "label": "✨ Audit tasks with no start date + orphaned recurring tasks 📋⚖️",
       "uid": "TASKS:12452",
       "_ts": "2026-12-19T10:44:23.495Z"
-    }
-  ],
-  "adds": [
+    },
     {
-      "source": "PLUS_ADD",
-      "label": "✨ Reread clutter control article (stylebyemilyhenderson.com) 📝",
-      "_addedAt": "2026-12-19T10:43:20.345Z",
-      "reschedule": {
-        "uid": "TASKS:11180",
-        "id": 11180,
-        "label": "✨ Reread clutter control article (stylebyemilyhenderson.com) 📝",
-        "start": "2027-01-19"
-      },
-      "_ts": "2026-12-19T10:43:20.466Z"
+      "source": "TASKS",
+      "id": 12485,
+      "row": 442,
+      "label": "✨ Pick my Instant Pot meal for the week! 🍲⏲️",
+      "uid": "TASKS:12485",
+      "_ts": "2026-12-19T10:44:27.282Z"
     }
   ],
-  "mirroredAt": "2026-12-19T10:44:23.697Z",
+  "adds": [],
+  "mirroredAt": "2026-12-19T10:44:27.482Z",
   "counts": {
-    "completions": 7,
-    "adds": 1
+    "completions": 8,
+    "adds": 0
   }
 }
