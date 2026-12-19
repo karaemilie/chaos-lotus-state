@@ -29,6 +29,13 @@
       "label": "Sell bunk bed A",
       "uid": "SPIN:1227",
       "_ts": "2026-12-19T10:43:47.589Z"
+    },
+    {
+      "source": "SPIN_WHEEL",
+      "row": 53,
+      "label": "Jake hoodie",
+      "uid": "SPIN:1340",
+      "_ts": "2026-12-19T10:44:01.245Z"
     }
   ],
   "adds": [
@@ -117,9 +124,9 @@
       "_ts": "2026-12-19T10:43:20.466Z"
     }
   ],
-  "mirroredAt": "2026-12-19T10:43:47.792Z",
+  "mirroredAt": "2026-12-19T10:44:01.445Z",
   "counts": {
-    "completions": 4,
+    "completions": 5,
     "adds": 5
   }
 }
