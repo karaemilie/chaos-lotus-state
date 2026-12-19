@@ -88,11 +88,23 @@
         }
       },
       "_ts": "2026-12-19T10:42:39.977Z"
+    },
+    {
+      "source": "PLUS_ADD",
+      "label": "✨ Reread clutter control article (stylebyemilyhenderson.com) 📝",
+      "_addedAt": "2026-12-19T10:43:20.345Z",
+      "reschedule": {
+        "uid": "TASKS:11180",
+        "id": 11180,
+        "label": "✨ Reread clutter control article (stylebyemilyhenderson.com) 📝",
+        "start": "2027-01-19"
+      },
+      "_ts": "2026-12-19T10:43:20.466Z"
     }
   ],
-  "mirroredAt": "2026-12-19T10:42:58.041Z",
+  "mirroredAt": "2026-12-19T10:43:20.674Z",
   "counts": {
     "completions": 2,
-    "adds": 4
+    "adds": 5
   }
 }
