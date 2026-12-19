@@ -372,20 +372,6 @@
     },
     {
       "source": "TASKS",
-      "id": 11180,
-      "row": 131,
-      "label": "\u2728 Reread clutter control article (stylebyemilyhenderson.com) \ud83d\udcdd",
-      "aw": 4,
-      "pri": "Low",
-      "dur": 5,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:11180"
-    },
-    {
-      "source": "TASKS",
       "id": 12031,
       "row": 242,
       "label": "\u2728 Replace Opal Ice Filter",
@@ -397,20 +383,6 @@
       "cat": "Home",
       "critical": false,
       "uid": "TASKS:12031"
-    },
-    {
-      "source": "TASKS",
-      "id": 12448,
-      "row": 410,
-      "label": "\u2728 Use Claude budget on new projects or app feature development \ud83e\udde0\u23f3 \ud83d\udcdd",
-      "aw": 4,
-      "pri": "High",
-      "dur": 30,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:12448"
     },
     {
       "source": "SPIN_WHEEL",
@@ -453,13 +425,6 @@
       "row": 9,
       "label": "Research current available robots",
       "uid": "SPIN:1009"
-    },
-    {
-      "source": "SPIN_WHEEL",
-      "sid": 1227,
-      "row": 34,
-      "label": "Sell bunk bed A",
-      "uid": "SPIN:1227"
     },
     {
       "source": "SPIN_WHEEL",
@@ -1229,11 +1194,11 @@
       "uid": "TASKS:12449"
     }
   ],
-  "version": 3633,
-  "updated": "2026-12-19T10:43:28.482036+00:00",
+  "version": 3634,
+  "updated": "2026-12-19T10:44:11.753560+00:00",
   "buckets": {
-    "SPIN_WHEEL": 60,
-    "TASKS": 49,
+    "SPIN_WHEEL": 59,
+    "TASKS": 47,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
