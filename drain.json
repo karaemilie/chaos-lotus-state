@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "TASKS",
+      "id": 12462,
+      "row": 422,
+      "label": "✨ Check for South weekly schedule adjustments",
+      "uid": "TASKS:12462",
+      "_ts": "2026-12-19T10:34:33.788Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-19T00:09:26.677Z",
+  "mirroredAt": "2026-12-19T10:34:34.011Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-19T00:09:28.079470+00:00",
-  "lastAutoProcessed": [
-    "ZONES:27"
-  ]
+  }
 }
