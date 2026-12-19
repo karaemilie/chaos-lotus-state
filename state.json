@@ -238,20 +238,6 @@
       "uid": "TASKS:12431"
     },
     {
-      "source": "TASKS",
-      "id": 12157,
-      "row": 269,
-      "label": "\u2728 Help Evan plan a game night \ud83c\udfb2\ud83c\udfae",
-      "aw": 6,
-      "pri": "Medium",
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Family",
-      "critical": false,
-      "uid": "TASKS:12157"
-    },
-    {
       "source": "COURAGE",
       "parentId": 10009,
       "parentRow": 2,
@@ -1264,11 +1250,11 @@
       "uid": "TASKS:12449"
     }
   ],
-  "version": 3631,
-  "updated": "2026-12-19T10:36:57.140839+00:00",
+  "version": 3632,
+  "updated": "2026-12-19T10:37:57.450124+00:00",
   "buckets": {
     "SPIN_WHEEL": 61,
-    "TASKS": 51,
+    "TASKS": 50,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
