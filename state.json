@@ -642,16 +642,6 @@
       "uid": "SPIN:505"
     },
     {
-      "source": "ZONES",
-      "zid": 42,
-      "floor": "Basement",
-      "row": 44,
-      "label": "\ud83e\uddfa Basement Foyer",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Basement Foyer",
-      "uid": "ZONES:42"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1319,
       "row": 48,
@@ -917,10 +907,19 @@
       "cat": "Home",
       "critical": false,
       "uid": "TASKS:12523"
+    },
+    {
+      "source": "ZONES",
+      "zid": 43,
+      "floor": "Basement",
+      "label": "\ud83e\uddfa Basement Craft Zone",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "Basement Craft Zone",
+      "uid": "ZONES:43"
     }
   ],
-  "version": 3638,
-  "updated": "2026-12-19T10:47:19.878685+00:00",
+  "version": 3639,
+  "updated": "2026-12-20T06:36:23.137889+00:00",
   "buckets": {
     "SPIN_WHEEL": 54,
     "TASKS": 29,
