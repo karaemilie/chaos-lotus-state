@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-20T06:36:25.338522+00:00",
-  "lastRunAlaska": "2026-12-19 21:36 AKST",
+  "lastRun": "2026-12-22T00:37:54.132025+00:00",
+  "lastRunAlaska": "2026-12-21 15:37 AKST",
   "processedCount": 1,
   "processed": [
     {
-      "uid": "ZONES:42",
-      "result": "\u2705 Basement/Basement Foyer (row 44) stamped 2026-12-19"
+      "uid": "ZONES:65",
+      "result": "\u2705 Digital/Emails (row 67) stamped 2026-12-21"
     }
   ],
   "remainingForClaude": {
@@ -13,10 +13,17 @@
     "adds": 0
   },
   "daySweep": {
-    "added": [],
+    "added": [
+      "TASKS:12424",
+      "TASKS:12451",
+      "TASKS:12518",
+      "TASKS:12533",
+      "TASKS:12534",
+      "TASKS:12540"
+    ],
     "bumped": [],
-    "today": "2026-12-19",
-    "stampToday": "2026-12-19",
+    "today": "2026-12-21",
+    "stampToday": "2026-12-21",
     "ran": true
   }
 }
