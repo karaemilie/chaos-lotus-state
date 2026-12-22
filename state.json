@@ -949,19 +949,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12533,
-      "label": "\u2728 Clear the upstairs trashes",
-      "aw": 4,
-      "pri": null,
-      "dur": 10,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Home",
-      "critical": true,
-      "uid": "TASKS:12533"
-    },
-    {
-      "source": "TASKS",
       "id": 12534,
       "label": "\u2728 Review Dad's tasks for the week & send list to Mom \ud83d\udccb\ud83d\udc74\u27a1\ufe0f\ud83d\udc75",
       "aw": 4,
@@ -996,11 +983,11 @@
       "uid": "ZONES:80"
     }
   ],
-  "version": 3641,
-  "updated": "2026-12-22T03:11:21.861909+00:00",
+  "version": 3642,
+  "updated": "2026-12-22T07:42:29.707440+00:00",
   "buckets": {
     "SPIN_WHEEL": 54,
-    "TASKS": 35,
+    "TASKS": 34,
     "ZONES": 9,
     "COURAGE": 4,
     "MAINTENANCE": 2
