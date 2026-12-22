@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 65,
+      "floor": "Digital",
+      "label": "💻 Emails",
+      "uid": "ZONES:65",
+      "_ts": "2026-12-22T00:37:19.203Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-20T06:36:24.287Z",
+  "mirroredAt": "2026-12-22T00:37:19.549Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-20T06:36:25.338183+00:00",
-  "lastAutoProcessed": [
-    "ZONES:42"
-  ]
+  }
 }
