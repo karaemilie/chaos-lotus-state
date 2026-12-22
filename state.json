@@ -998,16 +998,16 @@
     },
     {
       "source": "ZONES",
-      "zid": 44,
+      "zid": 45,
       "floor": "Basement",
-      "label": "\ud83e\uddfa Basement Main Area",
+      "label": "\ud83e\uddfa Crawlspace",
       "emoji": "\ud83e\uddfa",
-      "zoneName": "Basement Main Area",
-      "uid": "ZONES:44"
+      "zoneName": "Crawlspace",
+      "uid": "ZONES:45"
     }
   ],
-  "version": 3644,
-  "updated": "2026-12-22T08:07:49.974939+00:00",
+  "version": 3645,
+  "updated": "2026-12-22T08:58:23.086538+00:00",
   "buckets": {
     "TASKS": 35,
     "SPIN_WHEEL": 54,
