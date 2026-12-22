@@ -88,23 +88,6 @@
       "sentAt": "2026-12-19T10:42:13.006Z"
     },
     {
-      "key": "SPIN:1362",
-      "uid": "SPIN:1362",
-      "label": "Help Bentley find music class online",
-      "kind": "spin_wheel",
-      "payload": {
-        "source": "SPIN_WHEEL",
-        "row": 57,
-        "label": "Help Bentley find music class online",
-        "uid": "SPIN:1362"
-      },
-      "micro": null,
-      "parent": null,
-      "next": [],
-      "parentPayload": null,
-      "sentAt": "2026-12-19T10:42:20.916Z"
-    },
-    {
       "key": "SPIN:1334",
       "uid": "SPIN:1334",
       "label": "Glass claim - call",
@@ -139,6 +122,11 @@
       "sentAt": "2026-12-19T10:42:39.870Z"
     }
   ],
-  "done": [],
-  "updated": "2026-12-19T10:43:25.400579+00:00"
+  "done": [
+    {
+      "key": "SPIN:1362",
+      "at": "2026-12-22T10:24:17.942474+00:00"
+    }
+  ],
+  "updated": "2026-12-22T10:24:17.942474+00:00"
 }
