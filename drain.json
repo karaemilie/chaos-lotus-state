@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 77,
+      "floor": "Plant",
+      "label": "🌱 Corner Nook B",
+      "uid": "ZONES:77",
+      "_ts": "2026-12-22T03:11:05.455Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-22T00:37:53.073Z",
+  "mirroredAt": "2026-12-22T03:11:05.692Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-22T00:37:54.131802+00:00",
-  "lastAutoProcessed": [
-    "ZONES:65"
-  ]
+  }
 }
