@@ -452,16 +452,6 @@
       "uid": "SPIN:1013"
     },
     {
-      "source": "ZONES",
-      "zid": 14,
-      "floor": "Upstairs",
-      "row": 15,
-      "label": "\ud83e\uddfa Upstairs Hallway",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Upstairs Hallway",
-      "uid": "ZONES:14"
-    },
-    {
       "source": "TASKS",
       "id": 12478,
       "row": 414,
@@ -1047,10 +1037,19 @@
       "emoji": "\ud83c\udfe0",
       "taskName": "Clean outside of piano",
       "uid": "MAINTENANCE:147"
+    },
+    {
+      "source": "ZONES",
+      "zid": 15,
+      "floor": "Upstairs",
+      "label": "\ud83e\uddfa My Closet",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "My Closet",
+      "uid": "ZONES:15"
     }
   ],
-  "version": 3649,
-  "updated": "2026-12-23T01:42:03.808881+00:00",
+  "version": 3650,
+  "updated": "2026-12-23T07:31:55.037698+00:00",
   "buckets": {
     "TASKS": 39,
     "SPIN_WHEEL": 53,
