@@ -1031,14 +1031,6 @@
       "uid": "ZONES:46"
     },
     {
-      "source": "MAINTENANCE",
-      "mid": 147,
-      "label": "\ud83c\udfe0 Clean outside of piano",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Clean outside of piano",
-      "uid": "MAINTENANCE:147"
-    },
-    {
       "source": "ZONES",
       "zid": 15,
       "floor": "Upstairs",
@@ -1046,10 +1038,18 @@
       "emoji": "\ud83e\uddfa",
       "zoneName": "My Closet",
       "uid": "ZONES:15"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 148,
+      "label": "\ud83c\udfe0 Wash towels",
+      "emoji": "\ud83c\udfe0",
+      "taskName": "Wash towels",
+      "uid": "MAINTENANCE:148"
     }
   ],
-  "version": 3650,
-  "updated": "2026-12-23T07:31:55.037698+00:00",
+  "version": 3651,
+  "updated": "2026-12-23T07:54:51.981672+00:00",
   "buckets": {
     "TASKS": 39,
     "SPIN_WHEEL": 53,
