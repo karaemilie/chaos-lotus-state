@@ -290,15 +290,6 @@
       "uid": "SPIN:1238"
     },
     {
-      "source": "MAINTENANCE",
-      "mid": 146,
-      "row": 157,
-      "label": "\ud83c\udfe0 Shake out the entry rug",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Shake out the entry rug",
-      "uid": "MAINTENANCE:146"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1032,
       "row": 13,
@@ -1048,10 +1039,18 @@
       "emoji": "\ud83e\uddfa",
       "zoneName": "Basement Foyer",
       "uid": "ZONES:46"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 147,
+      "label": "\ud83c\udfe0 Clean outside of piano",
+      "emoji": "\ud83c\udfe0",
+      "taskName": "Clean outside of piano",
+      "uid": "MAINTENANCE:147"
     }
   ],
-  "version": 3648,
-  "updated": "2026-12-23T01:41:26.995196+00:00",
+  "version": 3649,
+  "updated": "2026-12-23T01:42:03.808881+00:00",
   "buckets": {
     "TASKS": 39,
     "SPIN_WHEEL": 53,
