@@ -1,13 +1,25 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 45,
+      "floor": "Basement",
+      "label": "🧺 Crawlspace",
+      "uid": "ZONES:45",
+      "_ts": "2026-12-23T01:41:06.073Z"
+    },
+    {
+      "source": "MAINTENANCE",
+      "row": 157,
+      "label": "🏠 Shake out the entry rug",
+      "uid": "MAINTENANCE:146",
+      "_ts": "2026-12-23T01:41:41.244Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-23T01:41:28.874Z",
+  "mirroredAt": "2026-12-23T01:41:41.460Z",
   "counts": {
-    "completions": 0,
+    "completions": 2,
     "adds": 0
-  },
-  "processedAt": "2026-12-23T01:41:30.036231+00:00",
-  "lastAutoProcessed": [
-    "ZONES:45"
-  ]
+  }
 }
