@@ -981,15 +981,6 @@
     },
     {
       "source": "ZONES",
-      "zid": 45,
-      "floor": "Basement",
-      "label": "\ud83e\uddfa Crawlspace",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Crawlspace",
-      "uid": "ZONES:45"
-    },
-    {
-      "source": "ZONES",
       "zid": 66,
       "floor": "Digital",
       "label": "\ud83d\udcbb Due",
@@ -1048,10 +1039,19 @@
       "cat": "Education",
       "critical": false,
       "uid": "TASKS:12531"
+    },
+    {
+      "source": "ZONES",
+      "zid": 46,
+      "floor": "Basement",
+      "label": "\ud83e\uddfa Basement Foyer",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "Basement Foyer",
+      "uid": "ZONES:46"
     }
   ],
-  "version": 3647,
-  "updated": "2026-12-22T10:24:21.947530+00:00",
+  "version": 3648,
+  "updated": "2026-12-23T01:41:26.995196+00:00",
   "buckets": {
     "TASKS": 39,
     "SPIN_WHEEL": 53,
