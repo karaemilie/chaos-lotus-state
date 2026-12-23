@@ -1,13 +1,16 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "MAINTENANCE",
+      "label": "🏠 Clean outside of piano",
+      "uid": "MAINTENANCE:147",
+      "_ts": "2026-12-23T07:54:29.398Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-23T07:31:56.660Z",
+  "mirroredAt": "2026-12-23T07:54:29.609Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-23T07:31:57.694854+00:00",
-  "lastAutoProcessed": [
-    "ZONES:14"
-  ]
+  }
 }
