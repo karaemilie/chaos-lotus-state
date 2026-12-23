@@ -1,9 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 15,
+      "zid": 14,
+      "floor": "Upstairs",
+      "label": "🧺 Upstairs Hallway",
+      "uid": "ZONES:14",
+      "_ts": "2026-12-23T07:31:36.045Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-23T02:49:00.852Z",
+  "mirroredAt": "2026-12-23T07:31:36.274Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
   }
 }
