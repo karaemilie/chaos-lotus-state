@@ -1,13 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 83,
+      "zid": 80,
+      "floor": "Plant",
+      "label": "🌱 Hallway",
+      "uid": "ZONES:80",
+      "_ts": "2026-12-24T06:43:19.109Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-24T06:34:55.849Z",
+  "mirroredAt": "2026-12-24T06:43:19.315Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-24T06:34:56.948383+00:00",
-  "lastAutoProcessed": [
-    "MAINTENANCE:462"
-  ]
+  }
 }
