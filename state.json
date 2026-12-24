@@ -1041,17 +1041,30 @@
     },
     {
       "source": "MAINTENANCE",
-      "mid": 148,
-      "label": "\ud83c\udfe0 Wash towels",
+      "mid": 149,
+      "label": "\ud83c\udfe0 Vacuum the upstairs stairs",
       "emoji": "\ud83c\udfe0",
-      "taskName": "Wash towels",
-      "uid": "MAINTENANCE:148"
+      "taskName": "Vacuum the upstairs stairs",
+      "uid": "MAINTENANCE:149"
+    },
+    {
+      "source": "TASKS",
+      "id": 12530,
+      "label": "\u2728 Refill vitamin boxes for Lincoln & Evan \ud83d\udc8a",
+      "aw": 5,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Family/Education",
+      "critical": false,
+      "uid": "TASKS:12530"
     }
   ],
-  "version": 3651,
-  "updated": "2026-12-23T07:54:51.981672+00:00",
+  "version": 3652,
+  "updated": "2026-12-24T00:01:09.122926+00:00",
   "buckets": {
-    "TASKS": 39,
+    "TASKS": 40,
     "SPIN_WHEEL": 53,
     "ZONES": 8,
     "COURAGE": 4,
