@@ -1,13 +1,16 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "MAINTENANCE",
+      "label": "🏠 Wash towels",
+      "uid": "MAINTENANCE:148",
+      "_ts": "2026-12-24T00:00:51.516Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-23T07:54:53.466Z",
+  "mirroredAt": "2026-12-24T00:00:51.747Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-23T07:54:55.662188+00:00",
-  "lastAutoProcessed": [
-    "MAINTENANCE:147"
-  ]
+  }
 }
