@@ -951,15 +951,6 @@
       "uid": "SPIN:1369"
     },
     {
-      "source": "ZONES",
-      "zid": 66,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb Due",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Due",
-      "uid": "ZONES:66"
-    },
-    {
       "source": "TASKS",
       "id": 12488,
       "label": "\u2728 Trash only to curb \ud83d\uddd1\ufe0f",
@@ -1058,10 +1049,19 @@
       "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
       "zoneName": "Face Exfoliation",
       "uid": "ZONES:81"
+    },
+    {
+      "source": "ZONES",
+      "zid": 67,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb Quicken",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "Quicken",
+      "uid": "ZONES:67"
     }
   ],
-  "version": 3653,
-  "updated": "2026-12-24T00:01:54.376978+00:00",
+  "version": 3654,
+  "updated": "2026-12-24T00:02:54.177870+00:00",
   "buckets": {
     "TASKS": 40,
     "SPIN_WHEEL": 53,
