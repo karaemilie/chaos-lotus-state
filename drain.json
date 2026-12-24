@@ -5,12 +5,21 @@
       "label": "🏠 Wash towels",
       "uid": "MAINTENANCE:150",
       "_ts": "2026-12-24T09:38:20.946Z"
+    },
+    {
+      "source": "ZONES",
+      "row": 29,
+      "zid": 28,
+      "floor": "Main Floor",
+      "label": "🧺 Music Room",
+      "uid": "ZONES:28",
+      "_ts": "2026-12-24T09:38:34.164Z"
     }
   ],
   "adds": [],
-  "mirroredAt": "2026-12-24T09:38:21.174Z",
+  "mirroredAt": "2026-12-24T09:38:34.384Z",
   "counts": {
-    "completions": 1,
+    "completions": 2,
     "adds": 0
   }
 }
