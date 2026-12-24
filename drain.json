@@ -5,12 +5,21 @@
       "label": "🏠 Wash towels",
       "uid": "MAINTENANCE:148",
       "_ts": "2026-12-24T00:00:51.516Z"
+    },
+    {
+      "source": "ZONES",
+      "row": 92,
+      "zid": 90,
+      "floor": "Personal",
+      "label": "👱‍♀️ Feet Care & Pedi",
+      "uid": "ZONES:90",
+      "_ts": "2026-12-24T00:01:09.831Z"
     }
   ],
   "adds": [],
-  "mirroredAt": "2026-12-24T00:00:51.747Z",
+  "mirroredAt": "2026-12-24T00:01:10.065Z",
   "counts": {
-    "completions": 1,
+    "completions": 2,
     "adds": 0
   }
 }
