@@ -1020,14 +1020,6 @@
       "uid": "ZONES:67"
     },
     {
-      "source": "MAINTENANCE",
-      "mid": 150,
-      "label": "\ud83c\udfe0 Wash towels",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Wash towels",
-      "uid": "MAINTENANCE:150"
-    },
-    {
       "source": "ZONES",
       "zid": 73,
       "floor": "Plant",
@@ -1035,12 +1027,46 @@
       "emoji": "\ud83c\udf31",
       "zoneName": "Bedroom",
       "uid": "ZONES:73"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 151,
+      "label": "\ud83c\udfe0 Scrub kids shower",
+      "emoji": "\ud83c\udfe0",
+      "taskName": "Scrub kids shower",
+      "uid": "MAINTENANCE:151"
+    },
+    {
+      "source": "TASKS",
+      "id": 12339,
+      "label": "\u2728 Clean the icemaker \ud83d\udcdd",
+      "aw": 4,
+      "pri": "Soon",
+      "dur": 20,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Home",
+      "critical": false,
+      "uid": "TASKS:12339"
+    },
+    {
+      "source": "TASKS",
+      "id": 12521,
+      "label": "\u2728 Use Claude budget on new projects or app feature development \ud83e\udde0\u23f3 \ud83d\udcdd",
+      "aw": 4,
+      "pri": "High",
+      "dur": 30,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12521"
     }
   ],
-  "version": 3658,
-  "updated": "2026-12-24T08:02:36.819088+00:00",
+  "version": 3659,
+  "updated": "2026-12-24T09:38:44.023384+00:00",
   "buckets": {
-    "TASKS": 39,
+    "TASKS": 41,
     "SPIN_WHEEL": 52,
     "ZONES": 8,
     "COURAGE": 4,
