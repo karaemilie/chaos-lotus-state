@@ -911,13 +911,6 @@
       "uid": "SPIN:1275"
     },
     {
-      "source": "SPIN_WHEEL",
-      "sid": 1369,
-      "row": 52,
-      "label": "Transfer $ 1483 from Wells Fargo for Morpho",
-      "uid": "SPIN:1369"
-    },
-    {
       "source": "TASKS",
       "id": 12488,
       "label": "\u2728 Trash only to curb \ud83d\uddd1\ufe0f",
@@ -1044,11 +1037,11 @@
       "uid": "ZONES:73"
     }
   ],
-  "version": 3657,
-  "updated": "2026-12-24T07:10:56.780794+00:00",
+  "version": 3658,
+  "updated": "2026-12-24T08:02:36.819088+00:00",
   "buckets": {
     "TASKS": 39,
-    "SPIN_WHEEL": 53,
+    "SPIN_WHEEL": 52,
     "ZONES": 8,
     "COURAGE": 4,
     "MAINTENANCE": 2
