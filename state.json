@@ -208,16 +208,6 @@
     },
     {
       "source": "ZONES",
-      "zid": 74,
-      "floor": "Plant",
-      "row": 77,
-      "label": "\ud83c\udf31 Family Room Plants",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Family Room Plants",
-      "uid": "ZONES:74"
-    },
-    {
-      "source": "ZONES",
       "zid": 29,
       "floor": "Main Floor",
       "row": 30,
@@ -1060,10 +1050,19 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Photos",
       "uid": "ZONES:68"
+    },
+    {
+      "source": "ZONES",
+      "zid": 75,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Main floor Down Low",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Main floor Down Low",
+      "uid": "ZONES:75"
     }
   ],
-  "version": 3662,
-  "updated": "2026-12-24T09:50:47.666246+00:00",
+  "version": 3663,
+  "updated": "2026-12-24T09:53:22.652741+00:00",
   "buckets": {
     "SPIN_WHEEL": 52,
     "TASKS": 40,
