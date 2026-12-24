@@ -36,16 +36,6 @@
       "uid": "TASKS:12414"
     },
     {
-      "source": "ZONES",
-      "zid": 90,
-      "floor": "Personal",
-      "row": 92,
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Feet Care & Pedi",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Feet Care & Pedi",
-      "uid": "ZONES:90"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1230,
       "row": 33,
@@ -1059,10 +1049,19 @@
       "cat": "Family/Education",
       "critical": false,
       "uid": "TASKS:12530"
+    },
+    {
+      "source": "ZONES",
+      "zid": 81,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Face Exfoliation",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Face Exfoliation",
+      "uid": "ZONES:81"
     }
   ],
-  "version": 3652,
-  "updated": "2026-12-24T00:01:09.122926+00:00",
+  "version": 3653,
+  "updated": "2026-12-24T00:01:54.376978+00:00",
   "buckets": {
     "TASKS": 40,
     "SPIN_WHEEL": 53,
