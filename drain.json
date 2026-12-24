@@ -1,16 +1,18 @@
 {
-  "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-24T06:43:39.325Z",
-  "counts": {
-    "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-24T06:43:40.529959+00:00",
-  "lastAutoProcessed": [
-    "ZONES:80"
+  "completions": [
+    {
+      "source": "TASKS",
+      "id": 12431,
+      "row": 395,
+      "label": "✨ Clean all wearables with alcohol wipes (Whoop, earrings, rings, headphones) 🧼",
+      "uid": "TASKS:12431",
+      "_ts": "2026-12-24T07:10:37.908Z"
+    }
   ],
-  "autoReset": [
-    "Plant"
-  ]
+  "adds": [],
+  "mirroredAt": "2026-12-24T07:10:38.125Z",
+  "counts": {
+    "completions": 1,
+    "adds": 0
+  }
 }
