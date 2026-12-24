@@ -1,13 +1,17 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "SPIN_WHEEL",
+      "row": 60,
+      "label": "Transfer $ 1483 from Wells Fargo for Morpho",
+      "uid": "SPIN:1369",
+      "_ts": "2026-12-24T08:02:18.181Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-24T07:10:59.991Z",
+  "mirroredAt": "2026-12-24T08:02:18.400Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-24T07:11:00.943472+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12431"
-  ]
+  }
 }
