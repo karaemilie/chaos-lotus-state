@@ -53,23 +53,6 @@
       "sentAt": "2026-12-19T10:37:43.830Z"
     },
     {
-      "key": "SPIN:1369",
-      "uid": "SPIN:1369",
-      "label": "Transfer $ 1483 from Wells Fargo for Morpho",
-      "kind": "spin_wheel",
-      "payload": {
-        "source": "SPIN_WHEEL",
-        "row": 60,
-        "label": "Transfer $ 1483 from Wells Fargo for Morpho",
-        "uid": "SPIN:1369"
-      },
-      "micro": null,
-      "parent": null,
-      "next": [],
-      "parentPayload": null,
-      "sentAt": "2026-12-19T10:42:13.006Z"
-    },
-    {
       "key": "SPIN:1334",
       "uid": "SPIN:1334",
       "label": "Glass claim - call",
@@ -112,7 +95,11 @@
     {
       "key": "TASKS:12431",
       "at": "2026-12-24T07:10:55.113087+00:00"
+    },
+    {
+      "key": "SPIN:1369",
+      "at": "2026-12-24T08:02:33.593180+00:00"
     }
   ],
-  "updated": "2026-12-24T07:10:55.113087+00:00"
+  "updated": "2026-12-24T08:02:33.593180+00:00"
 }
