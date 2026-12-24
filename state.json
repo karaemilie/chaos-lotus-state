@@ -493,16 +493,6 @@
       "uid": "COURAGE:10009:0"
     },
     {
-      "source": "ZONES",
-      "zid": 28,
-      "floor": "Main Floor",
-      "row": 29,
-      "label": "\ud83e\uddfa Music Room",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "Music Room",
-      "uid": "ZONES:28"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1319,
       "row": 45,
@@ -1061,10 +1051,19 @@
       "cat": "Personal",
       "critical": false,
       "uid": "TASKS:12521"
+    },
+    {
+      "source": "ZONES",
+      "zid": 29,
+      "floor": "Main Floor",
+      "label": "\ud83e\uddfa School Room",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "School Room",
+      "uid": "ZONES:29"
     }
   ],
-  "version": 3659,
-  "updated": "2026-12-24T09:38:44.023384+00:00",
+  "version": 3660,
+  "updated": "2026-12-24T09:39:28.705101+00:00",
   "buckets": {
     "TASKS": 41,
     "SPIN_WHEEL": 52,
