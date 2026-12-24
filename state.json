@@ -392,16 +392,6 @@
       "uid": "TASKS:12031"
     },
     {
-      "source": "ZONES",
-      "zid": 80,
-      "floor": "Plant",
-      "row": 83,
-      "label": "\ud83c\udf31 Hallway",
-      "emoji": "\ud83c\udf31",
-      "zoneName": "Hallway",
-      "uid": "ZONES:80"
-    },
-    {
       "source": "COURAGE",
       "parentId": 10162,
       "parentRow": 34,
@@ -1057,10 +1047,19 @@
       "emoji": "\ud83c\udfe0",
       "taskName": "Wash towels",
       "uid": "MAINTENANCE:150"
+    },
+    {
+      "source": "ZONES",
+      "zid": 73,
+      "floor": "Plant",
+      "label": "\ud83c\udf31 Bedroom",
+      "emoji": "\ud83c\udf31",
+      "zoneName": "Bedroom",
+      "uid": "ZONES:73"
     }
   ],
-  "version": 3655,
-  "updated": "2026-12-24T06:34:54.354291+00:00",
+  "version": 3656,
+  "updated": "2026-12-24T06:43:35.888735+00:00",
   "buckets": {
     "TASKS": 40,
     "SPIN_WHEEL": 53,
