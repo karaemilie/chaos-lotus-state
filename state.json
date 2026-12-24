@@ -855,20 +855,6 @@
       "uid": "TASKS:11688"
     },
     {
-      "source": "TASKS",
-      "id": 12431,
-      "row": 385,
-      "label": "\u2728 Clean all wearables with alcohol wipes (Whoop, headphones) \ud83e\uddfc",
-      "aw": 5,
-      "pri": "Soon",
-      "dur": 10,
-      "ml": "Easy Win",
-      "proj": null,
-      "cat": "Personal",
-      "critical": false,
-      "uid": "TASKS:12431"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1074,
       "row": 19,
@@ -1058,10 +1044,10 @@
       "uid": "ZONES:73"
     }
   ],
-  "version": 3656,
-  "updated": "2026-12-24T06:43:35.888735+00:00",
+  "version": 3657,
+  "updated": "2026-12-24T07:10:56.780794+00:00",
   "buckets": {
-    "TASKS": 40,
+    "TASKS": 39,
     "SPIN_WHEEL": 53,
     "ZONES": 8,
     "COURAGE": 4,
