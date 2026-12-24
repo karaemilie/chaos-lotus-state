@@ -1,13 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 69,
+      "zid": 67,
+      "floor": "Digital",
+      "label": "💻 Quicken",
+      "uid": "ZONES:67",
+      "_ts": "2026-12-24T09:50:28.746Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-24T09:39:30.139Z",
+  "mirroredAt": "2026-12-24T09:50:28.958Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-24T09:39:31.277781+00:00",
-  "lastAutoProcessed": [
-    "ZONES:28"
-  ]
+  }
 }
