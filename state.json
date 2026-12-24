@@ -596,15 +596,6 @@
       "uid": "SPIN:954"
     },
     {
-      "source": "MAINTENANCE",
-      "mid": 462,
-      "row": 154,
-      "label": "\ud83c\udfe0 Wash couch cushions \ud83d\udecb\ufe0f\ud83e\uddfc",
-      "emoji": "\ud83c\udfe0",
-      "taskName": "Wash couch cushions \ud83d\udecb\ufe0f\ud83e\uddfc",
-      "uid": "MAINTENANCE:462"
-    },
-    {
       "source": "TASKS",
       "id": 12461,
       "row": 402,
@@ -1058,10 +1049,18 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Quicken",
       "uid": "ZONES:67"
+    },
+    {
+      "source": "MAINTENANCE",
+      "mid": 150,
+      "label": "\ud83c\udfe0 Wash towels",
+      "emoji": "\ud83c\udfe0",
+      "taskName": "Wash towels",
+      "uid": "MAINTENANCE:150"
     }
   ],
-  "version": 3654,
-  "updated": "2026-12-24T00:02:54.177870+00:00",
+  "version": 3655,
+  "updated": "2026-12-24T06:34:54.354291+00:00",
   "buckets": {
     "TASKS": 40,
     "SPIN_WHEEL": 53,
