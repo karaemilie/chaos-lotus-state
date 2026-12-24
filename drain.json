@@ -1,13 +1,17 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "MAINTENANCE",
+      "row": 154,
+      "label": "🏠 Wash couch cushions 🛋️🧼",
+      "uid": "MAINTENANCE:462",
+      "_ts": "2026-12-24T06:34:38.214Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-24T00:02:55.574Z",
+  "mirroredAt": "2026-12-24T06:34:38.421Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-24T00:02:56.604510+00:00",
-  "lastAutoProcessed": [
-    "ZONES:66"
-  ]
+  }
 }
