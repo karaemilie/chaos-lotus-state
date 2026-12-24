@@ -1,13 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 77,
+      "zid": 74,
+      "floor": "Plant",
+      "label": "🌱 Family Room Plants",
+      "uid": "ZONES:74",
+      "_ts": "2026-12-24T09:53:05.938Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-24T09:50:49.226Z",
+  "mirroredAt": "2026-12-24T09:53:06.150Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-24T09:50:50.299808+00:00",
-  "lastAutoProcessed": [
-    "ZONES:67"
-  ]
+  }
 }
