@@ -2,18 +2,35 @@
   "completions": [
     {
       "source": "ZONES",
+      "row": 85,
+      "zid": 82,
+      "floor": "Personal",
+      "label": "👱‍♀️ Dermaplane",
+      "uid": "ZONES:82",
+      "_ts": "2026-12-26T02:14:35.950Z"
+    },
+    {
+      "source": "ZONES",
       "row": 84,
       "zid": 81,
       "floor": "Personal",
       "label": "👱‍♀️ Face Exfoliation",
       "uid": "ZONES:81",
       "_ts": "2026-12-26T02:14:49.673Z"
+    },
+    {
+      "source": "ZONES",
+      "zid": 68,
+      "floor": "Digital",
+      "label": "💻 Photos",
+      "uid": "ZONES:68",
+      "_ts": "2026-12-26T02:15:37.042Z"
     }
   ],
   "adds": [],
-  "mirroredAt": "2026-12-26T02:15:13.932Z",
+  "mirroredAt": "2026-12-26T02:15:37.265Z",
   "counts": {
-    "completions": 1,
+    "completions": 3,
     "adds": 0
   }
 }
