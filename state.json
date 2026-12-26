@@ -148,16 +148,6 @@
       "uid": "SPIN:1321"
     },
     {
-      "source": "ZONES",
-      "zid": 81,
-      "floor": "Personal",
-      "row": 84,
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Face Exfoliation",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Face Exfoliation",
-      "uid": "ZONES:81"
-    },
-    {
       "source": "TASKS",
       "id": 12378,
       "row": 367,
@@ -1034,15 +1024,6 @@
     },
     {
       "source": "ZONES",
-      "zid": 68,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb Photos",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "Photos",
-      "uid": "ZONES:68"
-    },
-    {
-      "source": "ZONES",
       "zid": 75,
       "floor": "Plant",
       "label": "\ud83c\udf31 Main floor Down Low",
@@ -1071,10 +1052,28 @@
       "cat": "Personal",
       "critical": false,
       "uid": "TASKS:12527"
+    },
+    {
+      "source": "ZONES",
+      "zid": 84,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Hand Care & Mani",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Hand Care & Mani",
+      "uid": "ZONES:84"
+    },
+    {
+      "source": "ZONES",
+      "zid": 69,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb Reviews",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "Reviews",
+      "uid": "ZONES:69"
     }
   ],
-  "version": 3664,
-  "updated": "2026-12-26T02:15:12.175382+00:00",
+  "version": 3665,
+  "updated": "2026-12-26T02:16:03.719382+00:00",
   "buckets": {
     "SPIN_WHEEL": 52,
     "TASKS": 41,
