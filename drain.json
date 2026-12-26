@@ -1,9 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 30,
+      "zid": 29,
+      "floor": "Main Floor",
+      "label": "🧺 School Room",
+      "uid": "ZONES:29",
+      "_ts": "2026-12-26T07:37:13.618Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-26T05:08:00.283Z",
+  "mirroredAt": "2026-12-26T07:37:13.826Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
   }
 }
