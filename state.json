@@ -197,16 +197,6 @@
       "uid": "SPIN:1157"
     },
     {
-      "source": "ZONES",
-      "zid": 29,
-      "floor": "Main Floor",
-      "row": 30,
-      "label": "\ud83e\uddfa School Room",
-      "emoji": "\ud83e\uddfa",
-      "zoneName": "School Room",
-      "uid": "ZONES:29"
-    },
-    {
       "source": "SPIN_WHEEL",
       "sid": 1254,
       "row": 37,
@@ -1070,15 +1060,24 @@
       "emoji": "\ud83d\udcbb",
       "zoneName": "Reviews",
       "uid": "ZONES:69"
+    },
+    {
+      "source": "ZONES",
+      "zid": 30,
+      "floor": "Main Floor",
+      "label": "\ud83e\uddfa Mudroom",
+      "emoji": "\ud83e\uddfa",
+      "zoneName": "Mudroom",
+      "uid": "ZONES:30"
     }
   ],
-  "version": 3665,
-  "updated": "2026-12-26T02:16:03.719382+00:00",
+  "version": 3666,
+  "updated": "2026-12-26T07:37:32.467430+00:00",
   "buckets": {
     "SPIN_WHEEL": 52,
     "TASKS": 41,
-    "ZONES": 8,
     "MAINTENANCE": 2,
+    "ZONES": 8,
     "COURAGE": 4
   }
 }
