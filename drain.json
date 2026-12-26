@@ -1,15 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-26T02:16:05.143Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Ask Bentley about his anticipated wedding date (vehicle plans)",
+      "_addedAt": "2026-12-26T05:07:38.018Z",
+      "newtask": {
+        "label": "Ask Bentley about his anticipated wedding date (vehicle plans)",
+        "start": "2027-01-05",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-26T05:07:38.158Z"
+    }
+  ],
+  "mirroredAt": "2026-12-26T05:07:38.409Z",
   "counts": {
     "completions": 0,
-    "adds": 0
-  },
-  "processedAt": "2026-12-26T02:16:06.147123+00:00",
-  "lastAutoProcessed": [
-    "ZONES:82",
-    "ZONES:81",
-    "ZONES:68"
-  ]
+    "adds": 1
+  }
 }
