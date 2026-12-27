@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 69,
+      "floor": "Digital",
+      "label": "💻 Reviews",
+      "uid": "ZONES:69",
+      "_ts": "2026-12-27T02:12:34.128Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-27T01:35:05.172Z",
+  "mirroredAt": "2026-12-27T02:12:34.373Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-27T01:35:06.277215+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12530"
-  ]
+  }
 }
