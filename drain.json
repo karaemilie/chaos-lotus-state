@@ -1,9 +1,24 @@
 {
   "completions": [],
-  "adds": [],
-  "mirroredAt": "2026-12-29T09:24:12.118Z",
+  "adds": [
+    {
+      "source": "PLUS_ADD",
+      "label": "Find and order perfect comforters for the boys room project",
+      "_addedAt": "2026-12-29T21:29:59.989Z",
+      "newtask": {
+        "label": "Find and order perfect comforters for the boys room project",
+        "start": "2027-01-29",
+        "category": "Home",
+        "aw": 4,
+        "recType": "None",
+        "recValue": null
+      },
+      "_ts": "2026-12-29T21:30:00.319Z"
+    }
+  ],
+  "mirroredAt": "2026-12-29T21:30:00.724Z",
   "counts": {
     "completions": 0,
-    "adds": 0
+    "adds": 1
   }
 }
