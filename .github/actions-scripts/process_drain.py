@@ -1053,7 +1053,7 @@ def process_dash_mailbox(dash_adds, completions, moved_uids=()):
                 stale = any(d.get("key") == k and (d.get("at") or "") >= sent.replace("Z", "+00:00") for d in done)
                 if k and k not in keys and not stale and (t.get("label") or "").strip():
                     items.append({"key": k, "uid": t.get("uid"), "label": t["label"].strip(),
-                                  "kind": t.get("kind"), "payload": t.get("payload"), "micro": t.get("micro"),
+                                  "kind": t.get("kind"), "icon": t.get("icon") or "", "payload": t.get("payload"), "micro": t.get("micro"),
                                   "parent": t.get("parent"), "next": t.get("next") if isinstance(t.get("next"), list) else [],
                                   "parentPayload": t.get("parentPayload") if isinstance(t.get("parentPayload"), dict) else None,
                                   "sentAt": a.get("_addedAt") or now.isoformat()})
