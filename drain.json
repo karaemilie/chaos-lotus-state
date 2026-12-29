@@ -1,13 +1,19 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "row": 76,
+      "zid": 73,
+      "floor": "Plant",
+      "label": "🌱 Bedroom",
+      "uid": "ZONES:73",
+      "_ts": "2026-12-29T04:43:44.639Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-27T02:12:53.052Z",
+  "mirroredAt": "2026-12-29T04:43:44.856Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-27T02:12:54.042886+00:00",
-  "lastAutoProcessed": [
-    "ZONES:69"
-  ]
+  }
 }
