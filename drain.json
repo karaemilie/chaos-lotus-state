@@ -1,14 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "ZONES",
+      "zid": 70,
+      "floor": "Digital",
+      "label": "💻 AmazonCart",
+      "uid": "ZONES:70",
+      "_ts": "2026-12-30T08:11:53.312Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-30T06:46:02.800Z",
+  "mirroredAt": "2026-12-30T08:11:53.532Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-30T06:46:03.745841+00:00",
-  "lastAutoProcessed": [
-    "TASKS:12488",
-    "TASKS:12541"
-  ]
+  }
 }
