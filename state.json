@@ -826,20 +826,6 @@
     },
     {
       "source": "TASKS",
-      "id": 12488,
-      "row": 417,
-      "label": "\u2728 Trash only to curb \ud83d\uddd1\ufe0f",
-      "aw": 4,
-      "pri": null,
-      "dur": null,
-      "ml": null,
-      "proj": null,
-      "cat": "Home",
-      "critical": false,
-      "uid": "TASKS:12488"
-    },
-    {
-      "source": "TASKS",
       "id": 12463,
       "row": 402,
       "label": "\u2728 Clip & pot new Hoya starts \ud83e\udeb4\ud83c\udf31",
@@ -1098,19 +1084,6 @@
       "uid": "TASKS:12525"
     },
     {
-      "source": "TASKS",
-      "id": 12541,
-      "label": "\u2728 Clear the upstairs trashes",
-      "aw": 4,
-      "pri": null,
-      "dur": 10,
-      "ml": "Easy",
-      "proj": null,
-      "cat": "Home",
-      "critical": true,
-      "uid": "TASKS:12541"
-    },
-    {
       "source": "ZONES",
       "zid": 85,
       "floor": "Personal",
@@ -1133,11 +1106,11 @@
       "uid": "TASKS:12429"
     }
   ],
-  "version": 3671,
-  "updated": "2026-12-30T06:45:09.695293+00:00",
+  "version": 3672,
+  "updated": "2026-12-30T06:45:59.750349+00:00",
   "buckets": {
     "SPIN_WHEEL": 52,
-    "TASKS": 46,
+    "TASKS": 44,
     "MAINTENANCE": 2,
     "ZONES": 8,
     "COURAGE": 4
