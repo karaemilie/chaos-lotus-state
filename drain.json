@@ -1,13 +1,18 @@
 {
-  "completions": [],
+  "completions": [
+    {
+      "source": "TASKS",
+      "id": 12489,
+      "row": 418,
+      "label": "✨ Trash & recycling to curb",
+      "uid": "TASKS:12489",
+      "_ts": "2026-12-30T06:44:54.288Z"
+    }
+  ],
   "adds": [],
-  "mirroredAt": "2026-12-30T06:22:16.454Z",
+  "mirroredAt": "2026-12-30T06:44:54.496Z",
   "counts": {
-    "completions": 0,
+    "completions": 1,
     "adds": 0
-  },
-  "processedAt": "2026-12-30T06:22:17.986171+00:00",
-  "lastAutoProcessed": [
-    "ZONES:83"
-  ]
+  }
 }
