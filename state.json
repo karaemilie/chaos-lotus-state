@@ -998,15 +998,6 @@
       "uid": "ZONES:75"
     },
     {
-      "source": "ZONES",
-      "zid": 83,
-      "floor": "Personal",
-      "label": "\ud83d\udc71\u200d\u2640\ufe0f Retainer",
-      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
-      "zoneName": "Retainer",
-      "uid": "ZONES:83"
-    },
-    {
       "source": "TASKS",
       "id": 12527,
       "label": "\u2728 Put on new tattoo",
@@ -1132,13 +1123,35 @@
       "cat": "Home",
       "critical": true,
       "uid": "TASKS:12541"
+    },
+    {
+      "source": "ZONES",
+      "zid": 85,
+      "floor": "Personal",
+      "label": "\ud83d\udc71\u200d\u2640\ufe0f Face Mask",
+      "emoji": "\ud83d\udc71\u200d\u2640\ufe0f",
+      "zoneName": "Face Mask",
+      "uid": "ZONES:85"
+    },
+    {
+      "source": "TASKS",
+      "id": 12429,
+      "label": "\u2728 Review Apple subscriptions",
+      "aw": 3,
+      "pri": "Soon",
+      "dur": 5,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Finance",
+      "critical": false,
+      "uid": "TASKS:12429"
     }
   ],
-  "version": 3669,
-  "updated": "2026-12-29T04:44:02.658673+00:00",
+  "version": 3670,
+  "updated": "2026-12-30T06:22:15.266236+00:00",
   "buckets": {
     "SPIN_WHEEL": 52,
-    "TASKS": 46,
+    "TASKS": 47,
     "MAINTENANCE": 2,
     "ZONES": 8,
     "COURAGE": 4
