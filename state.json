@@ -1002,15 +1002,6 @@
     },
     {
       "source": "ZONES",
-      "zid": 70,
-      "floor": "Digital",
-      "label": "\ud83d\udcbb AmazonCart",
-      "emoji": "\ud83d\udcbb",
-      "zoneName": "AmazonCart",
-      "uid": "ZONES:70"
-    },
-    {
-      "source": "ZONES",
       "zid": 76,
       "floor": "Plant",
       "label": "\ud83c\udf31 Corner Nook A",
@@ -1104,10 +1095,19 @@
       "cat": "Finance",
       "critical": false,
       "uid": "TASKS:12429"
+    },
+    {
+      "source": "ZONES",
+      "zid": 71,
+      "floor": "Digital",
+      "label": "\ud83d\udcbb MasterBrain",
+      "emoji": "\ud83d\udcbb",
+      "zoneName": "MasterBrain",
+      "uid": "ZONES:71"
     }
   ],
-  "version": 3672,
-  "updated": "2026-12-30T06:45:59.750349+00:00",
+  "version": 3673,
+  "updated": "2026-12-30T08:12:11.411712+00:00",
   "buckets": {
     "SPIN_WHEEL": 52,
     "TASKS": 44,
