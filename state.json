@@ -1098,19 +1098,45 @@
     },
     {
       "source": "ZONES",
-      "zid": 71,
+      "zid": 91,
       "floor": "Digital",
-      "label": "\ud83d\udcbb MasterBrain",
+      "label": "\ud83d\udcbb Evernote/ScannerPro",
       "emoji": "\ud83d\udcbb",
-      "zoneName": "MasterBrain",
-      "uid": "ZONES:71"
+      "zoneName": "Evernote/ScannerPro",
+      "uid": "ZONES:91"
+    },
+    {
+      "source": "TASKS",
+      "id": 12545,
+      "label": "\u2728 Clean all wearables with alcohol wipes (Whoop, headphones) \ud83e\uddfc",
+      "aw": 5,
+      "pri": "Soon",
+      "dur": 10,
+      "ml": "Easy Win",
+      "proj": null,
+      "cat": "Personal",
+      "critical": false,
+      "uid": "TASKS:12545"
+    },
+    {
+      "source": "TASKS",
+      "id": 12548,
+      "label": "\u2728 Refill vitamin boxes for Lincoln & Evan \ud83d\udc8a",
+      "aw": 5,
+      "pri": null,
+      "dur": null,
+      "ml": null,
+      "proj": null,
+      "cat": "Family/Education",
+      "critical": false,
+      "uid": "TASKS:12548"
     }
   ],
-  "version": 3673,
-  "updated": "2026-12-30T08:12:11.411712+00:00",
+  "version": 3674,
+  "updated": "2027-01-01T07:49:52.797536+00:00",
   "buckets": {
     "SPIN_WHEEL": 52,
-    "TASKS": 44,
+    "TASKS": 46,
     "MAINTENANCE": 2,
     "ZONES": 8,
     "COURAGE": 4
